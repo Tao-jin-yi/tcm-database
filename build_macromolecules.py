@@ -21,6 +21,15 @@ from pathlib import Path
 HERE = Path(__file__).parent
 OUT_POLY = HERE / "data" / "polysaccharides.json"
 OUT_SRNA = HERE / "data" / "smallrna_peptides.json"
+NETWORK = HERE / "data" / "network.json"
+
+
+def load_herbs() -> set:
+    """读取四层网络中真实收录的中药名（用于标注是否可联动）。"""
+    if not NETWORK.exists():
+        return set()
+    net = json.loads(NETWORK.read_text(encoding="utf-8"))
+    return {n["data"]["name"] for n in net["nodes"] if n["data"]["label"] == "HERB"}
 
 # ============ 多糖/寡糖库 ============
 # (中文名, 英文名, 类别, 来源中药, 单糖组成, 糖苷键连接方式, 分子量分布, 主要活性, 备注)
@@ -325,10 +334,12 @@ def _write(path: Path, payload: dict) -> None:
 
 
 def main() -> None:
+    herbs = load_herbs()
     poly_items = [{
         "id": f"POLY{i:04d}", "name": n, "en": en, "kind": k, "sources": src,
         "monosaccharides": mono, "linkage": link, "mw_distribution": mw,
         "activities": act, "note": note,
+        "in_tcmsp": all(h in herbs for h in src) if herbs else None,
         "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）",
     } for i, (n, en, k, src, mono, link, mw, act, note) in enumerate(POLY, 1)]
     _write(OUT_POLY, {
@@ -347,6 +358,7 @@ def main() -> None:
         "id": f"SRNA{i:04d}", "name": n, "en": en, "kind": k, "sources": src,
         "sequence": seq, "length": length, "delivery": delivery,
         "mechanism": mech, "activities": act, "evidence": ev, "note": note,
+        "in_tcmsp": all(h in herbs for h in src) if (herbs and src) else None,
         "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）",
     } for i, (n, en, k, src, seq, length, delivery, mech, act, ev, note) in enumerate(SRNA, 1)]
     _write(OUT_SRNA, {

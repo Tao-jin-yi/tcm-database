@@ -30,7 +30,7 @@ SHAPES = {
     "缓慢上升": [0, 30, 52, 70, 84, 95],
     "先升后降": [0, 55, 82, 94, 100, 96],
     "后期降解": [0, 60, 86, 97, 100, 90],
-    "持续生成": [0, 10, 22, 35, 48, 60],
+    "持续生成": [0, 17, 37, 58, 80, 100],
     "热不稳定": [100, 96, 88, 78, 66, 55],
 }
 
@@ -599,11 +599,10 @@ def main() -> None:
     for i, (h, forms, c, vals, direction, note, ev) in enumerate(PROCESSING, 1):
         if h not in herbs:
             skipped.append(h)
-            continue
         pr_items.append({
             "id": f"PR{i:04d}", "herb": h, "forms": forms, "compound": c,
             "values": vals, "direction": direction, "note": note,
-            "evidence": ev,
+            "evidence": ev, "in_tcmsp": h in herbs,
             "value_type": "相对含量（归一化，生品=100）",
             "reference": "公开文献报道趋势整理（引用请核对原文）",
         })
@@ -612,11 +611,10 @@ def main() -> None:
     for i, (h, c, shape, note) in enumerate(TIME_COURSES, 1):
         if h not in herbs:
             skipped.append(h)
-            continue
         tc_items.append({
             "id": f"TC{i:04d}", "herb": h, "compound": c,
             "condition": "水煎煮（饮片）", "time_points": TIMES,
-            "values": SHAPES[shape], "shape": shape,
+            "values": SHAPES[shape], "shape": shape, "in_tcmsp": h in herbs,
             "value_type": "相对含量（归一化，最大值=100）",
             "trend": shape, "note": note, "evidence": EVID_SEED,
             "reference": "公开文献报道趋势整理（示意数据，引用请核对原文）",
@@ -626,11 +624,11 @@ def main() -> None:
     for i, (f, hs, c, s, t, ch, note) in enumerate(COMPATIBILITY, 1):
         if any(h not in herbs for h in hs):
             skipped.extend([h for h in hs if h not in herbs])
-            continue
         cp_items.append({
             "id": f"CP{i:04d}", "formula": f, "herbs": hs, "compound": c,
             "single": s, "combined": t, "change": ch, "note": note,
             "evidence": EVID_SEED,
+            "in_tcmsp": all(h in herbs for h in hs),
             "value_type": "相对溶出量（单味=100）",
             "reference": "公开文献报道趋势整理（示意数据，引用请核对原文）",
         })

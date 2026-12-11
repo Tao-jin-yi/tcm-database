@@ -276,8 +276,11 @@ with st.sidebar:
     st.metric("大分子成分",
               len(poly_data.get("items", [])) + len(srna_data.get("items", [])))
     st.caption(f"OB ≥ {m.get('ob_min', 30):g}% · DL ≥ {m.get('dl_min', 0.18):g} 筛选\n\n"
-               "数据来源：TCMSP（成分 / 靶点 / SVM·RF 预测分）+ UniProt（基因符号与蛋白注释）"
-               " + PubChem（化学结构）。结果为数据库预测，不构成临床建议。")
+               "数据来源：TCMSP 全库真实抓取（成分 / 靶点 / SVM·RF 预测分）"
+               "+ UniProt（基因符号与蛋白注释）+ PubChem（化学结构）。\n\n"
+               "四层数据已与 TCMSP 原始抓取**逐条核验**（无演示/模拟数据）；"
+               "大分子与炮制演变库为文献整理数据（相对值），已明确标注。"
+               "结果为数据库预测，不构成临床建议。")
 
 tab_home, tab_herb, tab_comp, tab_macro, tab_tgt, tab_pred, tab_dis, tab_pc, tab_net = st.tabs(
     ["📊 总览", "🌿 中药", "🧪 成分", "🧬 大分子成分", "🎯 靶点",
@@ -331,6 +334,8 @@ with tab_home:
         f"（{len(db['targets'])} 个，附 SVM / RF 预测分）；\n"
         "- **疾病层**：靶点-疾病关联（DrugBank 验证子集，"
         f"{len(db['diseases'])} 种疾病）；\n"
+        "- **真实性**：以上四层数据已与 TCMSP 原始抓取逐条核验，"
+        "已清除演示药材与模拟成分；\n"
         "- **大分子板块**：另附文献整理的两个专业子库——中药多糖/寡糖库"
         f"（{len(poly_data.get('items', []))} 条，收录单糖组成、糖苷键连接方式、分子量分布）"
         "与中药小RNA与多肽库"
@@ -568,7 +573,8 @@ with tab_macro:
                     px = next((x for x in view if x["name"] == picked_p), {})
                     st.markdown(
                         f"**英文名**：{px.get('en', '—')}　**类别**：{px.get('kind', '—')}　"
-                        f"**来源中药**：{'、'.join(px.get('sources', [])) or '—'}")
+                        f"**来源中药**：{'、'.join(px.get('sources', [])) or '—'}　"
+                        f"**TCMSP 收录**：{'是' if px.get('in_tcmsp') else '否（文献数据）'}")
                     st.markdown(f"**单糖组成**：{'、'.join(px.get('monosaccharides', [])) or '—'}")
                     st.markdown(f"**糖苷键连接方式**：{px.get('linkage', '—')}")
                     st.markdown(f"**分子量分布**：{px.get('mw_distribution', '—')}")
@@ -642,7 +648,8 @@ with tab_macro:
                     sx = next((x for x in view if x["name"] == picked_s), {})
                     st.markdown(
                         f"**英文名**：{sx.get('en', '—')}　**类别**：{sx.get('kind', '—')}　"
-                        f"**来源中药**：{'、'.join(sx.get('sources', [])) or '（机制参照）'}")
+                        f"**来源中药**：{'、'.join(sx.get('sources', [])) or '（机制参照）'}　"
+                        f"**TCMSP 收录**：{'是' if sx.get('in_tcmsp') else '否（文献数据）'}")
                     st.markdown(f"**序列/结构信息**：{sx.get('sequence', '—')}")
                     st.markdown(f"**长度/分子量**：{sx.get('length', '—')}")
                     st.markdown(f"**递送方式**：{sx.get('delivery', '—')}")
@@ -859,10 +866,12 @@ with tab_dis:
 # ------------------------------------------------------------------ 炮制/煎煮演变
 with tab_pc:
     st.header("中药炮制 / 煎煮过程成分演变")
-    st.info("**数据性质说明**：本板块为公开文献报道的**趋势整理数据**（相对值示意）："
-            "相对含量按考察范围内最大值归一化为 100，相对溶出量以单味药为 100。"
-            "实际数值随产地、批次、煎煮器具与检测方法差异很大，"
-            "科研引用前请核对原始文献。", icon="ℹ️")
+    st.info("**数据性质说明**：本板块**不是本平台实测数据**，而是公开文献报道的整理：\n\n"
+            "- **文献常见报道**（20 条）：有明确文献支持的核心炮制案例，定性变化可考；\n"
+            "- **趋势示意（待核校）**：按同类成分性质归纳，仅示意变化方向；\n"
+            "- 相对含量按考察范围内最大值归一化为 100，相对溶出量以单味药为 100。\n\n"
+            "数值随产地、批次、煎煮器具与检测方法差异很大，科研引用前**必须核对原始文献**。"
+            "炮制对比子页默认仅显示文献常见报道，可手动切换查看全部。", icon="ℹ️")
     pc_tc = pc_data.get("time_courses", [])
     pc_pr = pc_data.get("processing", [])
     pc_cp = pc_data.get("compatibility", [])
@@ -926,14 +935,21 @@ with tab_pc:
 
         # ---------- 炮制对比 ----------
         with sub_pr:
+            scope = st.radio(
+                "数据范围", ["仅文献常见报道（真实可考）", "全部（含趋势示意，待核校）"],
+                horizontal=True, key="pc_pr_scope",
+                help="默认只显示有明确文献报道的核心炮制案例；"
+                     "“趋势示意”条目按同类成分性质归纳，尚待逐条核校")
+            pr_pool = ([x for x in pc_pr if x.get("evidence") == "文献常见报道"]
+                       if scope.startswith("仅") else pc_pr)
             kw_pr = st.text_input("搜索（中药 / 成分 / 炮制品 / 机制）",
                                   placeholder="例如：地黄 / 番泻苷 / 炒炭 / 生物碱",
                                   help="支持中药名、成分名、炮制品名称与机制子串匹配",
                                   key="pc_pr_kw")
-            pr_view = pc_pr
+            pr_view = pr_pool
             if kw_pr.strip():
                 needle = kw_pr.strip().lower()
-                pr_view = [y for y in pc_pr if needle in " ".join([
+                pr_view = [y for y in pr_pool if needle in " ".join([
                     y["herb"], y["compound"], " ".join(y["forms"]),
                     y.get("note", "")]).lower()]
             st.caption(f"共 **{len(pr_view)}** 条炮制对比记录")
@@ -960,6 +976,7 @@ with tab_pc:
                 "相对含量": " / ".join(str(v) for v in x["values"]),
                 "变化方向": x.get("direction", ""), "机制/备注": x.get("note", ""),
                 "证据等级": x.get("evidence", ""),
+                "TCMSP收录": "✔" if x.get("in_tcmsp") else "—",
             } for x in rows_pr])
             st.dataframe(pr_df, hide_index=True, width="stretch")
             csv_download(pr_df, f"「{h_pr}」炮制对比", f"pc_pr_{h_pr}")
@@ -970,6 +987,7 @@ with tab_pc:
                     "相对含量": " / ".join(str(v) for v in x["values"]),
                     "变化方向": x.get("direction", ""), "机制/备注": x.get("note", ""),
                     "证据等级": x.get("evidence", ""),
+                    "TCMSP收录": "✔" if x.get("in_tcmsp") else "—",
                 } for x in pr_view])
                 st.dataframe(all_pr, hide_index=True, width="stretch",
                              height=min(28 * (len(all_pr) + 1), 520))
