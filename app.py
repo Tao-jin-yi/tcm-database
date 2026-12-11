@@ -26,6 +26,7 @@ TARGET_INFO_FILE = HERE / "data" / "target_info.json"
 STRUCTURES_FILE = HERE / "data" / "compound_structures.json"
 POLY_FILE = HERE / "data" / "polysaccharides.json"      # 多糖/寡糖库
 SRNA_FILE = HERE / "data" / "smallrna_peptides.json"    # 小RNA与多肽库
+PC_FILE = HERE / "data" / "processing_evolution.json"   # 炮制/煎煮演变库
 PDB_CACHE = HERE / "data" / "pdb_cache"   # AlphaFold PDB 本地缓存（不入 git）
 
 st.set_page_config(page_title="TCM Database · 草药-成分-靶点-疾病",
@@ -142,6 +143,7 @@ def _load_json(path: Path) -> dict:
 
 poly_data = _load_json(POLY_FILE)      # 多糖/寡糖库
 srna_data = _load_json(SRNA_FILE)      # 小RNA与多肽库
+pc_data = _load_json(PC_FILE)          # 炮制/煎煮演变库
 
 
 # ------------------------------------------------------------------ 通用组件
@@ -277,9 +279,9 @@ with st.sidebar:
                "数据来源：TCMSP（成分 / 靶点 / SVM·RF 预测分）+ UniProt（基因符号与蛋白注释）"
                " + PubChem（化学结构）。结果为数据库预测，不构成临床建议。")
 
-tab_home, tab_herb, tab_comp, tab_macro, tab_tgt, tab_pred, tab_dis, tab_net = st.tabs(
+tab_home, tab_herb, tab_comp, tab_macro, tab_tgt, tab_pred, tab_dis, tab_pc, tab_net = st.tabs(
     ["📊 总览", "🌿 中药", "🧪 成分", "🧬 大分子成分", "🎯 靶点",
-     "🔬 靶点预测（含 3D 结构）", "🩺 疾病", "🕸️ 四层网络图"])
+     "🔬 靶点预测（含 3D 结构）", "🩺 疾病", "🔥 炮制/煎煮演变", "🕸️ 四层网络图"])
 
 
 def _compound_row(mid: str) -> dict:
@@ -332,7 +334,9 @@ with tab_home:
         "- **大分子板块**：另附文献整理的两个专业子库——中药多糖/寡糖库"
         f"（{len(poly_data.get('items', []))} 条，收录单糖组成、糖苷键连接方式、分子量分布）"
         "与中药小RNA与多肽库"
-        f"（{len(srna_data.get('items', []))} 条，面向植物外泌体跨物种调控研究）。")
+        f"（{len(srna_data.get('items', []))} 条，面向植物外泌体跨物种调控研究）；\n"
+        "- **炮制/煎煮演变库**：收录煎煮时间-含量曲线、"
+        "生品/炒品/炭品炮制对比、单味 vs 复方配伍增溶三类演变数据。")
     st.divider()
     c1, c2 = st.columns(2)
     with c1:
@@ -851,6 +855,120 @@ with tab_dis:
                 st.dataframe(pd.DataFrame(rows).sort_values(
                     "来源中药数", ascending=False), hide_index=True,
                     width="stretch", height=min(28 * (len(rows) + 1), 460))
+
+# ------------------------------------------------------------------ 炮制/煎煮演变
+with tab_pc:
+    st.header("中药炮制 / 煎煮过程成分演变")
+    st.info("**数据性质说明**：本板块为公开文献报道的**趋势整理数据**（相对值示意）："
+            "相对含量按考察范围内最大值归一化为 100，相对溶出量以单味药为 100。"
+            "实际数值随产地、批次、煎煮器具与检测方法差异很大，"
+            "科研引用前请核对原始文献。", icon="ℹ️")
+    pc_tc = pc_data.get("time_courses", [])
+    pc_pr = pc_data.get("processing", [])
+    pc_cp = pc_data.get("compatibility", [])
+    if not (pc_tc or pc_pr or pc_cp):
+        st.warning("未找到 data/processing_evolution.json，"
+                   "请运行 python build_processing_evolution.py 生成。")
+    else:
+        k1, k2, k3 = st.columns(3)
+        k1.metric("时间曲线", len(pc_tc))
+        k2.metric("炮制对比", len(pc_pr))
+        k3.metric("配伍增溶", len(pc_cp))
+        sub_tc, sub_pr, sub_cp = st.tabs(
+            ["⏱️ 煎煮时间曲线", "🔥 炮制对比（生品/炒品/炭品）", "⚗️ 配伍增溶（单味 vs 复方）"])
+
+        # ---------- 时间曲线 ----------
+        with sub_tc:
+            herbs_tc = sorted({x["herb"] for x in pc_tc})
+            c1, c2 = st.columns(2)
+            h_tc = c1.selectbox("选择中药", herbs_tc, key="pc_herb")
+            cands = [x for x in pc_tc if x["herb"] == h_tc]
+            c_tc = c2.selectbox("选择成分", [x["compound"] for x in cands],
+                                key="pc_comp")
+            x = next(y for y in cands if y["compound"] == c_tc)
+            st.subheader(f"{x['herb']} · {x['compound']} 煎煮时间-相对含量曲线")
+            chart_df = pd.DataFrame(
+                {"相对含量": x["values"]},
+                index=[f"{t} min" for t in x["time_points"]])
+            st.line_chart(chart_df)
+            st.caption(f"条件：{x.get('condition', '—')}；趋势：{x.get('trend', '—')}；"
+                       f"数值口径：{x.get('value_type', '—')}")
+            tc_df = pd.DataFrame({
+                "时间(min)": x["time_points"], "相对含量": x["values"]})
+            tc_df["备注"] = [x.get("note", "")] + [""] * (len(tc_df) - 1)
+            st.dataframe(tc_df, hide_index=True, width="stretch")
+            csv_download(tc_df, f"「{x['herb']}」{x['compound']} 时间曲线",
+                         f"pc_tc_{x['id']}")
+            with st.expander("查看全部时间曲线记录"):
+                all_tc = pd.DataFrame([{
+                    "中药": y["herb"], "成分": y["compound"],
+                    "时间点(min)": "/".join(str(t) for t in y["time_points"]),
+                    "相对含量": "/".join(str(v) for v in y["values"]),
+                    "趋势": y.get("trend", ""), "备注": y.get("note", ""),
+                } for y in pc_tc])
+                st.dataframe(all_tc, hide_index=True, width="stretch")
+                csv_download(all_tc, "全部时间曲线", "pc_tc_all")
+
+        # ---------- 炮制对比 ----------
+        with sub_pr:
+            herbs_pr = sorted({x["herb"] for x in pc_pr})
+            h_pr = st.selectbox("选择中药（炮制研究）", herbs_pr, key="pc_pr_herb")
+            rows_pr = [x for x in pc_pr if x["herb"] == h_pr]
+            st.subheader(f"{h_pr} 炮制品成分差异")
+            for x in rows_pr:
+                c1, c2 = st.columns([2, 3])
+                with c1:
+                    st.markdown(f"**{x['compound']}**（{x.get('direction', '—')}）")
+                    st.bar_chart(pd.DataFrame(
+                        {"相对含量": x["values"]}, index=x["forms"]))
+                with c2:
+                    st.markdown(
+                        "　→　".join(f"{f}（{v}）" for f, v in zip(x["forms"], x["values"])))
+                    st.caption(f"{x.get('note', '')}\n\n数值口径：{x.get('value_type', '—')}")
+            pr_df = pd.DataFrame([{
+                "中药": x["herb"], "炮制品": " → ".join(x["forms"]),
+                "成分": x["compound"],
+                "相对含量": " / ".join(str(v) for v in x["values"]),
+                "变化方向": x.get("direction", ""), "机制/备注": x.get("note", ""),
+            } for x in rows_pr])
+            st.dataframe(pr_df, hide_index=True, width="stretch")
+            csv_download(pr_df, f"「{h_pr}」炮制对比", f"pc_pr_{h_pr}")
+            with st.expander("查看全部炮制对比记录"):
+                all_pr = pd.DataFrame([{
+                    "中药": x["herb"], "炮制品": " → ".join(x["forms"]),
+                    "成分": x["compound"],
+                    "相对含量": " / ".join(str(v) for v in x["values"]),
+                    "变化方向": x.get("direction", ""), "机制/备注": x.get("note", ""),
+                } for x in pc_pr])
+                st.dataframe(all_pr, hide_index=True, width="stretch")
+                csv_download(all_pr, "全部炮制对比", "pc_pr_all")
+
+        # ---------- 配伍增溶 ----------
+        with sub_cp:
+            st.subheader("单味药 vs 复方共煎：成分溶出变化")
+            cp_df = pd.DataFrame([{
+                "配伍/复方": x["formula"], "涉及中药": "、".join(x["herbs"]),
+                "目标成分": x["compound"], "单味(相对)": x["single"],
+                "复方(相对)": x["combined"], "变化": x.get("change", ""),
+                "机制/备注": x.get("note", ""),
+            } for x in pc_cp])
+            st.dataframe(cp_df, hide_index=True, width="stretch",
+                         height=min(28 * (len(cp_df) + 1), 420))
+            csv_download(cp_df, "配伍增溶数据", "pc_cp")
+            pick_cp = st.selectbox("选择配伍查看溶出对比", [x["formula"] for x in pc_cp],
+                                   key="pc_cp_pick")
+            x = next(y for y in pc_cp if y["formula"] == pick_cp)
+            c1, c2 = st.columns([2, 3])
+            with c1:
+                st.bar_chart(pd.DataFrame(
+                    {"相对溶出量": {"单味": x["single"], "复方共煎": x["combined"]}}))
+            with c2:
+                delta = x["combined"] - x["single"]
+                st.markdown(f"**{x['compound']}**：单味 {x['single']} → "
+                            f"复方共煎 {x['combined']}（{delta:+d}，{x.get('change', '')}）")
+                st.caption(f"{x.get('note', '')}\n\n数值口径：{x.get('value_type', '—')}")
+            st.caption("说明：复方共煎时成分溶出受 pH、表面活性（如甘草酸）、"
+                       "络合与竞争溶解等多因素影响，此处仅呈现文献报道的相对趋势。")
 
 # ------------------------------------------------------------------ 网络图
 with tab_net:
