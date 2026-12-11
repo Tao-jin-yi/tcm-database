@@ -46,6 +46,13 @@ def main() -> int:
         print("疾病搜索异常:", at.exception[0].value)
         return 1
     print("疾病搜索 OK")
+
+    # 交互：炮制演变库搜索（时间曲线）
+    at.text_input[6].set_value("地黄").run()
+    if at.exception:
+        print("炮制演变搜索异常:", at.exception[0].value)
+        return 1
+    print("炮制演变搜索 OK")
     print("全部通过")
     return 0
 

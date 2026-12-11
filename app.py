@@ -879,10 +879,24 @@ with tab_pc:
 
         # ---------- 时间曲线 ----------
         with sub_tc:
-            herbs_tc = sorted({x["herb"] for x in pc_tc})
+            kw_tc = st.text_input("搜索（中药 / 成分 / 趋势）",
+                                  placeholder="例如：黄芩 / 皂苷 / 先升后降",
+                                  help="支持中药名、成分名与趋势关键词子串匹配",
+                                  key="pc_tc_kw")
+            tc_view = pc_tc
+            if kw_tc.strip():
+                needle = kw_tc.strip().lower()
+                tc_view = [y for y in pc_tc if needle in " ".join([
+                    y["herb"], y["compound"], y.get("trend", ""),
+                    y.get("note", "")]).lower()]
+            st.caption(f"共 **{len(tc_view)}** 条时间曲线记录")
+            herbs_tc = sorted({x["herb"] for x in tc_view})
+            if not herbs_tc:
+                st.warning("没有匹配的记录，请调整关键词。")
+                st.stop()
             c1, c2 = st.columns(2)
             h_tc = c1.selectbox("选择中药", herbs_tc, key="pc_herb")
-            cands = [x for x in pc_tc if x["herb"] == h_tc]
+            cands = [x for x in tc_view if x["herb"] == h_tc]
             c_tc = c2.selectbox("选择成分", [x["compound"] for x in cands],
                                 key="pc_comp")
             x = next(y for y in cands if y["compound"] == c_tc)
@@ -899,21 +913,36 @@ with tab_pc:
             st.dataframe(tc_df, hide_index=True, width="stretch")
             csv_download(tc_df, f"「{x['herb']}」{x['compound']} 时间曲线",
                          f"pc_tc_{x['id']}")
-            with st.expander("查看全部时间曲线记录"):
+            with st.expander(f"查看当前筛选下的全部时间曲线记录（{len(tc_view)} 条）"):
                 all_tc = pd.DataFrame([{
                     "中药": y["herb"], "成分": y["compound"],
                     "时间点(min)": "/".join(str(t) for t in y["time_points"]),
                     "相对含量": "/".join(str(v) for v in y["values"]),
                     "趋势": y.get("trend", ""), "备注": y.get("note", ""),
-                } for y in pc_tc])
-                st.dataframe(all_tc, hide_index=True, width="stretch")
+                } for y in tc_view])
+                st.dataframe(all_tc, hide_index=True, width="stretch",
+                             height=min(28 * (len(all_tc) + 1), 520))
                 csv_download(all_tc, "全部时间曲线", "pc_tc_all")
 
         # ---------- 炮制对比 ----------
         with sub_pr:
-            herbs_pr = sorted({x["herb"] for x in pc_pr})
+            kw_pr = st.text_input("搜索（中药 / 成分 / 炮制品 / 机制）",
+                                  placeholder="例如：地黄 / 番泻苷 / 炒炭 / 生物碱",
+                                  help="支持中药名、成分名、炮制品名称与机制子串匹配",
+                                  key="pc_pr_kw")
+            pr_view = pc_pr
+            if kw_pr.strip():
+                needle = kw_pr.strip().lower()
+                pr_view = [y for y in pc_pr if needle in " ".join([
+                    y["herb"], y["compound"], " ".join(y["forms"]),
+                    y.get("note", "")]).lower()]
+            st.caption(f"共 **{len(pr_view)}** 条炮制对比记录")
+            herbs_pr = sorted({x["herb"] for x in pr_view})
+            if not herbs_pr:
+                st.warning("没有匹配的记录，请调整关键词。")
+                st.stop()
             h_pr = st.selectbox("选择中药（炮制研究）", herbs_pr, key="pc_pr_herb")
-            rows_pr = [x for x in pc_pr if x["herb"] == h_pr]
+            rows_pr = [x for x in pr_view if x["herb"] == h_pr]
             st.subheader(f"{h_pr} 炮制品成分差异")
             for x in rows_pr:
                 c1, c2 = st.columns([2, 3])
@@ -930,34 +959,51 @@ with tab_pc:
                 "成分": x["compound"],
                 "相对含量": " / ".join(str(v) for v in x["values"]),
                 "变化方向": x.get("direction", ""), "机制/备注": x.get("note", ""),
+                "证据等级": x.get("evidence", ""),
             } for x in rows_pr])
             st.dataframe(pr_df, hide_index=True, width="stretch")
             csv_download(pr_df, f"「{h_pr}」炮制对比", f"pc_pr_{h_pr}")
-            with st.expander("查看全部炮制对比记录"):
+            with st.expander(f"查看当前筛选下的全部炮制对比记录（{len(pr_view)} 条）"):
                 all_pr = pd.DataFrame([{
                     "中药": x["herb"], "炮制品": " → ".join(x["forms"]),
                     "成分": x["compound"],
                     "相对含量": " / ".join(str(v) for v in x["values"]),
                     "变化方向": x.get("direction", ""), "机制/备注": x.get("note", ""),
-                } for x in pc_pr])
-                st.dataframe(all_pr, hide_index=True, width="stretch")
+                    "证据等级": x.get("evidence", ""),
+                } for x in pr_view])
+                st.dataframe(all_pr, hide_index=True, width="stretch",
+                             height=min(28 * (len(all_pr) + 1), 520))
                 csv_download(all_pr, "全部炮制对比", "pc_pr_all")
 
         # ---------- 配伍增溶 ----------
         with sub_cp:
             st.subheader("单味药 vs 复方共煎：成分溶出变化")
+            kw_cp = st.text_input("搜索（复方 / 涉及中药 / 成分 / 机制）",
+                                  placeholder="例如：甘草 / 小檗碱 / 增溶 / 白虎汤",
+                                  help="支持复方名、中药名、成分名与机制子串匹配",
+                                  key="pc_cp_kw")
+            cp_view = pc_cp
+            if kw_cp.strip():
+                needle = kw_cp.strip().lower()
+                cp_view = [y for y in pc_cp if needle in " ".join([
+                    y["formula"], " ".join(y["herbs"]), y["compound"],
+                    y.get("note", "")]).lower()]
+            st.caption(f"共 **{len(cp_view)}** 条配伍增溶记录")
+            if not cp_view:
+                st.warning("没有匹配的记录，请调整关键词。")
+                st.stop()
             cp_df = pd.DataFrame([{
                 "配伍/复方": x["formula"], "涉及中药": "、".join(x["herbs"]),
                 "目标成分": x["compound"], "单味(相对)": x["single"],
                 "复方(相对)": x["combined"], "变化": x.get("change", ""),
                 "机制/备注": x.get("note", ""),
-            } for x in pc_cp])
+            } for x in cp_view])
             st.dataframe(cp_df, hide_index=True, width="stretch",
-                         height=min(28 * (len(cp_df) + 1), 420))
+                         height=min(28 * (len(cp_df) + 1), 520))
             csv_download(cp_df, "配伍增溶数据", "pc_cp")
-            pick_cp = st.selectbox("选择配伍查看溶出对比", [x["formula"] for x in pc_cp],
+            pick_cp = st.selectbox("选择配伍查看溶出对比", [x["formula"] for x in cp_view],
                                    key="pc_cp_pick")
-            x = next(y for y in pc_cp if y["formula"] == pick_cp)
+            x = next(y for y in cp_view if y["formula"] == pick_cp)
             c1, c2 = st.columns([2, 3])
             with c1:
                 st.bar_chart(pd.DataFrame(
