@@ -1,0 +1,837 @@
+{
+  "meta": {
+    "version": 1,
+    "description": "中药多糖/寡糖库：收录单糖组成、糖苷键连接方式、分子量分布（文献整理种子数据）",
+    "caveat": "单糖组成与连接方式随产地、提取与纯化工艺差异较大；本库为定性/半定量整理，精确摩尔比与结构式请核对原始文献。",
+    "n_items": 37,
+    "kinds": {
+      "多糖": 33,
+      "寡糖": 4
+    }
+  },
+  "items": [
+    {
+      "id": "POLY0001",
+      "name": "黄芪多糖",
+      "en": "Astragalus polysaccharide (APS)",
+      "kind": "多糖",
+      "sources": [
+        "黄芪"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "阿拉伯糖",
+        "半乳糖",
+        "果糖"
+      ],
+      "linkage": "α-(1→4)-D-葡聚糖（淀粉样）主链，α-(1→6) 分支；杂多糖含阿拉伯半乳聚糖",
+      "mw_distribution": "约 10–1000 kDa，随水提/醇沉工艺差异大",
+      "activities": [
+        "免疫调节",
+        "抗疲劳",
+        "辅助降血糖"
+      ],
+      "note": "黄芪水提醇沉主要大分子活性部位",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0002",
+      "name": "人参多糖",
+      "en": "Ginseng polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "人参",
+        "红参"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "半乳糖醛酸",
+        "阿拉伯糖",
+        "半乳糖"
+      ],
+      "linkage": "淀粉样 α-(1→4)-葡聚糖 + 果胶类 α-(1→4)-聚半乳糖醛酸",
+      "mw_distribution": "约 5–200 kDa，分中性糖与酸性糖两个组分",
+      "activities": [
+        "免疫调节",
+        "抗肿瘤辅助"
+      ],
+      "note": "红参加工后产生新的酸性多糖（酯化度变化）",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0003",
+      "name": "灵芝多糖",
+      "en": "Ganoderma lucidum polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "灵芝"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "半乳糖",
+        "甘露糖",
+        "岩藻糖"
+      ],
+      "linkage": "β-(1→3)-D-葡聚糖主链，β-(1→6) 分支；另含杂多糖",
+      "mw_distribution": "约 10–1000 kDa，子实体与孢子粉组成不同",
+      "activities": [
+        "免疫调节",
+        "抗氧化"
+      ],
+      "note": "β-葡聚糖为公认主要活性骨架",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0004",
+      "name": "枸杞多糖",
+      "en": "Lycium barbarum polysaccharide (LBP)",
+      "kind": "多糖",
+      "sources": [
+        "枸杞子"
+      ],
+      "monosaccharides": [
+        "阿拉伯糖",
+        "半乳糖",
+        "葡萄糖",
+        "鼠李糖",
+        "半乳糖醛酸"
+      ],
+      "linkage": "阿拉伯半乳聚糖（β-(1→6)-半乳糖主链、α-阿拉伯糖分支）+ 鼠李半乳糖醛酸聚糖",
+      "mw_distribution": "约 10–2000 kDa，组分 LBP-1~4 分布",
+      "activities": [
+        "抗氧化",
+        "护肝",
+        "免疫调节"
+      ],
+      "note": "枸杞水提特征大分子，常与糖蛋白共存",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0005",
+      "name": "当归多糖",
+      "en": "Angelica sinensis polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "当归"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "阿拉伯糖",
+        "半乳糖",
+        "半乳糖醛酸"
+      ],
+      "linkage": "果胶类 α-(1→4)-聚半乳糖醛酸主链 + 阿拉伯葡聚糖分支",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "补血",
+        "免疫调节",
+        "抗辐射"
+      ],
+      "note": "当归补血活性部位之一",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0006",
+      "name": "茯苓多糖",
+      "en": "Poria cocos polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "茯苓"
+      ],
+      "monosaccharides": [
+        "葡萄糖"
+      ],
+      "linkage": "β-(1→3)-D-葡聚糖（线型为主），羧甲基化后水溶性提高",
+      "mw_distribution": "约 10–1000 kDa，水不溶性为主",
+      "activities": [
+        "利水渗湿",
+        "免疫调节"
+      ],
+      "note": "茯苓素为小分子三萜，多糖为大分子部位",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0007",
+      "name": "猪苓多糖",
+      "en": "Polyporus umbellatus polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "猪苓"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "甘露糖"
+      ],
+      "linkage": "β-(1→3)-葡聚糖主链，β-(1→6) 分支",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "免疫调节",
+        "抗肿瘤辅助"
+      ],
+      "note": "曾用于临床辅助治疗研究",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0008",
+      "name": "山药多糖",
+      "en": "Dioscorea polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "山药"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "甘露糖",
+        "半乳糖"
+      ],
+      "linkage": "β-(1→4)-葡甘露聚糖为主，含少量半乳糖分支",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "健脾",
+        "辅助降血糖",
+        "抗氧化"
+      ],
+      "note": "山药黏液质中含糖蛋白与多糖",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0009",
+      "name": "麦冬多糖",
+      "en": "Ophiopogon japonicus polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "麦冬"
+      ],
+      "monosaccharides": [
+        "果糖",
+        "葡萄糖"
+      ],
+      "linkage": "β-(2→1)-果聚糖主链，β-(2→6) 分支（菊粉型）",
+      "mw_distribution": "约 1–100 kDa，低聚果糖组分并存",
+      "activities": [
+        "养阴润肺",
+        "辅助降血糖"
+      ],
+      "note": "麦冬养阴活性部位，果聚糖型特征明显",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0010",
+      "name": "黄精多糖",
+      "en": "Polygonatum polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "黄精"
+      ],
+      "monosaccharides": [
+        "果糖",
+        "葡萄糖",
+        "甘露糖",
+        "半乳糖"
+      ],
+      "linkage": "果聚糖（β-(2→1)）与葡甘露聚糖混合型",
+      "mw_distribution": "约 10–200 kDa",
+      "activities": [
+        "补气养阴",
+        "抗氧化",
+        "抗疲劳"
+      ],
+      "note": "蒸制后多糖结构与含量明显变化",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0011",
+      "name": "党参多糖",
+      "en": "Codonopsis polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "党参"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "果糖",
+        "阿拉伯糖"
+      ],
+      "linkage": "葡聚糖（α-(1→4) 为主）与阿拉伯半乳聚糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "补气",
+        "抗疲劳",
+        "免疫调节"
+      ],
+      "note": "党参替代人参的常见活性大分子",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0012",
+      "name": "杜仲多糖",
+      "en": "Eucommia polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "杜仲"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "阿拉伯糖",
+        "半乳糖"
+      ],
+      "linkage": "葡聚糖与阿拉伯半乳聚糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "强筋骨",
+        "辅助降压"
+      ],
+      "note": "杜仲皮与叶多糖组成不同",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0013",
+      "name": "甘草多糖",
+      "en": "Glycyrrhiza polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "甘草"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "阿拉伯糖",
+        "半乳糖",
+        "半乳糖醛酸"
+      ],
+      "linkage": "葡聚糖 + 阿拉伯半乳聚糖 + 果胶类",
+      "mw_distribution": "约 10–200 kDa",
+      "activities": [
+        "抗病毒",
+        "免疫调节"
+      ],
+      "note": "与甘草酸（小分子三萜）属不同部位",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0014",
+      "name": "天花粉多糖",
+      "en": "Trichosanthes polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "天花粉"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "果糖",
+        "半乳糖"
+      ],
+      "linkage": "葡聚糖与果聚糖混合型",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "清热生津"
+      ],
+      "note": "天花粉同时含特征蛋白（天花粉蛋白）",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0015",
+      "name": "薏苡仁多糖",
+      "en": "Coix seed polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "薏苡仁"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "甘露糖",
+        "阿拉伯糖"
+      ],
+      "linkage": "葡甘露聚糖为主",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "健脾利湿",
+        "辅助降血糖"
+      ],
+      "note": "薏苡仁油为小分子部位",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0016",
+      "name": "莲子多糖",
+      "en": "Lotus seed polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "莲子"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "半乳糖",
+        "阿拉伯糖"
+      ],
+      "linkage": "葡聚糖与半乳聚糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "抗氧化",
+        "免疫调节"
+      ],
+      "note": "莲子心含生物碱（小分子）",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0017",
+      "name": "何首乌多糖",
+      "en": "Polygonum multiflorum polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "何首乌"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "阿拉伯糖",
+        "半乳糖"
+      ],
+      "linkage": "葡聚糖与阿拉伯半乳聚糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "补肝肾",
+        "抗氧化"
+      ],
+      "note": "生首乌与制首乌多糖组成不同",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0018",
+      "name": "五味子多糖",
+      "en": "Schisandra polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "五味子"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "半乳糖",
+        "阿拉伯糖"
+      ],
+      "linkage": "葡聚糖与半乳聚糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "保肝",
+        "抗氧化"
+      ],
+      "note": "五味子醇甲为小分子木脂素",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0019",
+      "name": "酸枣仁多糖",
+      "en": "Jujube seed polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "酸枣仁"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "阿拉伯糖",
+        "半乳糖"
+      ],
+      "linkage": "葡聚糖与阿拉伯半乳聚糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "安神",
+        "抗氧化"
+      ],
+      "note": "酸枣仁皂苷为小分子部位",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0020",
+      "name": "生地黄多糖",
+      "en": "Rehmannia polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "生地黄",
+        "熟地黄"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "半乳糖",
+        "阿拉伯糖",
+        "半乳糖醛酸"
+      ],
+      "linkage": "果胶类与葡聚糖混合型",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "清热凉血",
+        "辅助降血糖"
+      ],
+      "note": "炮制后多糖降解、结构发生变化",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0021",
+      "name": "丹参多糖",
+      "en": "Salvia miltiorrhiza polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "丹参"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "阿拉伯糖",
+        "半乳糖"
+      ],
+      "linkage": "葡聚糖与阿拉伯半乳聚糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "心血管保护",
+        "抗氧化"
+      ],
+      "note": "丹参酮/酚酸为小分子部位",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0022",
+      "name": "三七多糖",
+      "en": "Panax notoginseng polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "三七"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "阿拉伯糖",
+        "半乳糖"
+      ],
+      "linkage": "葡聚糖与阿拉伯半乳聚糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "止血散瘀",
+        "免疫调节"
+      ],
+      "note": "三七皂苷为小分子部位",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0023",
+      "name": "石斛多糖",
+      "en": "Dendrobium polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "石斛"
+      ],
+      "monosaccharides": [
+        "甘露糖",
+        "葡萄糖"
+      ],
+      "linkage": "β-(1→4)-甘露葡聚糖（mannoglucan），部分乙酰化",
+      "mw_distribution": "约 10–1000 kDa",
+      "activities": [
+        "益胃生津",
+        "免疫调节"
+      ],
+      "note": "石斛碱为小分子部位",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0024",
+      "name": "肉苁蓉多糖",
+      "en": "Cistanche polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "肉苁蓉"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "半乳糖",
+        "鼠李糖",
+        "阿拉伯糖"
+      ],
+      "linkage": "葡聚糖与阿拉伯半乳聚糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "补肾阳",
+        "抗氧化",
+        "抗疲劳"
+      ],
+      "note": "松果菊苷为小分子苯乙醇苷",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0025",
+      "name": "白术多糖",
+      "en": "Atractylodes polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "白术"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "阿拉伯糖",
+        "半乳糖"
+      ],
+      "linkage": "葡聚糖与阿拉伯半乳聚糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "健脾",
+        "免疫调节"
+      ],
+      "note": "白术内酯为小分子部位",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0026",
+      "name": "泽泻多糖",
+      "en": "Alisma polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "泽泻"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "甘露糖",
+        "半乳糖"
+      ],
+      "linkage": "葡甘露聚糖与杂多糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "利水渗湿"
+      ],
+      "note": "泽泻醇为小分子三萜",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0027",
+      "name": "昆布多糖（褐藻多糖硫酸酯）",
+      "en": "Fucoidan from kelp",
+      "kind": "多糖",
+      "sources": [
+        "昆布"
+      ],
+      "monosaccharides": [
+        "岩藻糖",
+        "半乳糖",
+        "甘露糖",
+        "葡萄糖醛酸"
+      ],
+      "linkage": "α-(1→3)-岩藻糖主链，带硫酸酯基团（硫酸化多糖）",
+      "mw_distribution": "约 10–1000 kDa，硫酸化程度影响活性",
+      "activities": [
+        "软坚散结",
+        "抗凝血研究"
+      ],
+      "note": "含硫酸基的酸性杂多糖",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0028",
+      "name": "葛根多糖",
+      "en": "Pueraria polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "葛根"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "阿拉伯糖",
+        "半乳糖"
+      ],
+      "linkage": "葡聚糖与阿拉伯半乳聚糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "解肌退热",
+        "抗氧化"
+      ],
+      "note": "葛根素为小分子异黄酮",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0029",
+      "name": "红参多糖",
+      "en": "Red ginseng polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "红参"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "半乳糖醛酸",
+        "阿拉伯糖"
+      ],
+      "linkage": "酸性葡聚糖与果胶多糖（蒸制后酯化度改变）",
+      "mw_distribution": "约 5–200 kDa",
+      "activities": [
+        "补气",
+        "抗疲劳",
+        "免疫调节"
+      ],
+      "note": "蒸制红参特有酸性多糖",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0030",
+      "name": "西洋参多糖",
+      "en": "American ginseng polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "西洋参"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "半乳糖醛酸",
+        "阿拉伯糖"
+      ],
+      "linkage": "葡聚糖与果胶类杂多糖",
+      "mw_distribution": "约 5–100 kDa",
+      "activities": [
+        "补气养阴",
+        "抗疲劳"
+      ],
+      "note": "与人参多糖组成相近",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0031",
+      "name": "太子参多糖",
+      "en": "Pseudostellaria polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "太子参"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "果糖",
+        "阿拉伯糖"
+      ],
+      "linkage": "葡聚糖与果聚糖混合型",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "益气健脾"
+      ],
+      "note": "太子参皂苷为小分子部位",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0032",
+      "name": "升麻多糖",
+      "en": "Cimicifuga polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "升麻"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "半乳糖",
+        "阿拉伯糖"
+      ],
+      "linkage": "葡聚糖与半乳聚糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "升阳举陷",
+        "抗炎研究"
+      ],
+      "note": "升麻苷为小分子",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0033",
+      "name": "锁阳多糖",
+      "en": "Cynomorium polysaccharide",
+      "kind": "多糖",
+      "sources": [
+        "锁阳"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "甘露糖",
+        "半乳糖"
+      ],
+      "linkage": "葡甘露聚糖与杂多糖",
+      "mw_distribution": "约 10–100 kDa",
+      "activities": [
+        "补肾阳",
+        "抗疲劳"
+      ],
+      "note": "锁阳甾醇为小分子部位",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0034",
+      "name": "麦冬低聚果糖",
+      "en": "Ophiopogon fructooligosaccharide (FOS)",
+      "kind": "寡糖",
+      "sources": [
+        "麦冬",
+        "黄精"
+      ],
+      "monosaccharides": [
+        "果糖",
+        "葡萄糖"
+      ],
+      "linkage": "β-(2→1)-果糖苷键连接的聚合度 2–10 寡糖（菊粉型）",
+      "mw_distribution": "约 0.3–2 kDa（DP 2–10）",
+      "activities": [
+        "益生元",
+        "辅助调节血糖"
+      ],
+      "note": "果聚糖降解产物，水溶性好",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0035",
+      "name": "褐藻寡糖",
+      "en": "Alginate oligosaccharide",
+      "kind": "寡糖",
+      "sources": [
+        "昆布"
+      ],
+      "monosaccharides": [
+        "甘露糖醛酸",
+        "古洛糖醛酸"
+      ],
+      "linkage": "β-(1→4)-糖苷键连接的聚甘露糖醛酸/聚古洛糖醛酸寡糖",
+      "mw_distribution": "约 0.3–3 kDa（DP 2–20）",
+      "activities": [
+        "益生元",
+        "抗炎研究"
+      ],
+      "note": "褐藻胶降解产物，含不饱和末端",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0036",
+      "name": "人参寡糖",
+      "en": "Ginseng oligosaccharide",
+      "kind": "寡糖",
+      "sources": [
+        "人参"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "果糖"
+      ],
+      "linkage": "α-(1→4)/α-(1→6)-葡寡糖",
+      "mw_distribution": "约 0.3–3 kDa（DP 2–20）",
+      "activities": [
+        "免疫调节研究",
+        "益生元"
+      ],
+      "note": "淀粉样多糖降解产物",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    },
+    {
+      "id": "POLY0037",
+      "name": "黄芪寡糖",
+      "en": "Astragalus oligosaccharide",
+      "kind": "寡糖",
+      "sources": [
+        "黄芪"
+      ],
+      "monosaccharides": [
+        "葡萄糖",
+        "阿拉伯糖"
+      ],
+      "linkage": "葡寡糖与阿拉伯寡糖",
+      "mw_distribution": "约 0.3–3 kDa（DP 2–15）",
+      "activities": [
+        "免疫调节研究"
+      ],
+      "note": "黄芪多糖降解产物",
+      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+    }
+  ]
+}

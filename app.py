@@ -24,6 +24,8 @@ HERE = Path(__file__).parent
 NETWORK_FILE = HERE / "data" / "network.json"
 TARGET_INFO_FILE = HERE / "data" / "target_info.json"
 STRUCTURES_FILE = HERE / "data" / "compound_structures.json"
+POLY_FILE = HERE / "data" / "polysaccharides.json"      # 多糖/寡糖库
+SRNA_FILE = HERE / "data" / "smallrna_peptides.json"    # 小RNA与多肽库
 PDB_CACHE = HERE / "data" / "pdb_cache"   # AlphaFold PDB 本地缓存（不入 git）
 
 st.set_page_config(page_title="TCM Database · 草药-成分-靶点-疾病",
@@ -128,6 +130,18 @@ def load_db() -> dict:
 
 
 db = load_db()
+
+
+@st.cache_data(show_spinner=False)
+def _load_json(path: Path) -> dict:
+    """读取 JSON 数据文件（缺失时返回空结构）。"""
+    if not path.exists():
+        return {"meta": {}, "items": []}
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+poly_data = _load_json(POLY_FILE)      # 多糖/寡糖库
+srna_data = _load_json(SRNA_FILE)      # 小RNA与多肽库
 
 
 # ------------------------------------------------------------------ 通用组件
@@ -257,13 +271,15 @@ with st.sidebar:
     st.metric("活性成分", len(db["compounds"]))
     st.metric("预测靶点", len(db["targets"]))
     st.metric("关联疾病", len(db["diseases"]))
+    st.metric("大分子成分",
+              len(poly_data.get("items", [])) + len(srna_data.get("items", [])))
     st.caption(f"OB ≥ {m.get('ob_min', 30):g}% · DL ≥ {m.get('dl_min', 0.18):g} 筛选\n\n"
                "数据来源：TCMSP（成分 / 靶点 / SVM·RF 预测分）+ UniProt（基因符号与蛋白注释）"
                " + PubChem（化学结构）。结果为数据库预测，不构成临床建议。")
 
-tab_home, tab_herb, tab_comp, tab_tgt, tab_pred, tab_dis, tab_net = st.tabs(
-    ["📊 总览", "🌿 中药", "🧪 成分", "🎯 靶点", "🔬 靶点预测（含 3D 结构）",
-     "🩺 疾病", "🕸️ 四层网络图"])
+tab_home, tab_herb, tab_comp, tab_macro, tab_tgt, tab_pred, tab_dis, tab_net = st.tabs(
+    ["📊 总览", "🌿 中药", "🧪 成分", "🧬 大分子成分", "🎯 靶点",
+     "🔬 靶点预测（含 3D 结构）", "🩺 疾病", "🕸️ 四层网络图"])
 
 
 def _compound_row(mid: str) -> dict:
@@ -283,6 +299,24 @@ def _disease_chips(names: List[str], limit: int = 60) -> str:
     return "、".join(shown) + more
 
 
+def _macro_herb_table(srcs: List[str]) -> None:
+    """展示大分子来源中药在四层小分子网络中的规模（联动）。"""
+    link_srcs = [h for h in srcs if h in db["herbs"]]
+    if not link_srcs:
+        return
+    st.subheader("来源中药（联动四层小分子网络）")
+    rows = []
+    for h in link_srcs:
+        mids = db["herb_compounds"].get(h, [])
+        tgts = {t for m in mids for t in db["compound_targets"].get(m, [])}
+        dis = {d2 for t in tgts for d2 in db["target_diseases"].get(t, [])}
+        rows.append({"中药": h, "小分子活性成分": len(mids),
+                     "预测靶点": len(tgts), "关联疾病": len(dis)})
+    st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
+    st.caption("同一味中药的大分子成分与 TCMSP 小分子成分互为补充；"
+               "在“中药”页可检索上述小分子成分。")
+
+
 # ------------------------------------------------------------------ 总览
 with tab_home:
     st.header("TCMSP 全库 · 草药-成分-靶点-疾病四层数据库")
@@ -294,7 +328,11 @@ with tab_home:
         "- **靶点层**：成分预测作用靶点，已经 UniProt 标准化为基因符号"
         f"（{len(db['targets'])} 个，附 SVM / RF 预测分）；\n"
         "- **疾病层**：靶点-疾病关联（DrugBank 验证子集，"
-        f"{len(db['diseases'])} 种疾病）。")
+        f"{len(db['diseases'])} 种疾病）；\n"
+        "- **大分子板块**：另附文献整理的两个专业子库——中药多糖/寡糖库"
+        f"（{len(poly_data.get('items', []))} 条，收录单糖组成、糖苷键连接方式、分子量分布）"
+        "与中药小RNA与多肽库"
+        f"（{len(srna_data.get('items', []))} 条，面向植物外泌体跨物种调控研究）。")
     st.divider()
     c1, c2 = st.columns(2)
     with c1:
@@ -451,6 +489,165 @@ with tab_comp:
         dis_of = sorted({d2 for t in tids for d2 in db["target_diseases"].get(t, [])})
         with st.expander(f"经靶点关联的疾病（{len(dis_of)} 种）"):
             st.write(_disease_chips(dis_of) if dis_of else "—")
+
+# ------------------------------------------------------------------ 大分子成分
+with tab_macro:
+    st.header("中药大分子 / 生物大分子成分")
+    st.info("**数据性质说明**：本板块为大分子成分的**文献整理种子数据**"
+            "（非 TCMSP 原始字段，与小分子网络分开存储），分为两个子库："
+            "多糖/寡糖库（单糖组成 · 糖苷键连接方式 · 分子量分布）与"
+            "小RNA与多肽库（面向植物外泌体样囊泡的跨物种调控研究）。"
+            "组成比例、分子量与序列随产地/工艺差异较大，科研引用前请核对原始文献。",
+            icon="ℹ️")
+    sub_poly, sub_srna = st.tabs(["🍬 多糖 / 寡糖库", "🧬 小RNA与多肽库"])
+
+    # ---------------- 多糖/寡糖库 ----------------
+    with sub_poly:
+        items = poly_data.get("items", [])
+        kinds = poly_data.get("meta", {}).get("kinds", {})
+        sources = sorted({s for x in items for s in x.get("sources", [])})
+        if not items:
+            st.warning("未找到 data/polysaccharides.json，"
+                       "请运行 python build_macromolecules.py 生成。")
+        else:
+            c1, c2, c3, c4 = st.columns(4)
+            c1.metric("收录多糖/寡糖", len(items))
+            c2.metric("覆盖中药", len(sources))
+            c3.metric("多糖", kinds.get("多糖", 0))
+            c4.metric("寡糖", kinds.get("寡糖", 0))
+            cc1, cc2 = st.columns([1, 3])
+            with cc1:
+                st.subheader("类别分布")
+                st.bar_chart(pd.DataFrame(
+                    {"条目数": {k: n for k, n in kinds.items() if n}}))
+            with cc2:
+                st.subheader("多糖 / 寡糖清单")
+                kw = st.text_input("搜索（名称 / 英文名 / 来源中药 / 单糖组成）",
+                                   placeholder="例如：黄芪多糖 / glucan / 阿拉伯糖",
+                                   help="支持中英文、来源中药与单糖名称子串匹配",
+                                   key="poly_kw")
+                kf = st.selectbox("按类别筛选", ["全部"] + list(kinds),
+                                  help="多糖（DP>10）/ 寡糖（DP 2–10）", key="poly_kind")
+                sf = st.selectbox("按来源中药筛选", ["全部"] + sources, key="poly_src")
+                view = [x for x in items
+                        if (kf == "全部" or x.get("kind") == kf)
+                        and (sf == "全部" or sf in x.get("sources", []))]
+                if kw.strip():
+                    needle = kw.strip().lower()
+                    view = [x for x in view if needle in " ".join([
+                        x.get("name", ""), x.get("en", ""),
+                        " ".join(x.get("sources", [])),
+                        " ".join(x.get("monosaccharides", [])),
+                        x.get("linkage", ""),
+                        " ".join(x.get("activities", []))]).lower()]
+                st.caption(f"共 **{len(view)}** 条多糖/寡糖记录")
+                if view:
+                    poly_df = pd.DataFrame([{
+                        "编号": x.get("id", ""), "名称": x.get("name", ""),
+                        "英文名": x.get("en", ""), "类别": x.get("kind", ""),
+                        "来源中药": "、".join(x.get("sources", [])),
+                        "单糖组成": "、".join(x.get("monosaccharides", [])),
+                        "糖苷键连接方式": x.get("linkage", ""),
+                        "分子量分布": x.get("mw_distribution", ""),
+                        "主要活性": "、".join(x.get("activities", [])),
+                    } for x in view])
+                    st.dataframe(poly_df, hide_index=True, width="stretch",
+                                 height=min(28 * (len(poly_df) + 1), 520))
+                    csv_download(poly_df, "多糖/寡糖库", "polysaccharides")
+                poly_names = [x["name"] for x in view]
+                if poly_names:
+                    picked_p = st.selectbox("查看多糖/寡糖详情", poly_names,
+                                            index=param_option("poly", poly_names),
+                                            help="选中状态会写入网址，可分享给他人",
+                                            key="poly_pick")
+                    sync_param("poly", picked_p)
+                    px = next((x for x in view if x["name"] == picked_p), {})
+                    st.markdown(
+                        f"**英文名**：{px.get('en', '—')}　**类别**：{px.get('kind', '—')}　"
+                        f"**来源中药**：{'、'.join(px.get('sources', [])) or '—'}")
+                    st.markdown(f"**单糖组成**：{'、'.join(px.get('monosaccharides', [])) or '—'}")
+                    st.markdown(f"**糖苷键连接方式**：{px.get('linkage', '—')}")
+                    st.markdown(f"**分子量分布**：{px.get('mw_distribution', '—')}")
+                    st.markdown("**主要活性/用途**：" + "、".join(px.get("activities", [])))
+                    st.caption(f"**备注**：{px.get('note', '—')}\n\n"
+                               f"**数据来源**：{px.get('reference', '—')}")
+                    _macro_herb_table(px.get("sources", []))
+
+    # ---------------- 小RNA与多肽库 ----------------
+    with sub_srna:
+        items = srna_data.get("items", [])
+        kinds = srna_data.get("meta", {}).get("kinds", {})
+        sources = sorted({s for x in items for s in x.get("sources", [])})
+        if not items:
+            st.warning("未找到 data/smallrna_peptides.json，"
+                       "请运行 python build_macromolecules.py 生成。")
+        else:
+            c1, c2, c3, c4 = st.columns(4)
+            c1.metric("收录条目", len(items))
+            c2.metric("覆盖中药", len(sources))
+            c3.metric("miRNA", kinds.get("miRNA", 0))
+            c4.metric("多肽/蛋白/酶",
+                      kinds.get("多肽", 0) + kinds.get("蛋白质", 0) + kinds.get("酶", 0))
+            cc1, cc2 = st.columns([1, 3])
+            with cc1:
+                st.subheader("类别分布")
+                st.bar_chart(pd.DataFrame(
+                    {"条目数": {k: n for k, n in kinds.items() if n}}))
+            with cc2:
+                st.subheader("小RNA 与多肽清单")
+                kw = st.text_input("搜索（名称 / 英文名 / 来源中药 / 机制）",
+                                   placeholder="例如：MIR2911 / 外泌体 / 免疫调节",
+                                   help="支持中英文、来源中药与作用机制子串匹配",
+                                   key="srna_kw")
+                kf = st.selectbox("按类别筛选", ["全部"] + list(kinds),
+                                  help="miRNA / 多肽 / 蛋白质 / 酶", key="srna_kind")
+                sf = st.selectbox("按来源中药筛选", ["全部"] + sources, key="srna_src")
+                view = [x for x in items
+                        if (kf == "全部" or x.get("kind") == kf)
+                        and (sf == "全部" or sf in x.get("sources", []))]
+                if kw.strip():
+                    needle = kw.strip().lower()
+                    view = [x for x in view if needle in " ".join([
+                        x.get("name", ""), x.get("en", ""),
+                        " ".join(x.get("sources", [])), x.get("sequence", ""),
+                        x.get("delivery", ""), x.get("mechanism", ""),
+                        " ".join(x.get("activities", []))]).lower()]
+                st.caption(f"共 **{len(view)}** 条小RNA/多肽记录")
+                if view:
+                    srna_df = pd.DataFrame([{
+                        "编号": x.get("id", ""), "名称": x.get("name", ""),
+                        "英文名": x.get("en", ""), "类别": x.get("kind", ""),
+                        "来源中药": "、".join(x.get("sources", [])) or "（机制参照）",
+                        "序列/结构信息": x.get("sequence", ""),
+                        "长度/分子量": x.get("length", ""),
+                        "递送方式": x.get("delivery", ""),
+                        "跨物种作用机制": x.get("mechanism", ""),
+                        "主要活性": "、".join(x.get("activities", [])),
+                        "证据/文献": x.get("evidence", ""),
+                    } for x in view])
+                    st.dataframe(srna_df, hide_index=True, width="stretch",
+                                 height=min(28 * (len(srna_df) + 1), 520))
+                    csv_download(srna_df, "小RNA与多肽库", "smallrna_peptides")
+                srna_names = [x["name"] for x in view]
+                if srna_names:
+                    picked_s = st.selectbox("查看小RNA/多肽详情", srna_names,
+                                            index=param_option("srna", srna_names),
+                                            help="选中状态会写入网址，可分享给他人",
+                                            key="srna_pick")
+                    sync_param("srna", picked_s)
+                    sx = next((x for x in view if x["name"] == picked_s), {})
+                    st.markdown(
+                        f"**英文名**：{sx.get('en', '—')}　**类别**：{sx.get('kind', '—')}　"
+                        f"**来源中药**：{'、'.join(sx.get('sources', [])) or '（机制参照）'}")
+                    st.markdown(f"**序列/结构信息**：{sx.get('sequence', '—')}")
+                    st.markdown(f"**长度/分子量**：{sx.get('length', '—')}")
+                    st.markdown(f"**递送方式**：{sx.get('delivery', '—')}")
+                    st.markdown(f"**跨物种作用机制**：{sx.get('mechanism', '—')}")
+                    st.markdown("**主要活性/研究方向**：" + "、".join(sx.get("activities", [])))
+                    st.caption(f"**证据等级/文献**：{sx.get('evidence', '—')}\n\n"
+                               f"**备注**：{sx.get('note', '—')}\n\n"
+                               f"**数据来源**：{sx.get('reference', '—')}")
+                    _macro_herb_table(sx.get("sources", []))
 
 # ------------------------------------------------------------------ 靶点
 with tab_tgt:

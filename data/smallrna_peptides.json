@@ -1,0 +1,333 @@
+{
+  "meta": {
+    "version": 1,
+    "description": "中药小RNA与多肽库：面向植物外泌体样囊泡（PELNs）跨物种调控研究热点，收录 miRNA 与多肽/蛋白类成分（文献整理种子数据）",
+    "caveat": "序列字段需按原文核录；跨物种调控结论多处于体外/动物研究阶段，不代表临床疗效。",
+    "n_items": 16,
+    "kinds": {
+      "miRNA": 7,
+      "多肽": 4,
+      "蛋白质": 3,
+      "酶": 2
+    }
+  },
+  "items": [
+    {
+      "id": "SRNA0001",
+      "name": "金银花 MIR2911",
+      "en": "Honeysuckle MIR2911",
+      "kind": "miRNA",
+      "sources": [
+        "金银花"
+      ],
+      "sequence": "非典型植物 miRNA（精确成熟序列以原文为准，本条未核录）",
+      "length": "约 22 nt",
+      "delivery": "金银花汤剂中高稳定性富集；口服后进入小鼠血浆与肺组织",
+      "mechanism": "靶向甲型流感病毒 PB2、NS1 基因；亦报道靶向 EV71 VP1、VZV IE62",
+      "activities": [
+        "抗流感病毒",
+        "抗肠道病毒研究"
+      ],
+      "evidence": "Cell Research 2015（PMID 25287280）等",
+      "note": "植物 miRNA 跨物种调控的经典范例",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0002",
+      "name": "人参囊泡 miRNA pgi-MIR6136a-p3",
+      "en": "Ginseng vesicle miRNA pgi-MIR6136a-p3",
+      "kind": "miRNA",
+      "sources": [
+        "人参"
+      ],
+      "sequence": "人参来源囊泡样纳米颗粒内载 miRNA（精确序列以原文为准）",
+      "length": "约 22 nt",
+      "delivery": "人参来源囊泡样纳米颗粒（ginseng-derived vesicle-like nanoparticles）递送",
+      "mechanism": "跨物种递送后靶向 ELF3/NF-κB 信号轴，调控脓毒症固有免疫",
+      "activities": [
+        "抗脓毒症研究",
+        "免疫调控"
+      ],
+      "evidence": "J Nanobiotechnology（人参囊泡递送 miRNA 研究）",
+      "note": "中药囊泡跨物种递送的代表性机制研究",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0003",
+      "name": "生姜囊泡 miRNA 货物",
+      "en": "Ginger exosome-like nanovesicle miRNA cargo",
+      "kind": "miRNA",
+      "sources": [
+        "生姜"
+      ],
+      "sequence": "生姜来源 PELNs 携带的 miRNA 混合物（具体分子待核录）",
+      "length": "约 21–24 nt",
+      "delivery": "生姜来源类外泌体纳米囊泡（PELNs），脂质以磷脂酸 PA 为主",
+      "mechanism": "囊泡脂质介导结肠靶向递送，调控肠道炎症相关基因",
+      "activities": [
+        "结肠靶向递送研究",
+        "抗炎研究"
+      ],
+      "evidence": "PELNs 综述与生姜囊泡递送研究",
+      "note": "PELNs 作为天然核酸递送载体的代表",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0004",
+      "name": "甘草囊泡 miRNA 货物",
+      "en": "Licorice exosome-like nanovesicle miRNA cargo",
+      "kind": "miRNA",
+      "sources": [
+        "甘草"
+      ],
+      "sequence": "甘草来源 PELNs 携带的 miRNA 混合物（具体分子待核录）",
+      "length": "约 21–24 nt",
+      "delivery": "甘草来源类外泌体纳米囊泡",
+      "mechanism": "跨物种调控受体细胞基因表达（抗纤维化/抗病毒研究方向）",
+      "activities": [
+        "抗纤维化研究",
+        "抗病毒研究"
+      ],
+      "evidence": "植物源 PELNs 研究综述",
+      "note": "中药 PELNs 研究热点来源之一",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0005",
+      "name": "三七囊泡 miRNA 货物",
+      "en": "Notoginseng exosome-like nanovesicle miRNA cargo",
+      "kind": "miRNA",
+      "sources": [
+        "三七"
+      ],
+      "sequence": "三七来源 PELNs 携带的 miRNA 混合物（具体分子待核录）",
+      "length": "约 21–24 nt",
+      "delivery": "三七来源类外泌体纳米囊泡，经体内定向分布",
+      "mechanism": "激活 PI3K/Akt 信号通路（抗衰老/组织修复研究方向）",
+      "activities": [
+        "抗衰老研究",
+        "组织修复研究"
+      ],
+      "evidence": "中药细胞外囊泡研究综述",
+      "note": "PELNs 体内分布与通路调控研究案例",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0006",
+      "name": "红景天囊泡 miRNA 货物",
+      "en": "Rhodiola exosome-like nanovesicle miRNA cargo",
+      "kind": "miRNA",
+      "sources": [
+        "红景天"
+      ],
+      "sequence": "红景天来源 PELNs 携带的 miRNA 混合物（具体分子待核录）",
+      "length": "约 21–24 nt",
+      "delivery": "红景天来源类外泌体纳米囊泡",
+      "mechanism": "跨物种调控氧化应激与炎症相关通路（研究阶段）",
+      "activities": [
+        "抗氧化研究",
+        "抗疲劳研究"
+      ],
+      "evidence": "植物源 PELNs 研究综述",
+      "note": "高山药用植物囊泡研究代表",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0007",
+      "name": "大米 MIR168a（机制参照）",
+      "en": "Rice MIR168a (mechanistic reference)",
+      "kind": "miRNA",
+      "sources": [],
+      "sequence": "植物保守 miRNA（序列见 miRBase）",
+      "length": "约 21 nt",
+      "delivery": "经消化道吸收进入循环（非中药，作机制参照）",
+      "mechanism": "靶向小鼠 LDLRAP1，调控血浆低密度脂蛋白清除",
+      "activities": [
+        "跨物种调控机制参照"
+      ],
+      "evidence": "Cell Research 2012（张辰宇团队）",
+      "note": "非中药条目，仅作跨物种调控机制参照",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0008",
+      "name": "天花粉蛋白",
+      "en": "Trichosanthin",
+      "kind": "蛋白质",
+      "sources": [
+        "天花粉"
+      ],
+      "sequence": "单链核糖体失活蛋白（RIP），具 RNA N-糖苷酶活性",
+      "length": "约 27 kDa",
+      "delivery": "直接给药（非囊泡依赖）",
+      "mechanism": "切割真核核糖体 28S rRNA，抑制蛋白合成（抗肿瘤/抗病毒研究）",
+      "activities": [
+        "抗肿瘤研究",
+        "抗病毒研究"
+      ],
+      "evidence": "中药化学与药理学文献",
+      "note": "毒理与临床使用需严格评估，不作日常药用建议",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0009",
+      "name": "半夏凝集素蛋白",
+      "en": "Pinellia ternata agglutinin",
+      "kind": "蛋白质",
+      "sources": [
+        "半夏"
+      ],
+      "sequence": "甘露糖结合凝集素",
+      "length": "约 44 kDa",
+      "delivery": "直接给药",
+      "mechanism": "凝集素样免疫识别与抗肿瘤研究方向",
+      "activities": [
+        "抗肿瘤研究",
+        "免疫研究"
+      ],
+      "evidence": "中药化学文献",
+      "note": "半夏刺激性成分相关蛋白，需炮制减毒",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0010",
+      "name": "灵芝免疫调节蛋白 LZ-8",
+      "en": "Ganoderma lucidum immunomodulatory protein (LZ-8)",
+      "kind": "蛋白质",
+      "sources": [
+        "灵芝"
+      ],
+      "sequence": "真菌免疫调节蛋白家族（FIP），具免疫球蛋白样折叠",
+      "length": "约 13 kDa",
+      "delivery": "直接给药/口服研究",
+      "mechanism": "结合免疫细胞表面受体，调节免疫应答（跨物种免疫调节）",
+      "activities": [
+        "免疫调节",
+        "抗炎研究"
+      ],
+      "evidence": "真菌免疫调节蛋白研究文献",
+      "note": "真菌来源小分子量免疫调节蛋白",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0011",
+      "name": "阿胶胶原蛋白肽",
+      "en": "Donkey-hide gelatin collagen peptide",
+      "kind": "多肽",
+      "sources": [
+        "阿胶"
+      ],
+      "sequence": "胶原蛋白水解所得小分子肽段混合物（Gly-Pro-Hyp 特征肽段）",
+      "length": "约 1–10 kDa",
+      "delivery": "口服吸收（肽段转运）",
+      "mechanism": "提供甘氨酸/脯氨酸/羟脯氨酸，参与胶原合成与造血微环境调节",
+      "activities": [
+        "补血",
+        "皮肤保湿研究"
+      ],
+      "evidence": "阿胶肽研究文献",
+      "note": "大分子胶原蛋白经水解制得的多肽部位",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0012",
+      "name": "鹿茸多肽",
+      "en": "Velvet antler polypeptide",
+      "kind": "多肽",
+      "sources": [
+        "鹿茸"
+      ],
+      "sequence": "鹿茸提取物中多肽组分（含 IGF-1 样活性肽研究报道）",
+      "length": "约 1–10 kDa",
+      "delivery": "口服/提取物给药",
+      "mechanism": "促生长与抗疲劳相关通路（研究阶段）",
+      "activities": [
+        "补肾壮阳",
+        "抗疲劳研究"
+      ],
+      "evidence": "鹿茸化学成分研究文献",
+      "note": "鹿茸同时含小分子氨基酸与肽类",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0013",
+      "name": "人参多肽",
+      "en": "Ginseng polypeptide",
+      "kind": "多肽",
+      "sources": [
+        "人参"
+      ],
+      "sequence": "人参提取物中低分子量肽类组分",
+      "length": "约 1–10 kDa",
+      "delivery": "口服/提取物给药",
+      "mechanism": "免疫调节与抗疲劳研究方向",
+      "activities": [
+        "抗疲劳研究",
+        "免疫调节"
+      ],
+      "evidence": "人参化学成分研究文献",
+      "note": "与人参多糖、皂苷并列的大分子/小分子组分",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0014",
+      "name": "黄芪多肽",
+      "en": "Astragalus polypeptide",
+      "kind": "多肽",
+      "sources": [
+        "黄芪"
+      ],
+      "sequence": "黄芪提取物中低分子量肽类组分",
+      "length": "约 1–10 kDa",
+      "delivery": "口服/提取物给药",
+      "mechanism": "免疫调节与抗氧化研究方向",
+      "activities": [
+        "免疫调节研究",
+        "抗氧化"
+      ],
+      "evidence": "黄芪化学成分研究文献",
+      "note": "与黄芪多糖互补的大分子组分",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0015",
+      "name": "木瓜蛋白酶",
+      "en": "Papain",
+      "kind": "酶",
+      "sources": [
+        "木瓜"
+      ],
+      "sequence": "半胱氨酸蛋白酶（催化 Cys-His-Asn 三联体）",
+      "length": "约 23 kDa",
+      "delivery": "直接给药/工业与药用酶",
+      "mechanism": "水解蛋白质肽键（助消化、清创研究）",
+      "activities": [
+        "蛋白水解",
+        "消化辅助"
+      ],
+      "evidence": "酶学与中药化学文献",
+      "note": "木瓜乳汁特征酶",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    },
+    {
+      "id": "SRNA0016",
+      "name": "蜂蜜葡萄糖氧化酶",
+      "en": "Glucose oxidase from honey",
+      "kind": "酶",
+      "sources": [
+        "蜂蜜"
+      ],
+      "sequence": "黄素蛋白，催化葡萄糖氧化生成葡萄糖酸与过氧化氢",
+      "length": "约 150 kDa",
+      "delivery": "蜂蜜中原位存在",
+      "mechanism": "产生过氧化氢形成抗菌微环境（跨物种抗菌机制）",
+      "activities": [
+        "抗菌",
+        "保鲜"
+      ],
+      "evidence": "蜂蜜酶学研究文献",
+      "note": "蜂蜜过氧化氢抗菌机制相关酶",
+      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+    }
+  ]
+}
