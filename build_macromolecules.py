@@ -350,6 +350,8 @@ def main() -> None:
                       "本库为定性/半定量整理，精确摩尔比与结构式请核对原始文献。",
             "n_items": len(poly_items),
             "kinds": {k: sum(1 for x in poly_items if x["kind"] == k) for k in ("多糖", "寡糖")},
+            "source": "公开文献报道整理（种子数据）；每条记录附 reference 字段",
+            "generated_by": "build_macromolecules.py",
         },
         "items": poly_items,
     })
@@ -371,6 +373,8 @@ def main() -> None:
             "n_items": len(srna_items),
             "kinds": {k: sum(1 for x in srna_items if x["kind"] == k)
                       for k in ("miRNA", "多肽", "蛋白质", "酶")},
+            "source": "公开文献报道整理（种子数据）；每条记录附 evidence / reference 字段",
+            "generated_by": "build_macromolecules.py",
         },
         "items": srna_items,
     })

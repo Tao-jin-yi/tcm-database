@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "generated_by": "enrich_macro_processing.py",
+  "source": "TCMSP 全库 + 《中国药典》2020 年版药材目录 + PubMed E-utilities",
+  "checks": "药材解析 / herb_info 完整性 / in_tcmsp 一致性 / 数值范围与方向 / 文献题录字段与 URL 一致性 / 证据等级统计"
+ },
+ "stats": {
+  "polysaccharides": {
+   "n_items": 37,
+   "with_references": 37,
+   "citations": 98,
+   "unique_pmids": 97,
+   "evidence_levels": {
+    "literature_seed": 37,
+    "literature_reported": 0,
+    "qualitative_trend": 0
+   }
+  },
+  "smallrna_peptides": {
+   "n_items": 16,
+   "with_references": 16,
+   "citations": 44,
+   "unique_pmids": 44,
+   "evidence_levels": {
+    "literature_seed": 16,
+    "literature_reported": 0,
+    "qualitative_trend": 0
+   }
+  },
+  "time_courses": {
+   "n_items": 140,
+   "with_references": 140,
+   "citations": 389,
+   "unique_pmids": 315,
+   "evidence_levels": {
+    "literature_seed": 0,
+    "literature_reported": 0,
+    "qualitative_trend": 140
+   }
+  },
+  "processing": {
+   "n_items": 148,
+   "with_references": 148,
+   "citations": 415,
+   "unique_pmids": 361,
+   "evidence_levels": {
+    "literature_seed": 0,
+    "literature_reported": 22,
+    "qualitative_trend": 126
+   }
+  },
+  "compatibility": {
+   "n_items": 88,
+   "with_references": 88,
+   "citations": 496,
+   "unique_pmids": 216,
+   "evidence_levels": {
+    "literature_seed": 0,
+    "literature_reported": 0,
+    "qualitative_trend": 88
+   }
+  }
+ },
+ "n_error": 0,
+ "n_warn": 0,
+ "issues": []
+}

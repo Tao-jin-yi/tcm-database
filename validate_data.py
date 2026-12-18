@@ -119,6 +119,88 @@ def check_network() -> None:
     stats["structure_coverage"] = f"{len(structs)}/{len(comp_ids)}"
 
 
+# ---------------------------------------------------------------- 全库网络
+def check_network_full() -> None:
+    """全库数据集（network_full.json）：结构完整性 + 引用一致性。
+
+    该文件含全部成分（未做 OB/DL 过滤），故不做阈值判定，
+    只核查节点/边的一致性、meta 统计与实际是否吻合、注释覆盖率。
+    """
+    net = load("network_full.json")
+    nodes, edges = net["nodes"], net["edges"]
+    ids: set[str] = set()
+    dup: list[str] = []
+    by_label: dict[str, int] = defaultdict(int)
+    for n in nodes:
+        d = n.get("data", {})
+        nid = d.get("id")
+        if not nid:
+            issue("error", "network_full", "节点缺少 id", str(d)[:80])
+            continue
+        if nid in ids:
+            dup.append(nid)
+        ids.add(nid)
+        by_label[d.get("label", "?")] += 1
+        if not d.get("name"):
+            issue("warn", "network_full", "节点缺少 name", nid)
+    if dup:
+        issue("error", "network_full", f"节点 id 重复 {len(dup)} 个", str(dup[:5]))
+
+    seen: set[tuple] = set()
+    dangling = dup_edge = 0
+    edge_label: Counter = Counter()
+    for e in edges:
+        d = e.get("data", {})
+        s, t, lab = d.get("source"), d.get("target"), d.get("label")
+        edge_label[lab] += 1
+        if s not in ids or t not in ids:
+            dangling += 1
+        if s == t:
+            issue("error", "network_full", "自环边", f"{lab}: {s}")
+        key = (s, t, lab)
+        if key in seen:
+            dup_edge += 1
+        seen.add(key)
+        if lab == "CONTAINS" and not (str(s).startswith("HERB::") and str(t).startswith("MOL")):
+            issue("error", "network_full", "CONTAINS 边方向异常", f"{s}->{t}")
+        elif lab == "TARGETS" and not (str(s).startswith("MOL") and str(t).startswith("TGT::")):
+            issue("error", "network_full", "TARGETS 边方向异常", f"{s}->{t}")
+        elif lab == "INDICATES" and not (str(s).startswith("TGT::") and str(t).startswith("DIS::")):
+            issue("error", "network_full", "INDICATES 边方向异常", f"{s}->{t}")
+    if dangling:
+        issue("error", "network_full", f"{dangling} 条边引用不存在的节点")
+    if dup_edge:
+        issue("error", "network_full", f"{dup_edge} 条重复边")
+
+    m = net.get("meta", {})
+    checks = [("n_herbs", by_label.get("HERB", 0)),
+              ("n_compounds", by_label.get("COMPOUND", 0)),
+              ("n_targets", by_label.get("TARGET", 0)),
+              ("n_diseases", by_label.get("DISEASE", 0)),
+              ("n_contains", edge_label.get("CONTAINS", 0)),
+              ("n_targets_edges", edge_label.get("TARGETS", 0)),
+              ("n_indicates_edges", edge_label.get("INDICATES", 0))]
+    for key, actual in checks:
+        if m.get(key) != actual:
+            issue("error", "network_full", f"meta.{key} 与实际不符",
+                  f"meta={m.get(key)} 实际={actual}")
+
+    tinfo = load("target_info.json")
+    tgt_names = [n["data"]["name"] for n in nodes if n["data"]["label"] == "TARGET"]
+    covered = sum(1 for t in tgt_names if t.upper() in tinfo)
+    structs = load("compound_structures.json")
+    comp_ids = [n["data"]["id"] for n in nodes if n["data"]["label"] == "COMPOUND"]
+    with_struct = sum(1 for c in comp_ids if c in structs)
+    active = sum(1 for n in nodes if n["data"]["label"] == "COMPOUND"
+                 and n["data"].get("active"))
+    stats["network_full"] = {
+        "nodes": dict(by_label), "edges": dict(edge_label),
+        "active_compounds": active,
+        "target_info_coverage": f"{covered}/{len(tgt_names)}",
+        "structure_coverage": f"{with_struct}/{len(comp_ids)}",
+    }
+
+
 # ---------------------------------------------------------------- 大分子库
 def check_macromolecules() -> None:
     herbs = {n["data"]["name"] for n in load("network.json")["nodes"]
@@ -177,47 +259,64 @@ def check_processing() -> None:
         if key in seen:
             issue("warn", "time_courses", "重复记录", str(key))
         seen.add(key)
-        if len(x["time_points"]) != len(x["values"]):
-            issue("error", "time_courses", "时间点与数值长度不一致", str(key))
-        if x["time_points"] != [0, 20, 40, 60, 90, 120]:
-            issue("error", "time_courses", "时间点不规范", str(key))
-        if any(not (0 <= v <= 100) for v in x["values"]):
-            issue("error", "time_courses", "数值超出 0-100", str(key))
-        if max(x["values"]) != 100:
-            issue("warn", "time_courses", "未按最大值归一化到 100", str(key))
+        if x.get("evidence_level") != "qualitative_trend":
+            issue("error", "time_courses", "时间曲线应为定性趋势（示意数值已移除）", str(key))
+        if "values" in x or "time_points" in x:
+            issue("error", "time_courses", "定性趋势条目不应携带数值", str(key))
+        if not x.get("trend") or not x.get("shape"):
+            issue("error", "time_courses", "缺少趋势/溶出形状标注", str(key))
         if x["herb"] not in herbs:
             issue("warn", "time_courses", "中药未被 TCMSP 收录（文献数据本身有效）", x["herb"])
     stats["time_courses"] = len(tc)
 
     pr = d["processing"]
     seen = set()
+    n_values = 0
     for x in pr:
         key = (x["herb"], x["compound"], tuple(x["forms"]))
         if key in seen:
             issue("warn", "processing", "重复记录", str(key))
         seen.add(key)
-        if len(x["forms"]) != len(x["values"]):
-            issue("error", "processing", "炮制品数量与数值数量不一致", str(key))
         if len(set(x["forms"])) != len(x["forms"]):
             issue("error", "processing", "炮制品名称重复", str(key))
-        # 生品归一化为 100，制品可高于 100（相对增加），上限 300 防止录入错误
-        if any(not (0 <= v <= 300) for v in x["values"]):
-            issue("error", "processing", "数值超出合理范围 0-300", str(key))
-        # 下降型以生品=100 归一化；上升型（如 5-HMF 生成）以最大值=100 归一化
-        if x["values"][0] != 100 and max(x["values"]) != 100:
-            issue("warn", "processing", "未按生品或最大值归一化为 100", str(key))
         if x["herb"] not in herbs:
             issue("warn", "processing", "中药未被 TCMSP 收录（文献数据本身有效）", x["herb"])
-        # 方向一致性
-        first, last = x["values"][0], x["values"][-1]
-        direction = x.get("direction", "")
-        if direction == "下降" and not last < first:
-            issue("error", "processing", "标注下降但数值未下降", str(key))
-        if direction == "上升" and not last > first:
-            issue("error", "processing", "标注上升但数值未上升", str(key))
-        if x.get("evidence") not in ("文献常见报道", "文献趋势整理（示意，待核校）"):
+        lv = x.get("evidence_level")
+        if lv == "literature_reported":
+            # 仅「文献常见报道」条目保留归一化趋势值
+            vals = x.get("values")
+            if x.get("evidence") != "文献常见报道":
+                issue("error", "processing", "证据等级与 evidence 字段不一致", str(key))
+            if not vals:
+                issue("error", "processing", "文献常见报道条目缺少趋势值", str(key))
+            elif len(x["forms"]) != len(vals):
+                issue("error", "processing", "炮制品数量与数值数量不一致", str(key))
+            else:
+                n_values += 1
+                # 生品归一化为 100，制品可高于 100（相对增加），上限 300 防止录入错误
+                if any(not (0 <= v <= 300) for v in vals):
+                    issue("error", "processing", "数值超出合理范围 0-300", str(key))
+                # 下降型以生品=100 归一化；上升型（如 5-HMF 生成）以最大值=100 归一化
+                if vals[0] != 100 and max(vals) != 100:
+                    issue("warn", "processing", "未按生品或最大值归一化为 100", str(key))
+                first, last = vals[0], vals[-1]
+                direction = x.get("direction", "")
+                if direction == "下降" and not last < first:
+                    issue("error", "processing", "标注下降但数值未下降", str(key))
+                if direction == "上升" and not last > first:
+                    issue("error", "processing", "标注上升但数值未上升", str(key))
+        elif lv == "qualitative_trend":
+            if "values" in x:
+                issue("error", "processing", "定性趋势条目不应携带数值", str(key))
+            if not x.get("direction"):
+                issue("warn", "processing", "定性趋势条目缺少方向标注", str(key))
+        else:
             issue("warn", "processing", "证据等级标注不规范", str(key))
     stats["processing"] = len(pr)
+    stats["processing_with_values"] = n_values
+    if n_values != d["meta"].get("n_core_evidence"):
+        issue("error", "processing", "meta.n_core_evidence 与含趋势值条目数不符",
+              f"{d['meta'].get('n_core_evidence')} != {n_values}")
 
     cp = d["compatibility"]
     seen = set()
@@ -226,10 +325,12 @@ def check_processing() -> None:
         if key in seen:
             issue("warn", "compatibility", "重复记录", str(key))
         seen.add(key)
-        if x["single"] != 100:
-            issue("warn", "compatibility", "单味未归一化为 100", str(key))
-        if x["change"] == "升高" and x["combined"] <= x["single"]:
-            issue("error", "compatibility", "标注升高但未升高", str(key))
+        if x.get("evidence_level") != "qualitative_trend":
+            issue("error", "compatibility", "配伍增溶应为定性趋势（示意数值已移除）", str(key))
+        if any(k in x for k in ("single", "combined", "values")):
+            issue("error", "compatibility", "定性趋势条目不应携带数值", str(key))
+        if not x.get("change"):
+            issue("error", "compatibility", "缺少方向标注", str(key))
         if len(x["herbs"]) < 2:
             issue("warn", "compatibility", "涉及中药少于 2 味", str(key))
         miss = [h for h in x["herbs"] if h not in herbs]
@@ -246,8 +347,74 @@ def check_processing() -> None:
     stats["overlap_poly_processing"] = len(overlap)
 
 
+# ---------------------------------------------------------------- 文献层
+def check_literature() -> None:
+    """文献题录与文献证据（PubMed）的一致性核查。"""
+    lit = load("literature.json")
+    n_items = n_cites = 0
+    for b, blk in lit.get("boards", {}).items():
+        if not blk.get("items"):
+            issue("error", "literature", f"板块 {b} 无文献条目")
+        for it in blk.get("items", []):
+            n_items += 1
+            for c in it.get("citations", []):
+                n_cites += 1
+                for f in ("pmid", "title", "url"):
+                    if not c.get(f):
+                        issue("error", "literature", f"题录缺少 {f}",
+                              f"{b}/{it.get('name')}")
+                if c.get("pmid") and not c["url"].endswith(f"{c['pmid']}/"):
+                    issue("error", "literature", "题录 URL 与 PMID 不一致", c["url"])
+    lm = lit.get("meta", {})
+    if lm.get("n_citations") != n_cites:
+        issue("error", "literature", "meta.n_citations 与实际不符",
+              f"{lm.get('n_citations')} != {n_cites}")
+
+    ev = load("literature_evidence.json")
+    em = ev.get("meta", {})
+    evs = ev.get("evidence", [])
+    if em.get("n_evidence") != len(evs):
+        issue("error", "literature_evidence", "meta.n_evidence 与实际不符",
+              f"{em.get('n_evidence')} != {len(evs)}")
+    for e in evs:
+        for f in ("pmid", "title", "url", "sentence", "subject", "object", "relation"):
+            if not e.get(f):
+                issue("error", "literature_evidence", f"证据缺少 {f}",
+                      e.get("id", "?"))
+        if e.get("pmid") and e["url"] != (
+                f"https://pubmed.ncbi.nlm.nih.gov/{e['pmid']}/"):
+            issue("error", "literature_evidence", "证据 URL 与 PMID 不一致", e["url"])
+        if len(e.get("sentence", "")) > 600:
+            issue("warn", "literature_evidence", "证据句子过长", e.get("id", "?"))
+    stats["literature"] = {
+        "boards": len(lit.get("boards", {})), "items": n_items,
+        "citations": n_cites,
+    }
+    edge_rels = ("CONTAINS", "TARGETS", "INDICATES")
+    stats["literature_evidence"] = {
+        "total": len(evs),
+        "in_tcmsp": sum(1 for e in evs if e.get("in_tcmsp")),
+        "new_from_literature": sum(1 for e in evs if not e.get("in_tcmsp")
+                                   and e.get("relation") in edge_rels),
+        "mentions_disease": sum(1 for e in evs
+                                if e.get("relation") == "MENTIONS_DISEASE"),
+    }
+    if em.get("n_new_from_literature") != stats["literature_evidence"]["new_from_literature"]:
+        issue("error", "literature_evidence", "meta.n_new_from_literature 与实际不符",
+              f"{em.get('n_new_from_literature')} != "
+              f"{stats['literature_evidence']['new_from_literature']}")
+    if em.get("n_in_tcmsp") != stats["literature_evidence"]["in_tcmsp"]:
+        issue("error", "literature_evidence", "meta.n_in_tcmsp 与实际不符",
+              f"{em.get('n_in_tcmsp')} != {stats['literature_evidence']['in_tcmsp']}")
+
+
 def main() -> None:
     check_network()
+    check_network()
+    if (DATA / "network_full.json").exists():
+        check_network_full()
+    if (DATA / "literature.json").exists() and (DATA / "literature_evidence.json").exists():
+        check_literature()
     check_macromolecules()
     check_processing()
 

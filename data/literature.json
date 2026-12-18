@@ -1,0 +1,2054 @@
+{
+ "meta": {
+  "source": "PubMed（NCBI E-utilities：esearch / esummary / efetch）",
+  "generated_by": "fetch_literature.py",
+  "generated_at": "2026-12-17",
+  "note": "全部题录为 PubMed 实时检索结果，未做任何人工编造；CNKI / 万方为订阅库，无公开接口，网站仅提供检索入口。",
+  "retmax_per_item": 3,
+  "n_queries": 39,
+  "n_citations": 108
+ },
+ "boards": {
+  "herb": {
+   "title": "中药",
+   "db_note": "TCMSP 药材条目与成分关联",
+   "items": [
+    {
+     "name": "海参",
+     "term": "Sea Cucumber",
+     "db_value": "586 个成分",
+     "query": "\"Sea Cucumber\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 10,
+     "citations": [
+      {
+       "pmid": "33142629",
+       "title": "Immunomodulatory effects of fucosylated chondroitin sulfate from Stichopus chloronotus on RAW 264.7 cells",
+       "journal": "Carbohydrate polymers",
+       "year": "2021",
+       "authors": [
+        "Jiang S",
+        "Yin H",
+        "Qi X"
+       ],
+       "doi": "10.1016/j.carbpol.2020.117088",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/33142629/",
+       "doi_url": "https://doi.org/10.1016/j.carbpol.2020.117088"
+      },
+      {
+       "pmid": "27852126",
+       "title": "Traditional Chinese Medicine, Food Therapy, and Hypertension Control: A Narrative Review of Chinese Literature",
+       "journal": "The American journal of Chinese medicine",
+       "year": "2016",
+       "authors": [
+        "Zou P"
+       ],
+       "doi": "10.1142/S0192415X16500889",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/27852126/",
+       "doi_url": "https://doi.org/10.1142/S0192415X16500889"
+      },
+      {
+       "pmid": "39222781",
+       "title": "Identification and molecular mechanism of the anti-inflammatory effect of sea cucumber peptides: Network pharmacology, molecular docking and animal experiments",
+       "journal": "International journal of biological macromolecules",
+       "year": "2024",
+       "authors": [
+        "Feng J",
+        "Wang H",
+        "Luo X"
+       ],
+       "doi": "10.1016/j.ijbiomac.2024.134958",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39222781/",
+       "doi_url": "https://doi.org/10.1016/j.ijbiomac.2024.134958"
+      }
+     ]
+    },
+    {
+     "name": "麻黄",
+     "term": "Ephedra Herba",
+     "db_value": "363 个成分",
+     "query": "\"Ephedra Herba\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 4,
+     "citations": [
+      {
+       "pmid": "37805293",
+       "title": "Herbal combinations against COVID-19: A network pharmacology, molecular docking and dynamics study",
+       "journal": "Journal of integrative medicine",
+       "year": "2023",
+       "authors": [
+        "Song JB",
+        "Zhao LQ",
+        "Wen HP"
+       ],
+       "doi": "10.1016/j.joim.2023.09.001",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37805293/",
+       "doi_url": "https://doi.org/10.1016/j.joim.2023.09.001"
+      },
+      {
+       "pmid": "32028237",
+       "title": "Data mining and systematic pharmacology to reveal the mechanisms of traditional Chinese medicine in Mycoplasma pneumoniae pneumonia treatment",
+       "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+       "year": "2020",
+       "authors": [
+        "Sun JH",
+        "Sun F",
+        "Yan B"
+       ],
+       "doi": "10.1016/j.biopha.2020.109900",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/32028237/",
+       "doi_url": "https://doi.org/10.1016/j.biopha.2020.109900"
+      },
+      {
+       "pmid": "40788334",
+       "title": "Chemical and pharmaceutical evaluation of roasted Ephedra herba and elucidation of the health hazards caused by white smoke generated during processing",
+       "journal": "Journal of natural medicines",
+       "year": "2025",
+       "authors": [
+        "Matsuda K",
+        "Shibano M"
+       ],
+       "doi": "10.1007/s11418-025-01938-y",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40788334/",
+       "doi_url": "https://doi.org/10.1007/s11418-025-01938-y"
+      }
+     ]
+    },
+    {
+     "name": "菊花",
+     "term": "Chrysanthemi Flos",
+     "db_value": "359 个成分",
+     "query": "\"Chrysanthemi Flos\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 12,
+     "citations": [
+      {
+       "pmid": "28506900",
+       "title": "Chinese materia medica used in medicinal diets",
+       "journal": "Journal of ethnopharmacology",
+       "year": "2017",
+       "authors": [
+        "Tan F",
+        "Chen Y",
+        "Tan X"
+       ],
+       "doi": "10.1016/j.jep.2017.05.021",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/28506900/",
+       "doi_url": "https://doi.org/10.1016/j.jep.2017.05.021"
+      },
+      {
+       "pmid": "31005811",
+       "title": "An integration of UPLC-DAD/ESI-Q-TOF MS, GC-MS, and PCA analysis for quality evaluation and identification of cultivars of Chrysanthemi Flos (Juhua)",
+       "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+       "year": "2019",
+       "authors": [
+        "Nie J",
+        "Xiao L",
+        "Zheng L"
+       ],
+       "doi": "10.1016/j.phymed.2018.12.026",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/31005811/",
+       "doi_url": "https://doi.org/10.1016/j.phymed.2018.12.026"
+      },
+      {
+       "pmid": "30111022",
+       "title": "[Research and application of quality standard for standard decoction of Chrysanthemi Flos]",
+       "journal": "Zhongguo Zhong yao za zhi = Zhongguo zhongyao zazhi = China journal of Chinese materia medica",
+       "year": "2018",
+       "authors": [
+        "Hao YD",
+        "Li DH",
+        "Wang JN"
+       ],
+       "doi": "10.19540/j.cnki.cjcmm.2018.0086",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30111022/",
+       "doi_url": "https://doi.org/10.19540/j.cnki.cjcmm.2018.0086"
+      }
+     ]
+    },
+    {
+     "name": "柴胡",
+     "term": "Radix Bupleuri",
+     "db_value": "349 个成分",
+     "query": "\"Radix Bupleuri\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 101,
+     "citations": [
+      {
+       "pmid": "37277081",
+       "title": "Saikosaponin B2 ameliorates depression-induced microglia activation by inhibiting ferroptosis-mediated neuroinflammation and ER stress",
+       "journal": "Journal of ethnopharmacology",
+       "year": "2023",
+       "authors": [
+        "Wang X",
+        "Li S",
+        "Yu J"
+       ],
+       "doi": "10.1016/j.jep.2023.116729",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37277081/",
+       "doi_url": "https://doi.org/10.1016/j.jep.2023.116729"
+      },
+      {
+       "pmid": "29956627",
+       "title": "Pharmacological Effects and Chemical Constituents of Bupleurum",
+       "journal": "Mini reviews in medicinal chemistry",
+       "year": "2019",
+       "authors": [
+        "Sun P",
+        "Li Y",
+        "Wei S"
+       ],
+       "doi": "10.2174/1871520618666180628155931",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/29956627/",
+       "doi_url": "https://doi.org/10.2174/1871520618666180628155931"
+      },
+      {
+       "pmid": "32957882",
+       "title": "Recent Progress in Saikosaponin Biosynthesis in Bupleurum",
+       "journal": "Current pharmaceutical biotechnology",
+       "year": "2021",
+       "authors": [
+        "Sui C",
+        "Han WJ",
+        "Zhu CR"
+       ],
+       "doi": "10.2174/1389201021999200918101248",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/32957882/",
+       "doi_url": "https://doi.org/10.2174/1389201021999200918101248"
+      }
+     ]
+    },
+    {
+     "name": "紫苏",
+     "term": "Perilla Frutescens",
+     "db_value": "328 个成分",
+     "query": "\"Perilla Frutescens\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 37,
+     "citations": [
+      {
+       "pmid": "40530331",
+       "title": "Perillaldehyde synergizes with ferroptosis inducers to promote ferroptotic cell death in gastric cancer",
+       "journal": "Frontiers in cell and developmental biology",
+       "year": "2025",
+       "authors": [
+        "Wang R",
+        "Cui JF",
+        "Lv J"
+       ],
+       "doi": "10.3389/fcell.2025.1598520",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40530331/",
+       "doi_url": "https://doi.org/10.3389/fcell.2025.1598520"
+      },
+      {
+       "pmid": "38159731",
+       "title": "Perilla frutescens: A new strategy for uranium decorporation",
+       "journal": "Chemosphere",
+       "year": "2024",
+       "authors": [
+        "Cao Y",
+        "Wang Z",
+        "Song W"
+       ],
+       "doi": "10.1016/j.chemosphere.2023.141066",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38159731/",
+       "doi_url": "https://doi.org/10.1016/j.chemosphere.2023.141066"
+      },
+      {
+       "pmid": "34119448",
+       "title": "Perilla (Perilla frutescens) leaf extract inhibits SARS-CoV-2 via direct virus inactivation",
+       "journal": "Biomedical journal",
+       "year": "2021",
+       "authors": [
+        "Tang WF",
+        "Tsai HP",
+        "Chang YH"
+       ],
+       "doi": "10.1016/j.bj.2021.01.005",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/34119448/",
+       "doi_url": "https://doi.org/10.1016/j.bj.2021.01.005"
+      }
+     ]
+    },
+    {
+     "name": "银杏叶",
+     "term": "Ginkgo Folium",
+     "db_value": "307 个成分",
+     "query": "\"Ginkgo Folium\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 13,
+     "citations": [
+      {
+       "pmid": "30131696",
+       "title": "The WT1/MVP-Mediated Stabilization on mTOR/AKT Axis Enhances the Effects of Cisplatin in Non-small Cell Lung Cancer by a Reformulated Yu Ping Feng San Herbal Preparation",
+       "journal": "Frontiers in pharmacology",
+       "year": "2018",
+       "authors": [
+        "Lou JS",
+        "Xia YT",
+        "Wang HY"
+       ],
+       "doi": "10.3389/fphar.2018.00853",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30131696/",
+       "doi_url": "https://doi.org/10.3389/fphar.2018.00853"
+      },
+      {
+       "pmid": "39353880",
+       "title": "Reconstruction of quality marker system for Ginkgo Folium tablet using UHPLC-Q-Orbitrap MS, quantum chemical calculation, network pharmacology, and molecular simulation",
+       "journal": "Phytochemical analysis : PCA",
+       "year": "2024",
+       "authors": [
+        "Chen B",
+        "Liu S",
+        "Li X"
+       ],
+       "doi": "10.1002/pca.3409",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39353880/",
+       "doi_url": "https://doi.org/10.1002/pca.3409"
+      },
+      {
+       "pmid": "34315132",
+       "title": "A network pharmacology approach to uncover the key ingredients in Ginkgo Folium and their anti-Alzheimer's disease mechanisms",
+       "journal": "Aging",
+       "year": "2021",
+       "authors": [
+        "Zeng P",
+        "Fang M",
+        "Zhao H"
+       ],
+       "doi": "10.18632/aging.203348",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/34315132/",
+       "doi_url": "https://doi.org/10.18632/aging.203348"
+      }
+     ]
+    },
+    {
+     "name": "枇杷叶",
+     "term": "Eriobotryae Folium",
+     "db_value": "304 个成分",
+     "query": "\"Eriobotryae Folium\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 6,
+     "citations": [
+      {
+       "pmid": "34895202",
+       "title": "Chloroplast genome sequencing based on genome skimming for identification of Eriobotryae Folium",
+       "journal": "BMC biotechnology",
+       "year": "2021",
+       "authors": [
+        "Li F",
+        "Xie X",
+        "Huang R"
+       ],
+       "doi": "10.1186/s12896-021-00728-0",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/34895202/",
+       "doi_url": "https://doi.org/10.1186/s12896-021-00728-0"
+      },
+      {
+       "pmid": "25204136",
+       "title": "[Analysis on principle of treatment of phlegm retention syndrome of Ma Peizhi based on apriori and clustering algorithm]",
+       "journal": "Zhongguo Zhong yao za zhi = Zhongguo zhongyao zazhi = China journal of Chinese materia medica",
+       "year": "2014",
+       "authors": [
+        "Wu JR",
+        "Guo WX",
+        "Zhang XM"
+       ],
+       "doi": "",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/25204136/",
+       "doi_url": ""
+      },
+      {
+       "pmid": "36289055",
+       "title": "Ultra-high-performance liquid chromatography quadrupole time-of-flight tandem mass spectrometry coupled with three-step data post-processing techniques for comprehensive profiling of the multiple components in Fufang Xianzhuli Ye",
+       "journal": "Phytochemical analysis : PCA",
+       "year": "2023",
+       "authors": [
+        "Wang L",
+        "Fu H",
+        "Li J"
+       ],
+       "doi": "10.1002/pca.3182",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/36289055/",
+       "doi_url": "https://doi.org/10.1002/pca.3182"
+      }
+     ]
+    },
+    {
+     "name": "芫荽",
+     "term": "Coriandri Sativi Herba",
+     "db_value": "297 个成分",
+     "query": "\"Coriandri Sativi Herba\"[Title/Abstract] AND (herbal[Title/Abstract] OR \"natural product\"[Title/Abstract] OR \"Chinese medicine\"[Title/Abstract])",
+     "query_relaxed": true,
+     "n_hits": 0,
+     "citations": []
+    },
+    {
+     "name": "甘草",
+     "term": "licorice",
+     "db_value": "280 个成分",
+     "query": "\"licorice\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 349,
+     "citations": [
+      {
+       "pmid": "36650621",
+       "title": "Herb-Drug Interactions and Their Impact on Pharmacokinetics: An Update",
+       "journal": "Current drug metabolism",
+       "year": "2023",
+       "authors": [
+        "Cheng W",
+        "Xia K",
+        "Wu S"
+       ],
+       "doi": "10.2174/1389200224666230116113240",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/36650621/",
+       "doi_url": "https://doi.org/10.2174/1389200224666230116113240"
+      },
+      {
+       "pmid": "38176667",
+       "title": "Network pharmacology mechanisms and experimental verification of licorice in the treatment of ulcerative colitis",
+       "journal": "Journal of ethnopharmacology",
+       "year": "2024",
+       "authors": [
+        "Kong J",
+        "Xiang Q",
+        "Ge W"
+       ],
+       "doi": "10.1016/j.jep.2023.117691",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38176667/",
+       "doi_url": "https://doi.org/10.1016/j.jep.2023.117691"
+      },
+      {
+       "pmid": "38301986",
+       "title": "Licorice flavonoid ameliorates ethanol-induced gastric ulcer in rats by suppressing apoptosis via PI3K/AKT signaling pathway",
+       "journal": "Journal of ethnopharmacology",
+       "year": "2024",
+       "authors": [
+        "Guo Y",
+        "Wu Y",
+        "Huang T"
+       ],
+       "doi": "10.1016/j.jep.2024.117739",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38301986/",
+       "doi_url": "https://doi.org/10.1016/j.jep.2024.117739"
+      }
+     ]
+    },
+    {
+     "name": "没药",
+     "term": "Myrrha",
+     "db_value": "276 个成分",
+     "query": "\"Myrrha\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 18,
+     "citations": [
+      {
+       "pmid": "26170886",
+       "title": "Review on the Applications and Molecular Mechanisms of Xihuang Pill in Tumor Treatment",
+       "journal": "Evidence-based complementary and alternative medicine : eCAM",
+       "year": "2015",
+       "authors": [
+        "Guo Q",
+        "Lin J",
+        "Liu R"
+       ],
+       "doi": "10.1155/2015/854307",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/26170886/",
+       "doi_url": "https://doi.org/10.1155/2015/854307"
+      },
+      {
+       "pmid": "29975948",
+       "title": "Antiestrogenic Activity of the Xi-Huang Formula for Breast Cancer by Targeting the Estrogen Receptor α",
+       "journal": "Cellular physiology and biochemistry : international journal of experimental cellular physiology, biochemistry, and pharmacology",
+       "year": "2018",
+       "authors": [
+        "Hao J",
+        "Jin Z",
+        "Zhu H"
+       ],
+       "doi": "10.1159/000491533",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/29975948/",
+       "doi_url": "https://doi.org/10.1159/000491533"
+      },
+      {
+       "pmid": "34951221",
+       "title": "[Ant i-inflammatory mechanism of active components in Olibanum and Myrrha based on network pharmacology and cell experiments]",
+       "journal": "Zhongguo Zhong yao za zhi = Zhongguo zhongyao zazhi = China journal of Chinese materia medica",
+       "year": "2021",
+       "authors": [
+        "Zhao ZZ",
+        "Li JS",
+        "Su SL"
+       ],
+       "doi": "10.19540/j.cnki.cjcmm.20210802.701",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/34951221/",
+       "doi_url": "https://doi.org/10.19540/j.cnki.cjcmm.20210802.701"
+      }
+     ]
+    }
+   ]
+  },
+  "compound": {
+   "title": "成分",
+   "db_note": "TCMSP 成分-靶点预测",
+   "items": [
+    {
+     "name": "quercetin",
+     "term": "quercetin",
+     "db_value": "152 个靶点",
+     "query": "\"quercetin\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 2426,
+     "citations": [
+      {
+       "pmid": "39765297",
+       "title": "Integrating network pharmacology to investigate the mechanism of quercetin's action through AKT inhibition in co-expressed genes associated with polycystic ovary syndrome and endometrial cancer",
+       "journal": "International journal of biological macromolecules",
+       "year": "2025",
+       "authors": [
+        "Li M",
+        "Cui Y",
+        "Wu X"
+       ],
+       "doi": "10.1016/j.ijbiomac.2025.139468",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39765297/",
+       "doi_url": "https://doi.org/10.1016/j.ijbiomac.2025.139468"
+      },
+      {
+       "pmid": "41109047",
+       "title": "Immunomodulatory effects of multiple traditional Chinese medicines on periodontitis: Multi-omics sequencing and network pharmacology",
+       "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+       "year": "2025",
+       "authors": [
+        "Chen BJ",
+        "Yang Q",
+        "Ai HP"
+       ],
+       "doi": "10.1016/j.phymed.2025.157407",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/41109047/",
+       "doi_url": "https://doi.org/10.1016/j.phymed.2025.157407"
+      },
+      {
+       "pmid": "34349502",
+       "title": "Network Pharmacology Prediction and Molecular Docking-Based Strategy to Discover the Potential Pharmacological Mechanism of Huai Hua San Against Ulcerative Colitis",
+       "journal": "Drug design, development and therapy",
+       "year": "2021",
+       "authors": [
+        "Liu J",
+        "Liu J",
+        "Tong X"
+       ],
+       "doi": "10.2147/DDDT.S319786",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/34349502/",
+       "doi_url": "https://doi.org/10.2147/DDDT.S319786"
+      }
+     ]
+    },
+    {
+     "name": "resveratrol",
+     "term": "resveratrol",
+     "db_value": "151 个靶点",
+     "query": "\"resveratrol\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 361,
+     "citations": [
+      {
+       "pmid": "30945475",
+       "title": "Traditional Chinese medicine as a cancer treatment: Modern perspectives of ancient but advanced science",
+       "journal": "Cancer medicine",
+       "year": "2019",
+       "authors": [
+        "Xiang Y",
+        "Guo Z",
+        "Zhu P"
+       ],
+       "doi": "10.1002/cam4.2108",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30945475/",
+       "doi_url": "https://doi.org/10.1002/cam4.2108"
+      },
+      {
+       "pmid": "39125368",
+       "title": "Investigating the Molecular Mechanisms of Resveratrol in Treating Cardiometabolic Multimorbidity: A Network Pharmacology and Bioinformatics Approach with Molecular Docking Validation",
+       "journal": "Nutrients",
+       "year": "2024",
+       "authors": [
+        "Gong W",
+        "Sun P",
+        "Li X"
+       ],
+       "doi": "10.3390/nu16152488",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39125368/",
+       "doi_url": "https://doi.org/10.3390/nu16152488"
+      },
+      {
+       "pmid": "38419106",
+       "title": "A review on traditional Chinese medicine natural products and acupuncture intervention for Alzheimer's disease based on the neuroinflammatory",
+       "journal": "Chinese medicine",
+       "year": "2024",
+       "authors": [
+        "Chen Z",
+        "Wang X",
+        "Du S"
+       ],
+       "doi": "10.1186/s13020-024-00900-6",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38419106/",
+       "doi_url": "https://doi.org/10.1186/s13020-024-00900-6"
+      }
+     ]
+    },
+    {
+     "name": "(-)-epigallocatechin-3-gallate",
+     "term": "(-)-epigallocatechin-3-gallate",
+     "db_value": "140 个靶点",
+     "query": "\"(-)-epigallocatechin-3-gallate\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 52,
+     "citations": [
+      {
+       "pmid": "38157643",
+       "title": "Natural products in traditional Chinese medicine: molecular mechanisms and therapeutic targets of renal fibrosis and state-of-the-art drug delivery systems",
+       "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+       "year": "2024",
+       "authors": [
+        "Song L",
+        "Zhang W",
+        "Tang SY"
+       ],
+       "doi": "10.1016/j.biopha.2023.116039",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38157643/",
+       "doi_url": "https://doi.org/10.1016/j.biopha.2023.116039"
+      },
+      {
+       "pmid": "26497887",
+       "title": "Melatonin as an Antioxidant for Stroke Neuroprotection",
+       "journal": "Cell transplantation",
+       "year": "2016",
+       "authors": [
+        "Watson N",
+        "Diamandis T",
+        "Gonzales-Portillo C"
+       ],
+       "doi": "10.3727/096368915X689749",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/26497887/",
+       "doi_url": "https://doi.org/10.3727/096368915X689749"
+      },
+      {
+       "pmid": "41009706",
+       "title": "Exploring the Therapeutic Potential of Epigallocatechin-3-gallate (Green Tea) in Periodontitis Using Network Pharmacology and Molecular Modeling Approach",
+       "journal": "International journal of molecular sciences",
+       "year": "2025",
+       "authors": [
+        "Kamaraj B"
+       ],
+       "doi": "10.3390/ijms26189144",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/41009706/",
+       "doi_url": "https://doi.org/10.3390/ijms26189144"
+      }
+     ]
+    },
+    {
+     "name": "progesterone",
+     "term": "progesterone",
+     "db_value": "105 个靶点",
+     "query": "\"progesterone\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 240,
+     "citations": [
+      {
+       "pmid": "38624108",
+       "title": "Cytochrome P450 Mining for Bufadienolide Diversification",
+       "journal": "ACS chemical biology",
+       "year": "2024",
+       "authors": [
+        "Lei X",
+        "Wang X",
+        "Xiong W"
+       ],
+       "doi": "10.1021/acschembio.4c00089",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38624108/",
+       "doi_url": "https://doi.org/10.1021/acschembio.4c00089"
+      },
+      {
+       "pmid": "34309341",
+       "title": "Advances in the medical treatment of adolescent endometriosis",
+       "journal": "Minerva pediatrics",
+       "year": "2023",
+       "authors": [
+        "Yang L",
+        "Yu J",
+        "Zhang S"
+       ],
+       "doi": "10.23736/S2724-5276.21.06375-8",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/34309341/",
+       "doi_url": "https://doi.org/10.23736/S2724-5276.21.06375-8"
+      },
+      {
+       "pmid": "40861072",
+       "title": "Is integrative therapy of traditional Chinese medicine and progesterone capsule more effective than monotherapies in oligomenorrhea and hypomenorrhea? Evidence based on a multi-center randomized controlled trial and metabolomic profile",
+       "journal": "Journal of translational internal medicine",
+       "year": "2025",
+       "authors": [
+        "Ding X",
+        "Tao T",
+        "Fu J"
+       ],
+       "doi": "10.1515/jtim-2025-0027",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40861072/",
+       "doi_url": "https://doi.org/10.1515/jtim-2025-0027"
+      }
+     ]
+    },
+    {
+     "name": "nicotine",
+     "term": "nicotine",
+     "db_value": "99 个靶点",
+     "query": "\"nicotine\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 32,
+     "citations": [
+      {
+       "pmid": "1634485",
+       "title": "Acupuncture--a critical evaluation",
+       "journal": "The Journal of the Association of Physicians of India",
+       "year": "1992",
+       "authors": [
+        "Joshi YM"
+       ],
+       "doi": "",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/1634485/",
+       "doi_url": ""
+      },
+      {
+       "pmid": "38432393",
+       "title": "Moscatilin inhibits vascular calcification by activating IL13RA2-dependent inhibition of STAT3 and attenuating the WNT3/β-catenin signalling pathway",
+       "journal": "Journal of advanced research",
+       "year": "2025",
+       "authors": [
+        "Zhang T",
+        "Zhu M",
+        "Ma J"
+       ],
+       "doi": "10.1016/j.jare.2024.02.020",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38432393/",
+       "doi_url": "https://doi.org/10.1016/j.jare.2024.02.020"
+      },
+      {
+       "pmid": "41368332",
+       "title": "Exploring Molecular Targets of Quercetin for the Treatment of Nicotine-Related Oral Carcinoma: A Network Pharmacology Analysis and In Vitro Study",
+       "journal": "Food science & nutrition",
+       "year": "2025",
+       "authors": [
+        "Guo X",
+        "Sun Z",
+        "Chen H"
+       ],
+       "doi": "10.1002/fsn3.71241",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/41368332/",
+       "doi_url": "https://doi.org/10.1002/fsn3.71241"
+      }
+     ]
+    },
+    {
+     "name": "genistein",
+     "term": "genistein",
+     "db_value": "96 个靶点",
+     "query": "\"genistein\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 149,
+     "citations": [
+      {
+       "pmid": "40420184",
+       "title": "Yangke powder alleviates OVA-induced allergic asthma by inhibiting the PI3K/AKT/NF-κB signaling pathway",
+       "journal": "Chinese medicine",
+       "year": "2025",
+       "authors": [
+        "Li X",
+        "Ding L",
+        "Li Z"
+       ],
+       "doi": "10.1186/s13020-025-01125-x",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40420184/",
+       "doi_url": "https://doi.org/10.1186/s13020-025-01125-x"
+      },
+      {
+       "pmid": "38447616",
+       "title": "Therapeutic potential of traditional Chinese medicine in the prevention and treatment of digestive inflammatory cancer transformation: Portulaca oleracea L. as a promising drug",
+       "journal": "Journal of ethnopharmacology",
+       "year": "2024",
+       "authors": [
+        "Shao G",
+        "Liu Y",
+        "Lu L"
+       ],
+       "doi": "10.1016/j.jep.2024.117999",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38447616/",
+       "doi_url": "https://doi.org/10.1016/j.jep.2024.117999"
+      },
+      {
+       "pmid": "40279966",
+       "title": "Bioactive components of Jiedu Sangen decoction against colorectal cancer: A novel and comprehensive research strategy for natural drug development",
+       "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+       "year": "2025",
+       "authors": [
+        "Zheng X",
+        "Shi C",
+        "Xie Y"
+       ],
+       "doi": "10.1016/j.phymed.2025.156795",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40279966/",
+       "doi_url": "https://doi.org/10.1016/j.phymed.2025.156795"
+      }
+     ]
+    },
+    {
+     "name": "morphine",
+     "term": "morphine",
+     "db_value": "88 个靶点",
+     "query": "\"morphine\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 58,
+     "citations": [
+      {
+       "pmid": "27136524",
+       "title": "The Traditional Medicine and Modern Medicine from Natural Products",
+       "journal": "Molecules (Basel, Switzerland)",
+       "year": "2016",
+       "authors": [
+        "Yuan H",
+        "Ma Q",
+        "Ye L"
+       ],
+       "doi": "10.3390/molecules21050559",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/27136524/",
+       "doi_url": "https://doi.org/10.3390/molecules21050559"
+      },
+      {
+       "pmid": "33925870",
+       "title": "Natural Products That Changed Society",
+       "journal": "Biomedicines",
+       "year": "2021",
+       "authors": [
+        "Christensen SB"
+       ],
+       "doi": "10.3390/biomedicines9050472",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/33925870/",
+       "doi_url": "https://doi.org/10.3390/biomedicines9050472"
+      },
+      {
+       "pmid": "29273677",
+       "title": "Study of analgesic effect of earthworm extract",
+       "journal": "Bioscience reports",
+       "year": "2018",
+       "authors": [
+        "Luo W",
+        "Deng ZH",
+        "Li R"
+       ],
+       "doi": "10.1042/BSR20171554",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/29273677/",
+       "doi_url": "https://doi.org/10.1042/BSR20171554"
+      }
+     ]
+    },
+    {
+     "name": "17-beta-estradiol",
+     "term": "17-beta-estradiol",
+     "db_value": "87 个靶点",
+     "query": "\"17-beta-estradiol\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"network pharmacology\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 12,
+     "citations": [
+      {
+       "pmid": "37373516",
+       "title": "Network Pharmacology, Molecular Docking and Molecular Dynamics to Explore the Potential Immunomodulatory Mechanisms of Deer Antler",
+       "journal": "International journal of molecular sciences",
+       "year": "2023",
+       "authors": [
+        "Liu L",
+        "Jiao Y",
+        "Yang M"
+       ],
+       "doi": "10.3390/ijms241210370",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37373516/",
+       "doi_url": "https://doi.org/10.3390/ijms241210370"
+      },
+      {
+       "pmid": "32655660",
+       "title": "Xiao-Yao-San Formula Improves Cognitive Ability by Protecting the Hippocampal Neurons in Ovariectomized Rats",
+       "journal": "Evidence-based complementary and alternative medicine : eCAM",
+       "year": "2020",
+       "authors": [
+        "Liu L",
+        "Ge F",
+        "Yang H"
+       ],
+       "doi": "10.1155/2020/4156145",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/32655660/",
+       "doi_url": "https://doi.org/10.1155/2020/4156145"
+      },
+      {
+       "pmid": "26166370",
+       "title": "Bu-Shen-Ning-Xin decoction suppresses osteoclastogenesis via increasing dehydroepiandrosterone to prevent postmenopausal osteoporosis",
+       "journal": "Bioscience trends",
+       "year": "2015",
+       "authors": [
+        "Gui Y",
+        "Qiu X",
+        "Xu Y"
+       ],
+       "doi": "10.5582/bst.2015.01011",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/26166370/",
+       "doi_url": "https://doi.org/10.5582/bst.2015.01011"
+      }
+     ]
+    }
+   ]
+  },
+  "target": {
+   "title": "靶点",
+   "db_note": "UniProt 注释 + TCMSP 预测靶点",
+   "items": [
+    {
+     "name": "PTGS2",
+     "term": "PTGS2",
+     "db_value": "3345 个成分",
+     "query": "\"PTGS2\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract] OR phytochemical[Title/Abstract] OR flavonoid[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 594,
+     "citations": [
+      {
+       "pmid": "39765297",
+       "title": "Integrating network pharmacology to investigate the mechanism of quercetin's action through AKT inhibition in co-expressed genes associated with polycystic ovary syndrome and endometrial cancer",
+       "journal": "International journal of biological macromolecules",
+       "year": "2025",
+       "authors": [
+        "Li M",
+        "Cui Y",
+        "Wu X"
+       ],
+       "doi": "10.1016/j.ijbiomac.2025.139468",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39765297/",
+       "doi_url": "https://doi.org/10.1016/j.ijbiomac.2025.139468"
+      },
+      {
+       "pmid": "39064786",
+       "title": "Hesperetin Alleviated Experimental Colitis via Regulating Ferroptosis and Gut Microbiota",
+       "journal": "Nutrients",
+       "year": "2024",
+       "authors": [
+        "Wang J",
+        "Yao Y",
+        "Yao T"
+       ],
+       "doi": "10.3390/nu16142343",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39064786/",
+       "doi_url": "https://doi.org/10.3390/nu16142343"
+      },
+      {
+       "pmid": "39494721",
+       "title": "Aloe Emodin Alleviates Radiation-Induced Heart Disease via Blocking P4HB Lactylation and Mitigating Kynurenine Metabolic Disruption",
+       "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+       "year": "2024",
+       "authors": [
+        "Ouyang F",
+        "Li Y",
+        "Wang H"
+       ],
+       "doi": "10.1002/advs.202406026",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39494721/",
+       "doi_url": "https://doi.org/10.1002/advs.202406026"
+      }
+     ]
+    },
+    {
+     "name": "PTGS1",
+     "term": "PTGS1",
+     "db_value": "1891 个成分",
+     "query": "\"PTGS1\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract] OR phytochemical[Title/Abstract] OR flavonoid[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 57,
+     "citations": [
+      {
+       "pmid": "36246566",
+       "title": "Mechanisms of Xiaochaihu Decoction on Treating Hepatic Fibrosis Explored by Network Pharmacology",
+       "journal": "Disease markers",
+       "year": "2022",
+       "authors": [
+        "Qiang R",
+        "Zhang Y",
+        "Wang Y"
+       ],
+       "doi": "10.1155/2022/8925637",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/36246566/",
+       "doi_url": "https://doi.org/10.1155/2022/8925637"
+      },
+      {
+       "pmid": "33727915",
+       "title": "Synergistic Network Pharmacology for Traditional Chinese Medicine Liangxue Tongyu Formula in Acute Intracerebral Hemorrhagic Stroke",
+       "journal": "Neural plasticity",
+       "year": "2021",
+       "authors": [
+        "Chen Y",
+        "Dong J",
+        "Yang D"
+       ],
+       "doi": "10.1155/2021/8874296",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/33727915/",
+       "doi_url": "https://doi.org/10.1155/2021/8874296"
+      },
+      {
+       "pmid": "29728024",
+       "title": "[Explore mechanism of Compound Uncaria Hypotensive Tablet for hypertension based on network pharmacology]",
+       "journal": "Zhongguo Zhong yao za zhi = Zhongguo zhongyao zazhi = China journal of Chinese materia medica",
+       "year": "2018",
+       "authors": [
+        "Long HP",
+        "Lin XY",
+        "Wang YH"
+       ],
+       "doi": "10.19540/j.cnki.cjcmm.20180115.010",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/29728024/",
+       "doi_url": "https://doi.org/10.19540/j.cnki.cjcmm.20180115.010"
+      }
+     ]
+    },
+    {
+     "name": "GABRA1",
+     "term": "GABRA1",
+     "db_value": "1496 个成分",
+     "query": "\"GABRA1\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract] OR phytochemical[Title/Abstract] OR flavonoid[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 19,
+     "citations": [
+      {
+       "pmid": "37182675",
+       "title": "Rhynchophylline inhibits methamphetamine dependence via modulating the miR-181a-5p/GABRA1 axis",
+       "journal": "Journal of ethnopharmacology",
+       "year": "2023",
+       "authors": [
+        "Jiang MJ",
+        "Li J",
+        "Luo CH"
+       ],
+       "doi": "10.1016/j.jep.2023.116635",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37182675/",
+       "doi_url": "https://doi.org/10.1016/j.jep.2023.116635"
+      },
+      {
+       "pmid": "30891080",
+       "title": "Network Pharmacology Deciphering Mechanisms of Volatiles of Wendan Granule for the Treatment of Alzheimer's Disease",
+       "journal": "Evidence-based complementary and alternative medicine : eCAM",
+       "year": "2019",
+       "authors": [
+        "Liu JF",
+        "Hu AN",
+        "Zan JF"
+       ],
+       "doi": "10.1155/2019/7826769",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30891080/",
+       "doi_url": "https://doi.org/10.1155/2019/7826769"
+      },
+      {
+       "pmid": "33166765",
+       "title": "Effects of Yuanhu- Zhitong tablets on alcohol-induced conditioned place preference in mice",
+       "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+       "year": "2021",
+       "authors": [
+        "Xu C",
+        "Li R",
+        "Wu J"
+       ],
+       "doi": "10.1016/j.biopha.2020.110962",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/33166765/",
+       "doi_url": "https://doi.org/10.1016/j.biopha.2020.110962"
+      }
+     ]
+    },
+    {
+     "name": "HSP90AB4P",
+     "term": "HSP90AB4P",
+     "db_value": "1324 个成分",
+     "query": "\"HSP90AB4P\"[Title/Abstract] AND (herbal[Title/Abstract] OR \"natural product\"[Title/Abstract] OR \"Chinese medicine\"[Title/Abstract])",
+     "query_relaxed": true,
+     "n_hits": 0,
+     "citations": []
+    },
+    {
+     "name": "PNRC2",
+     "term": "PNRC2",
+     "db_value": "1268 个成分",
+     "query": "\"PNRC2\"[Title/Abstract] AND (herbal[Title/Abstract] OR \"natural product\"[Title/Abstract] OR \"Chinese medicine\"[Title/Abstract])",
+     "query_relaxed": true,
+     "n_hits": 0,
+     "citations": []
+    },
+    {
+     "name": "CHRM1",
+     "term": "CHRM1",
+     "db_value": "1240 个成分",
+     "query": "\"CHRM1\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract] OR phytochemical[Title/Abstract] OR flavonoid[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 8,
+     "citations": [
+      {
+       "pmid": "36244968",
+       "title": "Network toxicology and molecular docking analyses on strychnine indicate CHRM1 is a potential neurotoxic target",
+       "journal": "BMC complementary medicine and therapies",
+       "year": "2022",
+       "authors": [
+        "Dai J",
+        "Liu J",
+        "Zhang M"
+       ],
+       "doi": "10.1186/s12906-022-03753-4",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/36244968/",
+       "doi_url": "https://doi.org/10.1186/s12906-022-03753-4"
+      },
+      {
+       "pmid": "31214268",
+       "title": "Uncovering the Pharmacological Mechanism of Chaibei Zhixian Decoction on Epilepsy by Network Pharmacology Analysis",
+       "journal": "Evidence-based complementary and alternative medicine : eCAM",
+       "year": "2019",
+       "authors": [
+        "Zhang J",
+        "Zheng C",
+        "Yuan S"
+       ],
+       "doi": "10.1155/2019/3104741",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/31214268/",
+       "doi_url": "https://doi.org/10.1155/2019/3104741"
+      },
+      {
+       "pmid": "35308213",
+       "title": "Vasorelaxant Activities and its Underlying Mechanisms of Magnolia Volatile Oil on Rat Thoracic Aorta Based on Network Pharmacology",
+       "journal": "Frontiers in pharmacology",
+       "year": "2022",
+       "authors": [
+        "Xu JF",
+        "Xia J",
+        "Wan Y"
+       ],
+       "doi": "10.3389/fphar.2022.812716",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/35308213/",
+       "doi_url": "https://doi.org/10.3389/fphar.2022.812716"
+      }
+     ]
+    },
+    {
+     "name": "ADRB2",
+     "term": "ADRB2",
+     "db_value": "1139 个成分",
+     "query": "\"ADRB2\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract] OR phytochemical[Title/Abstract] OR flavonoid[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 24,
+     "citations": [
+      {
+       "pmid": "37489008",
+       "title": "Saikosaponin D reverses epinephrine- and norepinephrine-induced gemcitabine resistance in intrahepatic cholangiocarcinoma by downregulating ADRB2/glycolysis signaling",
+       "journal": "Acta biochimica et biophysica Sinica",
+       "year": "2023",
+       "authors": [
+        "He H",
+        "Guo J",
+        "Hu Y"
+       ],
+       "doi": "10.3724/abbs.2023040",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37489008/",
+       "doi_url": "https://doi.org/10.3724/abbs.2023040"
+      },
+      {
+       "pmid": "31613871",
+       "title": "A Network Pharmacology Approach to Explore the Mechanisms of Qishen Granules in Heart Failure",
+       "journal": "Medical science monitor : international medical journal of experimental and clinical research",
+       "year": "2019",
+       "authors": [
+        "Liu J",
+        "Li Y",
+        "Zhang Y"
+       ],
+       "doi": "10.12659/MSM.919768",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/31613871/",
+       "doi_url": "https://doi.org/10.12659/MSM.919768"
+      },
+      {
+       "pmid": "30400936",
+       "title": "Investigate the mechanisms of Chinese medicine Fuzhengkangai towards EGFR mutation-positive lung adenocarcinomas by network pharmacology",
+       "journal": "BMC complementary and alternative medicine",
+       "year": "2018",
+       "authors": [
+        "Bing Z",
+        "Cheng Z",
+        "Shi D"
+       ],
+       "doi": "10.1186/s12906-018-2347-x",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30400936/",
+       "doi_url": "https://doi.org/10.1186/s12906-018-2347-x"
+      }
+     ]
+    },
+    {
+     "name": "SCN5A",
+     "term": "SCN5A",
+     "db_value": "1127 个成分",
+     "query": "\"SCN5A\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract] OR phytochemical[Title/Abstract] OR flavonoid[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 9,
+     "citations": [
+      {
+       "pmid": "32565909",
+       "title": "Identification of Target Genes of Antiarrhythmic Traditional Chinese Medicine Wenxin Keli",
+       "journal": "Cardiovascular therapeutics",
+       "year": "2020",
+       "authors": [
+        "Yao Y",
+        "Liu Y",
+        "Zeng Z"
+       ],
+       "doi": "10.1155/2020/3480276",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/32565909/",
+       "doi_url": "https://doi.org/10.1155/2020/3480276"
+      },
+      {
+       "pmid": "34456633",
+       "title": "Comparison and Analysis on the Existing Single-Herbal Strategies against Viral Myocarditis",
+       "journal": "Genetics research",
+       "year": "2021",
+       "authors": [
+        "Cao Y",
+        "Liu Y",
+        "Zhang T"
+       ],
+       "doi": "10.1155/2021/9952620",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/34456633/",
+       "doi_url": "https://doi.org/10.1155/2021/9952620"
+      },
+      {
+       "pmid": "41317815",
+       "title": "Shenlian-Fumai formula attenuates ventricular arrhythmias via modulating sodium channel function in heart failure mice",
+       "journal": "Journal of ethnopharmacology",
+       "year": "2026",
+       "authors": [
+        "Qu X",
+        "Cai Y",
+        "Mao T"
+       ],
+       "doi": "10.1016/j.jep.2025.120972",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/41317815/",
+       "doi_url": "https://doi.org/10.1016/j.jep.2025.120972"
+      }
+     ]
+    }
+   ]
+  },
+  "disease": {
+   "title": "疾病",
+   "db_note": "TCMSP 靶点-疾病关联（DrugBank 子集）",
+   "items": [
+    {
+     "name": "Asthma",
+     "term": "Asthma",
+     "db_value": "20 个靶点",
+     "query": "\"Asthma\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 989,
+     "citations": [
+      {
+       "pmid": "37179342",
+       "title": "Epigenetic effects of herbal medicine",
+       "journal": "Clinical epigenetics",
+       "year": "2023",
+       "authors": [
+        "Wu YY",
+        "Xu YM",
+        "Lau ATY"
+       ],
+       "doi": "10.1186/s13148-023-01481-1",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37179342/",
+       "doi_url": "https://doi.org/10.1186/s13148-023-01481-1"
+      },
+      {
+       "pmid": "40420184",
+       "title": "Yangke powder alleviates OVA-induced allergic asthma by inhibiting the PI3K/AKT/NF-κB signaling pathway",
+       "journal": "Chinese medicine",
+       "year": "2025",
+       "authors": [
+        "Li X",
+        "Ding L",
+        "Li Z"
+       ],
+       "doi": "10.1186/s13020-025-01125-x",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40420184/",
+       "doi_url": "https://doi.org/10.1186/s13020-025-01125-x"
+      },
+      {
+       "pmid": "32875353",
+       "title": "Traditional Chinese Medicine (TCM) and Allergic Diseases",
+       "journal": "Current allergy and asthma reports",
+       "year": "2020",
+       "authors": [
+        "Chan HHL",
+        "Ng T"
+       ],
+       "doi": "10.1007/s11882-020-00959-9",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/32875353/",
+       "doi_url": "https://doi.org/10.1007/s11882-020-00959-9"
+      }
+     ]
+    },
+    {
+     "name": "Alzheimer's Disease",
+     "term": "Alzheimer's Disease",
+     "db_value": "18 个靶点",
+     "query": "\"Alzheimer's Disease\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 1272,
+     "citations": [
+      {
+       "pmid": "24339367",
+       "title": "Puerarin: a review of pharmacological effects",
+       "journal": "Phytotherapy research : PTR",
+       "year": "2014",
+       "authors": [
+        "Zhou YX",
+        "Zhang H",
+        "Peng C"
+       ],
+       "doi": "10.1002/ptr.5083",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/24339367/",
+       "doi_url": "https://doi.org/10.1002/ptr.5083"
+      },
+      {
+       "pmid": "35660246",
+       "title": "Signal pathways in the treatment of Alzheimer's disease with traditional Chinese medicine",
+       "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+       "year": "2022",
+       "authors": [
+        "Ding MR",
+        "Qu YJ",
+        "Hu B"
+       ],
+       "doi": "10.1016/j.biopha.2022.113208",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/35660246/",
+       "doi_url": "https://doi.org/10.1016/j.biopha.2022.113208"
+      },
+      {
+       "pmid": "31376068",
+       "title": "Neuroprotective and Antioxidant Effect of Ginkgo biloba Extract Against AD and Other Neurological Disorders",
+       "journal": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics",
+       "year": "2019",
+       "authors": [
+        "Singh SK",
+        "Srivastav S",
+        "Castellani RJ"
+       ],
+       "doi": "10.1007/s13311-019-00767-8",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/31376068/",
+       "doi_url": "https://doi.org/10.1007/s13311-019-00767-8"
+      }
+     ]
+    },
+    {
+     "name": "Prostate cancer",
+     "term": "Prostate cancer",
+     "db_value": "18 个靶点",
+     "query": "\"Prostate cancer\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 282,
+     "citations": [
+      {
+       "pmid": "39341127",
+       "title": "Nanodelivery system of traditional Chinese medicine bioactive compounds: Application in the treatment of prostate cancer",
+       "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+       "year": "2024",
+       "authors": [
+        "Zou B",
+        "Long Y",
+        "Gao R"
+       ],
+       "doi": "10.1016/j.phymed.2024.155554",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39341127/",
+       "doi_url": "https://doi.org/10.1016/j.phymed.2024.155554"
+      },
+      {
+       "pmid": "22593938",
+       "title": "Pomegranate Ellagitannins",
+       "journal": "",
+       "year": "2011",
+       "authors": [
+        "Benzie IFF",
+        "Wachtel-Galor S",
+        "Heber D"
+       ],
+       "doi": "",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/22593938/",
+       "doi_url": ""
+      },
+      {
+       "pmid": "41814394",
+       "title": "Therapeutic translation of traditional Chinese medicine Huangqi derived exosome like nanoparticles: targeting prostate cancer through ferroptosis activation, immune reprogramming, and microbiome modulation",
+       "journal": "Journal of nanobiotechnology",
+       "year": "2026",
+       "authors": [
+        "An Y",
+        "Xu JZ",
+        "Ye GC"
+       ],
+       "doi": "10.1186/s12951-026-04160-4",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/41814394/",
+       "doi_url": "https://doi.org/10.1186/s12951-026-04160-4"
+      }
+     ]
+    },
+    {
+     "name": "Inflammation",
+     "term": "Inflammation",
+     "db_value": "17 个靶点",
+     "query": "\"Inflammation\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 8122,
+     "citations": [
+      {
+       "pmid": "37661373",
+       "title": "The triangular relationship between traditional Chinese medicines, intestinal flora, and colorectal cancer",
+       "journal": "Medicinal research reviews",
+       "year": "2024",
+       "authors": [
+        "Zou Y",
+        "Wang S",
+        "Zhang H"
+       ],
+       "doi": "10.1002/med.21989",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37661373/",
+       "doi_url": "https://doi.org/10.1002/med.21989"
+      },
+      {
+       "pmid": "40061592",
+       "title": "Traditional Chinese medicine for chronic atrophic gastritis: Efficacy, mechanisms and targets",
+       "journal": "World journal of gastroenterology",
+       "year": "2025",
+       "authors": [
+        "Wang L",
+        "Lian YJ",
+        "Dong JS"
+       ],
+       "doi": "10.3748/wjg.v31.i9.102053",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40061592/",
+       "doi_url": "https://doi.org/10.3748/wjg.v31.i9.102053"
+      },
+      {
+       "pmid": "40749757",
+       "title": "Extracellular vesicles: A new frontier in deciphering the mechanisms of traditional Chinese medicine",
+       "journal": "Pharmacological research",
+       "year": "2025",
+       "authors": [
+        "Wang K",
+        "He S",
+        "Wang Y"
+       ],
+       "doi": "10.1016/j.phrs.2025.107890",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40749757/",
+       "doi_url": "https://doi.org/10.1016/j.phrs.2025.107890"
+      }
+     ]
+    },
+    {
+     "name": "Malaria",
+     "term": "Malaria",
+     "db_value": "17 个靶点",
+     "query": "\"Malaria\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 243,
+     "citations": [
+      {
+       "pmid": "27488942",
+       "title": "Artemisinin-A Gift from Traditional Chinese Medicine to the World (Nobel Lecture)",
+       "journal": "Angewandte Chemie (International ed. in English)",
+       "year": "2016",
+       "authors": [
+        "Tu Y"
+       ],
+       "doi": "10.1002/anie.201601967",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/27488942/",
+       "doi_url": "https://doi.org/10.1002/anie.201601967"
+      },
+      {
+       "pmid": "33925870",
+       "title": "Natural Products That Changed Society",
+       "journal": "Biomedicines",
+       "year": "2021",
+       "authors": [
+        "Christensen SB"
+       ],
+       "doi": "10.3390/biomedicines9050472",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/33925870/",
+       "doi_url": "https://doi.org/10.3390/biomedicines9050472"
+      },
+      {
+       "pmid": "35290595",
+       "title": "Discovery and repurposing of artemisinin",
+       "journal": "Frontiers of medicine",
+       "year": "2022",
+       "authors": [
+        "Shi Q",
+        "Xia F",
+        "Wang Q"
+       ],
+       "doi": "10.1007/s11684-021-0898-6",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/35290595/",
+       "doi_url": "https://doi.org/10.1007/s11684-021-0898-6"
+      }
+     ]
+    },
+    {
+     "name": "Hypertension",
+     "term": "Hypertension",
+     "db_value": "16 个靶点",
+     "query": "\"Hypertension\"[Title/Abstract] AND (\"traditional Chinese medicine\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 1307,
+     "citations": [
+      {
+       "pmid": "28619197",
+       "title": "Traditional Chinese Medicine for Cardiovascular Disease: Evidence and Potential Mechanisms",
+       "journal": "Journal of the American College of Cardiology",
+       "year": "2017",
+       "authors": [
+        "Hao P",
+        "Jiang F",
+        "Cheng J"
+       ],
+       "doi": "10.1016/j.jacc.2017.04.041",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/28619197/",
+       "doi_url": "https://doi.org/10.1016/j.jacc.2017.04.041"
+      },
+      {
+       "pmid": "28833680",
+       "title": "Toxicological Effects of Glycyrrhiza glabra (Licorice): A Review",
+       "journal": "Phytotherapy research : PTR",
+       "year": "2017",
+       "authors": [
+        "Nazari S",
+        "Rameshrad M",
+        "Hosseinzadeh H"
+       ],
+       "doi": "10.1002/ptr.5893",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/28833680/",
+       "doi_url": "https://doi.org/10.1002/ptr.5893"
+      },
+      {
+       "pmid": "36994745",
+       "title": "Gut microbiota and hypertension: association, mechanisms and treatment",
+       "journal": "Clinical and experimental hypertension (New York, N.Y. : 1993)",
+       "year": "2023",
+       "authors": [
+        "Yang Z",
+        "Wang Q",
+        "Liu Y"
+       ],
+       "doi": "10.1080/10641963.2023.2195135",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/36994745/",
+       "doi_url": "https://doi.org/10.1080/10641963.2023.2195135"
+      }
+     ]
+    }
+   ]
+  },
+  "macro": {
+   "title": "大分子成分",
+   "db_note": "文献整理的多糖/小RNA 种子数据",
+   "items": [
+    {
+     "name": "植物外泌体 miRNA",
+     "term": "植物外泌体 miRNA",
+     "db_value": "文献整理的多糖/小RNA 种子数据",
+     "query": "(\"exosome-like\"[Title/Abstract] OR \"plant-derived exosome\"[Title/Abstract] OR \"plant exosome\"[Title/Abstract]) AND (miRNA[Title/Abstract] OR microRNA[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 141,
+     "citations": [
+      {
+       "pmid": "38608523",
+       "title": "Research status and challenges of plant-derived exosome-like nanoparticles",
+       "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+       "year": "2024",
+       "authors": [
+        "Bai C",
+        "Liu J",
+        "Zhang X"
+       ],
+       "doi": "10.1016/j.biopha.2024.116543",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38608523/",
+       "doi_url": "https://doi.org/10.1016/j.biopha.2024.116543"
+      },
+      {
+       "pmid": "30449315",
+       "title": "Plant-Derived Exosomal MicroRNAs Shape the Gut Microbiota",
+       "journal": "Cell host & microbe",
+       "year": "2018",
+       "authors": [
+        "Teng Y",
+        "Ren Y",
+        "Sayed M"
+       ],
+       "doi": "10.1016/j.chom.2018.10.001",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30449315/",
+       "doi_url": "https://doi.org/10.1016/j.chom.2018.10.001"
+      },
+      {
+       "pmid": "38588850",
+       "title": "Ginger exosome-like nanoparticle-derived miRNA therapeutics: A strategic inhibitor of intestinal inflammation",
+       "journal": "Journal of advanced research",
+       "year": "2025",
+       "authors": [
+        "Yan L",
+        "Cao Y",
+        "Hou L"
+       ],
+       "doi": "10.1016/j.jare.2024.04.001",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38588850/",
+       "doi_url": "https://doi.org/10.1016/j.jare.2024.04.001"
+      }
+     ]
+    },
+    {
+     "name": "中药多糖",
+     "term": "中药多糖",
+     "db_value": "文献整理的多糖/小RNA 种子数据",
+     "query": "polysaccharide[Title/Abstract] AND \"traditional Chinese medicine\"[Title/Abstract] AND (immunomodulatory[Title/Abstract] OR \"gut microbiota\"[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 179,
+     "citations": [
+      {
+       "pmid": "36817459",
+       "title": "Targeted modulation of gut microbiota by traditional Chinese medicine and natural products for liver disease therapy",
+       "journal": "Frontiers in immunology",
+       "year": "2023",
+       "authors": [
+        "Zhu LR",
+        "Li SS",
+        "Zheng WQ"
+       ],
+       "doi": "10.3389/fimmu.2023.1086078",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/36817459/",
+       "doi_url": "https://doi.org/10.3389/fimmu.2023.1086078"
+      },
+      {
+       "pmid": "38484952",
+       "title": "Research progress on medicinal components and pharmacological activities of polygonatum sibiricum",
+       "journal": "Journal of ethnopharmacology",
+       "year": "2024",
+       "authors": [
+        "Liu R",
+        "Zhang X",
+        "Cai Y"
+       ],
+       "doi": "10.1016/j.jep.2024.118024",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38484952/",
+       "doi_url": "https://doi.org/10.1016/j.jep.2024.118024"
+      },
+      {
+       "pmid": "39393557",
+       "title": "Codonopsis pilosula polysaccharide alleviates ulcerative colitis by modulating gut microbiota and SCFA/GPR/NLRP3 pathway",
+       "journal": "Journal of ethnopharmacology",
+       "year": "2025",
+       "authors": [
+        "Zhou J",
+        "Yang Q",
+        "Wei W"
+       ],
+       "doi": "10.1016/j.jep.2024.118928",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39393557/",
+       "doi_url": "https://doi.org/10.1016/j.jep.2024.118928"
+      }
+     ]
+    }
+   ]
+  },
+  "processing": {
+   "title": "炮制/煎煮演变",
+   "db_note": "文献整理的相对趋势数据",
+   "items": [
+    {
+     "name": "中药炮制",
+     "term": "中药炮制",
+     "db_value": "文献整理的相对趋势数据",
+     "query": "(processing[Title] OR processed[Title]) AND (Aconitum[Title] OR Rehmannia[Title] OR \"Chinese medicine\"[Title])",
+     "query_relaxed": false,
+     "n_hits": 138,
+     "citations": [
+      {
+       "pmid": "35178941",
+       "title": "[Metabonomics and its application in Chinese medicine processing]",
+       "journal": "Zhongguo Zhong yao za zhi = Zhongguo zhongyao zazhi = China journal of Chinese materia medica",
+       "year": "2022",
+       "authors": [
+        "Wei XT",
+        "Wang J",
+        "Chen W"
+       ],
+       "doi": "10.19540/j.cnki.cjcmm.20210927.601",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/35178941/",
+       "doi_url": "https://doi.org/10.19540/j.cnki.cjcmm.20210927.601"
+      },
+      {
+       "pmid": "29404034",
+       "title": "Effect of processing on the alkaloids in Aconitum tubers by HPLC-TOF/MS",
+       "journal": "Journal of pharmaceutical analysis",
+       "year": "2017",
+       "authors": [
+        "Liu M",
+        "Cao Y",
+        "Lv D"
+       ],
+       "doi": "10.1016/j.jpha.2017.01.001",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/29404034/",
+       "doi_url": "https://doi.org/10.1016/j.jpha.2017.01.001"
+      },
+      {
+       "pmid": "30388971",
+       "title": "Advances in Processing and Quality Control of Traditional Chinese Medicine Coptidis rhizoma (Huanglian): A Review",
+       "journal": "Journal of AOAC International",
+       "year": "2019",
+       "authors": [
+        "Han L",
+        "Wang R",
+        "Zhang X"
+       ],
+       "doi": "10.5740/jaoacint.18-0303",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30388971/",
+       "doi_url": "https://doi.org/10.5740/jaoacint.18-0303"
+      }
+     ]
+    },
+    {
+     "name": "煎煮/配伍变化",
+     "term": "煎煮/配伍变化",
+     "db_value": "文献整理的相对趋势数据",
+     "query": "(decoction[Title/Abstract] OR \"co-decoction\"[Title/Abstract]) AND (solubility[Title/Abstract] OR \"content change\"[Title/Abstract]) AND \"Chinese medicine\"[Title/Abstract]",
+     "query_relaxed": false,
+     "n_hits": 22,
+     "citations": [
+      {
+       "pmid": "28477383",
+       "title": "Screening free radical scavengers in Xiexin Tang by HPLC-ABTS-DAD-Q-TOF/MS",
+       "journal": "Biomedical chromatography : BMC",
+       "year": "2017",
+       "authors": [
+        "Wang YQ",
+        "Li SJ",
+        "Zhuang G"
+       ],
+       "doi": "10.1002/bmc.4002",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/28477383/",
+       "doi_url": "https://doi.org/10.1002/bmc.4002"
+      },
+      {
+       "pmid": "26065638",
+       "title": "Integrated LC-MS/MS Analytical Systems and Physical Inspection for the Analysis of a Botanical Herbal Preparation",
+       "journal": "Molecules (Basel, Switzerland)",
+       "year": "2015",
+       "authors": [
+        "Lai KM",
+        "Cheng YY",
+        "Tsai TH"
+       ],
+       "doi": "10.3390/molecules200610641",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/26065638/",
+       "doi_url": "https://doi.org/10.3390/molecules200610641"
+      },
+      {
+       "pmid": "29375653",
+       "title": "Seeing the unseen of Chinese herbal medicine processing (Paozhi): advances in new perspectives",
+       "journal": "Chinese medicine",
+       "year": "2018",
+       "authors": [
+        "Wu X",
+        "Wang S",
+        "Lu J"
+       ],
+       "doi": "10.1186/s13020-018-0163-3",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/29375653/",
+       "doi_url": "https://doi.org/10.1186/s13020-018-0163-3"
+      }
+     ]
+    }
+   ]
+  },
+  "network": {
+   "title": "四层网络 / 数据来源",
+   "db_note": "TCMSP 数据库与网络药理学方法",
+   "items": [
+    {
+     "name": "TCMSP 数据库",
+     "term": "TCMSP 数据库",
+     "db_value": "TCMSP 数据库与网络药理学方法",
+     "query": "TCMSP[Title/Abstract] AND \"traditional Chinese medicine\"[Title/Abstract]",
+     "query_relaxed": false,
+     "n_hits": 1259,
+     "citations": [
+      {
+       "pmid": "24735618",
+       "title": "TCMSP: a database of systems pharmacology for drug discovery from herbal medicines",
+       "journal": "Journal of cheminformatics",
+       "year": "2014",
+       "authors": [
+        "Ru J",
+        "Li P",
+        "Wang J"
+       ],
+       "doi": "10.1186/1758-2946-6-13",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/24735618/",
+       "doi_url": "https://doi.org/10.1186/1758-2946-6-13"
+      },
+      {
+       "pmid": "35496280",
+       "title": "Network Pharmacology and Molecular Docking to Elucidate the Potential Mechanism of Ligusticum Chuanxiong Against Osteoarthritis",
+       "journal": "Frontiers in pharmacology",
+       "year": "2022",
+       "authors": [
+        "Xiang C",
+        "Liao Y",
+        "Chen Z"
+       ],
+       "doi": "10.3389/fphar.2022.854215",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/35496280/",
+       "doi_url": "https://doi.org/10.3389/fphar.2022.854215"
+      },
+      {
+       "pmid": "38029626",
+       "title": "Exploring the efficacious constituents and underlying mechanisms of sini decoction for sepsis treatment through network pharmacology and multi-omics",
+       "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+       "year": "2024",
+       "authors": [
+        "Gu Y",
+        "Li Z",
+        "Li H"
+       ],
+       "doi": "10.1016/j.phymed.2023.155212",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38029626/",
+       "doi_url": "https://doi.org/10.1016/j.phymed.2023.155212"
+      }
+     ]
+    },
+    {
+     "name": "网络药理学方法",
+     "term": "网络药理学方法",
+     "db_value": "TCMSP 数据库与网络药理学方法",
+     "query": "\"network pharmacology\"[Title/Abstract] AND \"traditional Chinese medicine\"[Title/Abstract]",
+     "query_relaxed": false,
+     "n_hits": 5182,
+     "citations": [
+      {
+       "pmid": "38197310",
+       "title": "Network pharmacology: towards the artificial intelligence-based precision traditional Chinese medicine",
+       "journal": "Briefings in bioinformatics",
+       "year": "2023",
+       "authors": [
+        "Zhang P",
+        "Zhang D",
+        "Zhou W"
+       ],
+       "doi": "10.1093/bib/bbad518",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38197310/",
+       "doi_url": "https://doi.org/10.1093/bib/bbad518"
+      },
+      {
+       "pmid": "23787177",
+       "title": "Traditional Chinese medicine network pharmacology: theory, methodology and application",
+       "journal": "Chinese journal of natural medicines",
+       "year": "2013",
+       "authors": [
+        "Li S",
+        "Zhang B"
+       ],
+       "doi": "10.1016/S1875-5364(13)60037-0",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/23787177/",
+       "doi_url": "https://doi.org/10.1016/S1875-5364(13)60037-0"
+      },
+      {
+       "pmid": "36858276",
+       "title": "Network pharmacology, a promising approach to reveal the pharmacology mechanism of Chinese medicine formula",
+       "journal": "Journal of ethnopharmacology",
+       "year": "2023",
+       "authors": [
+        "Zhao L",
+        "Zhang H",
+        "Li N"
+       ],
+       "doi": "10.1016/j.jep.2023.116306",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/36858276/",
+       "doi_url": "https://doi.org/10.1016/j.jep.2023.116306"
+      }
+     ]
+    },
+    {
+     "name": "草药-成分-靶点数据库",
+     "term": "草药-成分-靶点数据库",
+     "db_value": "TCMSP 数据库与网络药理学方法",
+     "query": "(database[Title/Abstract] OR database[Title]) AND \"traditional Chinese medicine\"[Title/Abstract] AND (compound[Title/Abstract] OR ingredient[Title/Abstract])",
+     "query_relaxed": false,
+     "n_hits": 1032,
+     "citations": [
+      {
+       "pmid": "37904598",
+       "title": "BATMAN-TCM 2.0: an enhanced integrative database for known and predicted interactions between traditional Chinese medicine ingredients and target proteins",
+       "journal": "Nucleic acids research",
+       "year": "2024",
+       "authors": [
+        "Kong X",
+        "Liu C",
+        "Zhang Z"
+       ],
+       "doi": "10.1093/nar/gkad926",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37904598/",
+       "doi_url": "https://doi.org/10.1093/nar/gkad926"
+      },
+      {
+       "pmid": "35754692",
+       "title": "Bibliometric Analysis of Network Pharmacology in Traditional Chinese Medicine",
+       "journal": "Evidence-based complementary and alternative medicine : eCAM",
+       "year": "2022",
+       "authors": [
+        "Miao R",
+        "Meng Q",
+        "Wang C"
+       ],
+       "doi": "10.1155/2022/1583773",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/35754692/",
+       "doi_url": "https://doi.org/10.1155/2022/1583773"
+      },
+      {
+       "pmid": "24735618",
+       "title": "TCMSP: a database of systems pharmacology for drug discovery from herbal medicines",
+       "journal": "Journal of cheminformatics",
+       "year": "2014",
+       "authors": [
+        "Ru J",
+        "Li P",
+        "Wang J"
+       ],
+       "doi": "10.1186/1758-2946-6-13",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/24735618/",
+       "doi_url": "https://doi.org/10.1186/1758-2946-6-13"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "verification": {
+  "compound_targets": [
+   {
+    "name": "quercetin",
+    "db_targets": 152,
+    "abstracts_read": 20,
+    "matched_targets": [
+     "AKT1",
+     "BAX",
+     "BCL2",
+     "CASP3",
+     "CCL2",
+     "CHUK",
+     "FOS",
+     "ICAM1",
+     "IL10",
+     "IL1B",
+     "MMP2",
+     "PTGS1",
+     "PTGS2",
+     "RELA",
+     "TP53",
+     "VEGFA"
+    ],
+    "overlap": 16,
+    "note": "自动匹配 PubMed 摘要中的大写基因符号与数据库预测靶点"
+   },
+   {
+    "name": "resveratrol",
+    "db_targets": 151,
+    "abstracts_read": 20,
+    "matched_targets": [
+     "AKT1",
+     "CASP3",
+     "FOS",
+     "IGF1R",
+     "MAPK3",
+     "MMP2",
+     "MMP9",
+     "PPARA",
+     "RELA",
+     "VEGFA"
+    ],
+    "overlap": 10,
+    "note": "自动匹配 PubMed 摘要中的大写基因符号与数据库预测靶点"
+   },
+   {
+    "name": "(-)-epigallocatechin-3-gallate",
+    "db_targets": 140,
+    "abstracts_read": 20,
+    "matched_targets": [
+     "AKT1",
+     "BCL2",
+     "FLT1",
+     "MMP13",
+     "MMP14",
+     "MMP2",
+     "MMP9",
+     "MUC5AC",
+     "STAT1",
+     "STAT3",
+     "TP53",
+     "VEGFA"
+    ],
+    "overlap": 12,
+    "note": "自动匹配 PubMed 摘要中的大写基因符号与数据库预测靶点"
+   },
+   {
+    "name": "progesterone",
+    "db_targets": 105,
+    "abstracts_read": 20,
+    "matched_targets": [
+     "CDK1",
+     "IL1B",
+     "KDR"
+    ],
+    "overlap": 3,
+    "note": "自动匹配 PubMed 摘要中的大写基因符号与数据库预测靶点"
+   },
+   {
+    "name": "nicotine",
+    "db_targets": 99,
+    "abstracts_read": 20,
+    "matched_targets": [
+     "BCL2",
+     "CCL2",
+     "CHRNA2",
+     "CYP2E1",
+     "GABRA1",
+     "IL1B",
+     "PTGS2",
+     "STAT3"
+    ],
+    "overlap": 8,
+    "note": "自动匹配 PubMed 摘要中的大写基因符号与数据库预测靶点"
+   },
+   {
+    "name": "genistein",
+    "db_targets": 96,
+    "abstracts_read": 20,
+    "matched_targets": [
+     "AKT1",
+     "HMGCR",
+     "IL1B",
+     "MAPK14",
+     "MAPK3",
+     "MMP9",
+     "PPARA"
+    ],
+    "overlap": 7,
+    "note": "自动匹配 PubMed 摘要中的大写基因符号与数据库预测靶点"
+   }
+  ],
+  "method": "对每个成分取 PubMed 相关度最高的 20 篇摘要，提取大写基因符号（去除 DNA/RNA/IC50 等非基因词），与数据库预测靶点求交集。共现仅说明文献提及，不等同于实验验证。"
+ }
+}

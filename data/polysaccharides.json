@@ -1,874 +1,3296 @@
 {
-  "meta": {
-    "version": 1,
-    "description": "中药多糖/寡糖库：收录单糖组成、糖苷键连接方式、分子量分布（文献整理种子数据）",
-    "caveat": "单糖组成与连接方式随产地、提取与纯化工艺差异较大；本库为定性/半定量整理，精确摩尔比与结构式请核对原始文献。",
-    "n_items": 37,
-    "kinds": {
-      "多糖": 33,
-      "寡糖": 4
-    }
+ "meta": {
+  "version": 1,
+  "description": "中药多糖/寡糖库：收录单糖组成、糖苷键连接方式、分子量分布（文献整理种子数据）",
+  "caveat": "单糖组成与连接方式随产地、提取与纯化工艺差异较大；本库为定性/半定量整理，精确摩尔比与结构式请核对原始文献。",
+  "n_items": 37,
+  "kinds": {
+   "多糖": 33,
+   "寡糖": 4
   },
-  "items": [
+  "source": "公开文献报道整理（种子数据）；每条记录附 reference 字段；药材信息补充自 TCMSP 全库 / 《中国药典》2020 年版；文献题录来自 PubMed 实时检索",
+  "generated_by": "build_macromolecules.py + enrich_macro_processing.py"
+ },
+ "items": [
+  {
+   "id": "POLY0001",
+   "name": "黄芪多糖",
+   "en": "Astragalus polysaccharide (APS)",
+   "kind": "多糖",
+   "sources": [
+    "黄芪"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "阿拉伯糖",
+    "半乳糖",
+    "果糖"
+   ],
+   "linkage": "α-(1→4)-D-葡聚糖（淀粉样）主链，α-(1→6) 分支；杂多糖含阿拉伯半乳聚糖",
+   "mw_distribution": "约 10–1000 kDa，随水提/醇沉工艺差异大",
+   "activities": [
+    "免疫调节",
+    "抗疲劳",
+    "辅助降血糖"
+   ],
+   "note": "黄芪水提醇沉主要大分子活性部位",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 35713852, 40459062, 36842218）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
     {
-      "id": "POLY0001",
-      "name": "黄芪多糖",
-      "en": "Astragalus polysaccharide (APS)",
-      "kind": "多糖",
-      "sources": [
-        "黄芪"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "阿拉伯糖",
-        "半乳糖",
-        "果糖"
-      ],
-      "linkage": "α-(1→4)-D-葡聚糖（淀粉样）主链，α-(1→6) 分支；杂多糖含阿拉伯半乳聚糖",
-      "mw_distribution": "约 10–1000 kDa，随水提/醇沉工艺差异大",
-      "activities": [
-        "免疫调节",
-        "抗疲劳",
-        "辅助降血糖"
-      ],
-      "note": "黄芪水提醇沉主要大分子活性部位",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0002",
-      "name": "人参多糖",
-      "en": "Ginseng polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "人参",
-        "红参"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "半乳糖醛酸",
-        "阿拉伯糖",
-        "半乳糖"
-      ],
-      "linkage": "淀粉样 α-(1→4)-葡聚糖 + 果胶类 α-(1→4)-聚半乳糖醛酸",
-      "mw_distribution": "约 5–200 kDa，分中性糖与酸性糖两个组分",
-      "activities": [
-        "免疫调节",
-        "抗肿瘤辅助"
-      ],
-      "note": "红参加工后产生新的酸性多糖（酯化度变化）",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0003",
-      "name": "灵芝多糖",
-      "en": "Ganoderma lucidum polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "灵芝"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "半乳糖",
-        "甘露糖",
-        "岩藻糖"
-      ],
-      "linkage": "β-(1→3)-D-葡聚糖主链，β-(1→6) 分支；另含杂多糖",
-      "mw_distribution": "约 10–1000 kDa，子实体与孢子粉组成不同",
-      "activities": [
-        "免疫调节",
-        "抗氧化"
-      ],
-      "note": "β-葡聚糖为公认主要活性骨架",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0004",
-      "name": "枸杞多糖",
-      "en": "Lycium barbarum polysaccharide (LBP)",
-      "kind": "多糖",
-      "sources": [
-        "枸杞子"
-      ],
-      "monosaccharides": [
-        "阿拉伯糖",
-        "半乳糖",
-        "葡萄糖",
-        "鼠李糖",
-        "半乳糖醛酸"
-      ],
-      "linkage": "阿拉伯半乳聚糖（β-(1→6)-半乳糖主链、α-阿拉伯糖分支）+ 鼠李半乳糖醛酸聚糖",
-      "mw_distribution": "约 10–2000 kDa，组分 LBP-1~4 分布",
-      "activities": [
-        "抗氧化",
-        "护肝",
-        "免疫调节"
-      ],
-      "note": "枸杞水提特征大分子，常与糖蛋白共存",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0005",
-      "name": "当归多糖",
-      "en": "Angelica sinensis polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "当归"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "阿拉伯糖",
-        "半乳糖",
-        "半乳糖醛酸"
-      ],
-      "linkage": "果胶类 α-(1→4)-聚半乳糖醛酸主链 + 阿拉伯葡聚糖分支",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "补血",
-        "免疫调节",
-        "抗辐射"
-      ],
-      "note": "当归补血活性部位之一",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0006",
-      "name": "茯苓多糖",
-      "en": "Poria cocos polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "茯苓"
-      ],
-      "monosaccharides": [
-        "葡萄糖"
-      ],
-      "linkage": "β-(1→3)-D-葡聚糖（线型为主），羧甲基化后水溶性提高",
-      "mw_distribution": "约 10–1000 kDa，水不溶性为主",
-      "activities": [
-        "利水渗湿",
-        "免疫调节"
-      ],
-      "note": "茯苓素为小分子三萜，多糖为大分子部位",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0007",
-      "name": "猪苓多糖",
-      "en": "Polyporus umbellatus polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "猪苓"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "甘露糖"
-      ],
-      "linkage": "β-(1→3)-葡聚糖主链，β-(1→6) 分支",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "免疫调节",
-        "抗肿瘤辅助"
-      ],
-      "note": "曾用于临床辅助治疗研究",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0008",
-      "name": "山药多糖",
-      "en": "Dioscorea polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "山药"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "甘露糖",
-        "半乳糖"
-      ],
-      "linkage": "β-(1→4)-葡甘露聚糖为主，含少量半乳糖分支",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "健脾",
-        "辅助降血糖",
-        "抗氧化"
-      ],
-      "note": "山药黏液质中含糖蛋白与多糖",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0009",
-      "name": "麦冬多糖",
-      "en": "Ophiopogon japonicus polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "麦冬"
-      ],
-      "monosaccharides": [
-        "果糖",
-        "葡萄糖"
-      ],
-      "linkage": "β-(2→1)-果聚糖主链，β-(2→6) 分支（菊粉型）",
-      "mw_distribution": "约 1–100 kDa，低聚果糖组分并存",
-      "activities": [
-        "养阴润肺",
-        "辅助降血糖"
-      ],
-      "note": "麦冬养阴活性部位，果聚糖型特征明显",
-      "in_tcmsp": false,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0010",
-      "name": "黄精多糖",
-      "en": "Polygonatum polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "黄精"
-      ],
-      "monosaccharides": [
-        "果糖",
-        "葡萄糖",
-        "甘露糖",
-        "半乳糖"
-      ],
-      "linkage": "果聚糖（β-(2→1)）与葡甘露聚糖混合型",
-      "mw_distribution": "约 10–200 kDa",
-      "activities": [
-        "补气养阴",
-        "抗氧化",
-        "抗疲劳"
-      ],
-      "note": "蒸制后多糖结构与含量明显变化",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0011",
-      "name": "党参多糖",
-      "en": "Codonopsis polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "党参"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "果糖",
-        "阿拉伯糖"
-      ],
-      "linkage": "葡聚糖（α-(1→4) 为主）与阿拉伯半乳聚糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "补气",
-        "抗疲劳",
-        "免疫调节"
-      ],
-      "note": "党参替代人参的常见活性大分子",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0012",
-      "name": "杜仲多糖",
-      "en": "Eucommia polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "杜仲"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "阿拉伯糖",
-        "半乳糖"
-      ],
-      "linkage": "葡聚糖与阿拉伯半乳聚糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "强筋骨",
-        "辅助降压"
-      ],
-      "note": "杜仲皮与叶多糖组成不同",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0013",
-      "name": "甘草多糖",
-      "en": "Glycyrrhiza polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "甘草"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "阿拉伯糖",
-        "半乳糖",
-        "半乳糖醛酸"
-      ],
-      "linkage": "葡聚糖 + 阿拉伯半乳聚糖 + 果胶类",
-      "mw_distribution": "约 10–200 kDa",
-      "activities": [
-        "抗病毒",
-        "免疫调节"
-      ],
-      "note": "与甘草酸（小分子三萜）属不同部位",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0014",
-      "name": "天花粉多糖",
-      "en": "Trichosanthes polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "天花粉"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "果糖",
-        "半乳糖"
-      ],
-      "linkage": "葡聚糖与果聚糖混合型",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "清热生津"
-      ],
-      "note": "天花粉同时含特征蛋白（天花粉蛋白）",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0015",
-      "name": "薏苡仁多糖",
-      "en": "Coix seed polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "薏苡仁"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "甘露糖",
-        "阿拉伯糖"
-      ],
-      "linkage": "葡甘露聚糖为主",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "健脾利湿",
-        "辅助降血糖"
-      ],
-      "note": "薏苡仁油为小分子部位",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0016",
-      "name": "莲子多糖",
-      "en": "Lotus seed polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "莲子"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "半乳糖",
-        "阿拉伯糖"
-      ],
-      "linkage": "葡聚糖与半乳聚糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "抗氧化",
-        "免疫调节"
-      ],
-      "note": "莲子心含生物碱（小分子）",
-      "in_tcmsp": false,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0017",
-      "name": "何首乌多糖",
-      "en": "Polygonum multiflorum polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "何首乌"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "阿拉伯糖",
-        "半乳糖"
-      ],
-      "linkage": "葡聚糖与阿拉伯半乳聚糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "补肝肾",
-        "抗氧化"
-      ],
-      "note": "生首乌与制首乌多糖组成不同",
-      "in_tcmsp": false,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0018",
-      "name": "五味子多糖",
-      "en": "Schisandra polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "五味子"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "半乳糖",
-        "阿拉伯糖"
-      ],
-      "linkage": "葡聚糖与半乳聚糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "保肝",
-        "抗氧化"
-      ],
-      "note": "五味子醇甲为小分子木脂素",
-      "in_tcmsp": false,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0019",
-      "name": "酸枣仁多糖",
-      "en": "Jujube seed polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "酸枣仁"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "阿拉伯糖",
-        "半乳糖"
-      ],
-      "linkage": "葡聚糖与阿拉伯半乳聚糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "安神",
-        "抗氧化"
-      ],
-      "note": "酸枣仁皂苷为小分子部位",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0020",
-      "name": "生地黄多糖",
-      "en": "Rehmannia polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "生地黄",
-        "熟地黄"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "半乳糖",
-        "阿拉伯糖",
-        "半乳糖醛酸"
-      ],
-      "linkage": "果胶类与葡聚糖混合型",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "清热凉血",
-        "辅助降血糖"
-      ],
-      "note": "炮制后多糖降解、结构发生变化",
-      "in_tcmsp": false,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0021",
-      "name": "丹参多糖",
-      "en": "Salvia miltiorrhiza polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "丹参"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "阿拉伯糖",
-        "半乳糖"
-      ],
-      "linkage": "葡聚糖与阿拉伯半乳聚糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "心血管保护",
-        "抗氧化"
-      ],
-      "note": "丹参酮/酚酸为小分子部位",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0022",
-      "name": "三七多糖",
-      "en": "Panax notoginseng polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "三七"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "阿拉伯糖",
-        "半乳糖"
-      ],
-      "linkage": "葡聚糖与阿拉伯半乳聚糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "止血散瘀",
-        "免疫调节"
-      ],
-      "note": "三七皂苷为小分子部位",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0023",
-      "name": "石斛多糖",
-      "en": "Dendrobium polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "石斛"
-      ],
-      "monosaccharides": [
-        "甘露糖",
-        "葡萄糖"
-      ],
-      "linkage": "β-(1→4)-甘露葡聚糖（mannoglucan），部分乙酰化",
-      "mw_distribution": "约 10–1000 kDa",
-      "activities": [
-        "益胃生津",
-        "免疫调节"
-      ],
-      "note": "石斛碱为小分子部位",
-      "in_tcmsp": false,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0024",
-      "name": "肉苁蓉多糖",
-      "en": "Cistanche polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "肉苁蓉"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "半乳糖",
-        "鼠李糖",
-        "阿拉伯糖"
-      ],
-      "linkage": "葡聚糖与阿拉伯半乳聚糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "补肾阳",
-        "抗氧化",
-        "抗疲劳"
-      ],
-      "note": "松果菊苷为小分子苯乙醇苷",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0025",
-      "name": "白术多糖",
-      "en": "Atractylodes polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "白术"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "阿拉伯糖",
-        "半乳糖"
-      ],
-      "linkage": "葡聚糖与阿拉伯半乳聚糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "健脾",
-        "免疫调节"
-      ],
-      "note": "白术内酯为小分子部位",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0026",
-      "name": "泽泻多糖",
-      "en": "Alisma polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "泽泻"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "甘露糖",
-        "半乳糖"
-      ],
-      "linkage": "葡甘露聚糖与杂多糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "利水渗湿"
-      ],
-      "note": "泽泻醇为小分子三萜",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0027",
-      "name": "昆布多糖（褐藻多糖硫酸酯）",
-      "en": "Fucoidan from kelp",
-      "kind": "多糖",
-      "sources": [
-        "昆布"
-      ],
-      "monosaccharides": [
-        "岩藻糖",
-        "半乳糖",
-        "甘露糖",
-        "葡萄糖醛酸"
-      ],
-      "linkage": "α-(1→3)-岩藻糖主链，带硫酸酯基团（硫酸化多糖）",
-      "mw_distribution": "约 10–1000 kDa，硫酸化程度影响活性",
-      "activities": [
-        "软坚散结",
-        "抗凝血研究"
-      ],
-      "note": "含硫酸基的酸性杂多糖",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0028",
-      "name": "葛根多糖",
-      "en": "Pueraria polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "葛根"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "阿拉伯糖",
-        "半乳糖"
-      ],
-      "linkage": "葡聚糖与阿拉伯半乳聚糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "解肌退热",
-        "抗氧化"
-      ],
-      "note": "葛根素为小分子异黄酮",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0029",
-      "name": "红参多糖",
-      "en": "Red ginseng polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "红参"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "半乳糖醛酸",
-        "阿拉伯糖"
-      ],
-      "linkage": "酸性葡聚糖与果胶多糖（蒸制后酯化度改变）",
-      "mw_distribution": "约 5–200 kDa",
-      "activities": [
-        "补气",
-        "抗疲劳",
-        "免疫调节"
-      ],
-      "note": "蒸制红参特有酸性多糖",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0030",
-      "name": "西洋参多糖",
-      "en": "American ginseng polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "西洋参"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "半乳糖醛酸",
-        "阿拉伯糖"
-      ],
-      "linkage": "葡聚糖与果胶类杂多糖",
-      "mw_distribution": "约 5–100 kDa",
-      "activities": [
-        "补气养阴",
-        "抗疲劳"
-      ],
-      "note": "与人参多糖组成相近",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0031",
-      "name": "太子参多糖",
-      "en": "Pseudostellaria polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "太子参"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "果糖",
-        "阿拉伯糖"
-      ],
-      "linkage": "葡聚糖与果聚糖混合型",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "益气健脾"
-      ],
-      "note": "太子参皂苷为小分子部位",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0032",
-      "name": "升麻多糖",
-      "en": "Cimicifuga polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "升麻"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "半乳糖",
-        "阿拉伯糖"
-      ],
-      "linkage": "葡聚糖与半乳聚糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "升阳举陷",
-        "抗炎研究"
-      ],
-      "note": "升麻苷为小分子",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0033",
-      "name": "锁阳多糖",
-      "en": "Cynomorium polysaccharide",
-      "kind": "多糖",
-      "sources": [
-        "锁阳"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "甘露糖",
-        "半乳糖"
-      ],
-      "linkage": "葡甘露聚糖与杂多糖",
-      "mw_distribution": "约 10–100 kDa",
-      "activities": [
-        "补肾阳",
-        "抗疲劳"
-      ],
-      "note": "锁阳甾醇为小分子部位",
-      "in_tcmsp": false,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0034",
-      "name": "麦冬低聚果糖",
-      "en": "Ophiopogon fructooligosaccharide (FOS)",
-      "kind": "寡糖",
-      "sources": [
-        "麦冬",
-        "黄精"
-      ],
-      "monosaccharides": [
-        "果糖",
-        "葡萄糖"
-      ],
-      "linkage": "β-(2→1)-果糖苷键连接的聚合度 2–10 寡糖（菊粉型）",
-      "mw_distribution": "约 0.3–2 kDa（DP 2–10）",
-      "activities": [
-        "益生元",
-        "辅助调节血糖"
-      ],
-      "note": "果聚糖降解产物，水溶性好",
-      "in_tcmsp": false,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0035",
-      "name": "褐藻寡糖",
-      "en": "Alginate oligosaccharide",
-      "kind": "寡糖",
-      "sources": [
-        "昆布"
-      ],
-      "monosaccharides": [
-        "甘露糖醛酸",
-        "古洛糖醛酸"
-      ],
-      "linkage": "β-(1→4)-糖苷键连接的聚甘露糖醛酸/聚古洛糖醛酸寡糖",
-      "mw_distribution": "约 0.3–3 kDa（DP 2–20）",
-      "activities": [
-        "益生元",
-        "抗炎研究"
-      ],
-      "note": "褐藻胶降解产物，含不饱和末端",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0036",
-      "name": "人参寡糖",
-      "en": "Ginseng oligosaccharide",
-      "kind": "寡糖",
-      "sources": [
-        "人参"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "果糖"
-      ],
-      "linkage": "α-(1→4)/α-(1→6)-葡寡糖",
-      "mw_distribution": "约 0.3–3 kDa（DP 2–20）",
-      "activities": [
-        "免疫调节研究",
-        "益生元"
-      ],
-      "note": "淀粉样多糖降解产物",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
-    },
-    {
-      "id": "POLY0037",
-      "name": "黄芪寡糖",
-      "en": "Astragalus oligosaccharide",
-      "kind": "寡糖",
-      "sources": [
-        "黄芪"
-      ],
-      "monosaccharides": [
-        "葡萄糖",
-        "阿拉伯糖"
-      ],
-      "linkage": "葡寡糖与阿拉伯寡糖",
-      "mw_distribution": "约 0.3–3 kDa（DP 2–15）",
-      "activities": [
-        "免疫调节研究"
-      ],
-      "note": "黄芪多糖降解产物",
-      "in_tcmsp": true,
-      "reference": "中药化学/中药药理学公开文献报道整理（种子数据，引用请核对原文）"
+     "name": "黄芪",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Huangqi",
+     "latin": "Hedysarum Multijugum Maxim.",
+     "category": "补气药",
+     "nature": "甘，微温",
+     "meridian": "归脾、肺经",
+     "action": "补气升阳，固表止汗，利水消肿，生津养血，行滞通痹，托毒排脓，敛疮生肌。用于气虚乏力、食少便溏、中气下陷、表虚自汗、气虚水肿、痈疽难溃、久溃不敛。",
+     "n_compounds": 87,
+     "n_targets": 323,
+     "n_diseases": 348
     }
-  ]
+   ],
+   "references": [
+    {
+     "pmid": "35713852",
+     "title": "Astragalus polysaccharide: a review of its immunomodulatory effect",
+     "journal": "Archives of pharmacal research",
+     "year": "2022",
+     "authors": [
+      "Li CX",
+      "Liu Y",
+      "Zhang YZ"
+     ],
+     "doi": "10.1007/s12272-022-01393-3",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35713852/",
+     "doi_url": "https://doi.org/10.1007/s12272-022-01393-3"
+    },
+    {
+     "pmid": "40459062",
+     "title": "Astragalus Polysaccharide Hydrogels with Drug-Carrying Super Self-Assembly from Natural Herbs Promote Wound Healing",
+     "journal": "ACS nano",
+     "year": "2025",
+     "authors": [
+      "Zhao M",
+      "Xiang J",
+      "Meng Y"
+     ],
+     "doi": "10.1021/acsnano.5c03744",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40459062/",
+     "doi_url": "https://doi.org/10.1021/acsnano.5c03744"
+    },
+    {
+     "pmid": "36842218",
+     "title": "Astragalus polysaccharide ameliorates vascular endothelial dysfunction by stimulating macrophage M2 polarization via potentiating Nrf2/HO-1 signaling pathway",
+     "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+     "year": "2023",
+     "authors": [
+      "Sha W",
+      "Zhao B",
+      "Wei H"
+     ],
+     "doi": "10.1016/j.phymed.2023.154667",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36842218/",
+     "doi_url": "https://doi.org/10.1016/j.phymed.2023.154667"
+    }
+   ],
+   "reference_query": "\"Astragalus polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "35713852",
+     "sentence": "Astragalus polysaccharide: a review of its immunomodulatory effect.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35713852/"
+    },
+    {
+     "pmid": "40459062",
+     "sentence": "Astragalus Polysaccharide Hydrogels with Drug-Carrying Super Self-Assembly from Natural Herbs Promote Wound Healing.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40459062/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0002",
+   "name": "人参多糖",
+   "en": "Ginseng polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "人参",
+    "红参"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "半乳糖醛酸",
+    "阿拉伯糖",
+    "半乳糖"
+   ],
+   "linkage": "淀粉样 α-(1→4)-葡聚糖 + 果胶类 α-(1→4)-聚半乳糖醛酸",
+   "mw_distribution": "约 5–200 kDa，分中性糖与酸性糖两个组分",
+   "activities": [
+    "免疫调节",
+    "抗肿瘤辅助"
+   ],
+   "note": "红参加工后产生新的酸性多糖（酯化度变化）",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 35575436, 41116580, 34307546）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "人参",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Renshen",
+     "latin": "Panax Ginseng C. A. Mey.",
+     "category": "补气药",
+     "nature": "甘、微苦，微温",
+     "meridian": "归心、肺、脾、肾经",
+     "action": "大补元气，复脉固脱，补脾益肺，生津养血，安神益智。用于体虚欲脱、肢冷脉微、脾虚食少、肺虚喘咳、津伤口渴、气血亏虚、惊悸失眠。",
+     "n_compounds": 190,
+     "n_targets": 193,
+     "n_diseases": 300
+    },
+    {
+     "name": "红参",
+     "db": "TCMSP",
+     "in_tcmsp": true,
+     "pinyin": "Hongshen",
+     "latin": "Ginsen Radix Et Rhizoma Rubra",
+     "category": "补气药",
+     "nature": null,
+     "meridian": null,
+     "action": null,
+     "n_compounds": 74,
+     "n_targets": 94,
+     "n_diseases": 154
+    }
+   ],
+   "references": [
+    {
+     "pmid": "35575436",
+     "title": "Red ginseng polysaccharide exhibits anticancer activity through GPX4 downregulation-induced ferroptosis",
+     "journal": "Pharmaceutical biology",
+     "year": "2022",
+     "authors": [
+      "Zhai FG",
+      "Liang QC",
+      "Wu YY"
+     ],
+     "doi": "10.1080/13880209.2022.2066139",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35575436/",
+     "doi_url": "https://doi.org/10.1080/13880209.2022.2066139"
+    },
+    {
+     "pmid": "41116580",
+     "title": "Gut microbiota-mediated immunomodulation underlies the anti-tumor effects of a novel ginseng polysaccharide",
+     "journal": "Carbohydrate polymers",
+     "year": "2025",
+     "authors": [
+      "Li C",
+      "Zhou S",
+      "Chen S"
+     ],
+     "doi": "10.1016/j.carbpol.2025.124458",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41116580/",
+     "doi_url": "https://doi.org/10.1016/j.carbpol.2025.124458"
+    },
+    {
+     "pmid": "34307546",
+     "title": "Clinical potentials of ginseng polysaccharide for treating gestational diabetes mellitus",
+     "journal": "World journal of clinical cases",
+     "year": "2021",
+     "authors": [
+      "Zhao XY",
+      "Zhang F",
+      "Pan W"
+     ],
+     "doi": "10.12998/wjcc.v9.i19.4959",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34307546/",
+     "doi_url": "https://doi.org/10.12998/wjcc.v9.i19.4959"
+    }
+   ],
+   "reference_query": "\"Ginseng polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "35575436",
+     "sentence": "Red ginseng polysaccharide exhibits anticancer activity through GPX4 downregulation-induced ferroptosis.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35575436/"
+    },
+    {
+     "pmid": "41116580",
+     "sentence": "Gut microbiota-mediated immunomodulation underlies the anti-tumor effects of a novel ginseng polysaccharide.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41116580/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0003",
+   "name": "灵芝多糖",
+   "en": "Ganoderma lucidum polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "灵芝"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "半乳糖",
+    "甘露糖",
+    "岩藻糖"
+   ],
+   "linkage": "β-(1→3)-D-葡聚糖主链，β-(1→6) 分支；另含杂多糖",
+   "mw_distribution": "约 10–1000 kDa，子实体与孢子粉组成不同",
+   "activities": [
+    "免疫调节",
+    "抗氧化"
+   ],
+   "note": "β-葡聚糖为公认主要活性骨架",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 34119183, 36603342, 35498961）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "灵芝",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Lingzhi",
+     "latin": "Ganoderma",
+     "category": "补气药",
+     "nature": "甘，平",
+     "meridian": "归心、肺、肝、肾经",
+     "action": "补气安神，止咳平喘。用于心神不宁、失眠心悸、肺虚咳喘、虚劳短气。",
+     "n_compounds": 242,
+     "n_targets": 154,
+     "n_diseases": 243
+    }
+   ],
+   "references": [
+    {
+     "pmid": "34119183",
+     "title": "Ganoderma lucidum polysaccharide modulates gut microbiota and immune cell function to inhibit inflammation and tumorigenesis in colon",
+     "journal": "Carbohydrate polymers",
+     "year": "2021",
+     "authors": [
+      "Guo C",
+      "Guo D",
+      "Fang L"
+     ],
+     "doi": "10.1016/j.carbpol.2021.118231",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34119183/",
+     "doi_url": "https://doi.org/10.1016/j.carbpol.2021.118231"
+    },
+    {
+     "pmid": "36603342",
+     "title": "Ganoderma lucidum polysaccharide inhibits HSC activation and liver fibrosis via targeting inflammation, apoptosis, cell cycle, and ECM-receptor interaction mediated by TGF-β/Smad signaling",
+     "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+     "year": "2023",
+     "authors": [
+      "Chen C",
+      "Chen J",
+      "Wang Y"
+     ],
+     "doi": "10.1016/j.phymed.2022.154626",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36603342/",
+     "doi_url": "https://doi.org/10.1016/j.phymed.2022.154626"
+    },
+    {
+     "pmid": "35498961",
+     "title": "Polysaccharide prediction in Ganoderma lucidum fruiting body by hyperspectral imaging",
+     "journal": "Food chemistry: X",
+     "year": "2022",
+     "authors": [
+      "Liu Y",
+      "Long Y",
+      "Liu H"
+     ],
+     "doi": "10.1016/j.fochx.2021.100199",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35498961/",
+     "doi_url": "https://doi.org/10.1016/j.fochx.2021.100199"
+    }
+   ],
+   "reference_query": "\"Ganoderma lucidum polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "34119183",
+     "sentence": "Ganoderma lucidum polysaccharide modulates gut microbiota and immune cell function to inhibit inflammation and tumorigenesis in colon.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34119183/"
+    },
+    {
+     "pmid": "36603342",
+     "sentence": "Ganoderma lucidum polysaccharide inhibits HSC activation and liver fibrosis via targeting inflammation, apoptosis, cell cycle, and ECM-receptor interaction mediated by TGF-β/Smad signaling.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36603342/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0004",
+   "name": "枸杞多糖",
+   "en": "Lycium barbarum polysaccharide (LBP)",
+   "kind": "多糖",
+   "sources": [
+    "枸杞子"
+   ],
+   "monosaccharides": [
+    "阿拉伯糖",
+    "半乳糖",
+    "葡萄糖",
+    "鼠李糖",
+    "半乳糖醛酸"
+   ],
+   "linkage": "阿拉伯半乳聚糖（β-(1→6)-半乳糖主链、α-阿拉伯糖分支）+ 鼠李半乳糖醛酸聚糖",
+   "mw_distribution": "约 10–2000 kDa，组分 LBP-1~4 分布",
+   "activities": [
+    "抗氧化",
+    "护肝",
+    "免疫调节"
+   ],
+   "note": "枸杞水提特征大分子，常与糖蛋白共存",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 38061697, 39889999, 35130817）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "枸杞子",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Gouqizi",
+     "latin": "Lycii Fructus",
+     "category": "补阴药",
+     "nature": "甘，平",
+     "meridian": "归肝、肾经",
+     "action": "滋补肝肾，益精明目。用于虚劳精亏、腰膝酸痛、眩晕耳鸣、阳痿遗精、内热消渴、血虚萎黄、目昏不明。",
+     "n_compounds": 188,
+     "n_targets": 379,
+     "n_diseases": 398
+    }
+   ],
+   "references": [
+    {
+     "pmid": "38061697",
+     "title": "Lycium barbarum polysaccharide alleviates DSS-induced chronic ulcerative colitis by restoring intestinal barrier function and modulating gut microbiota",
+     "journal": "Annals of medicine",
+     "year": "2023",
+     "authors": [
+      "Li ZY",
+      "Lin LH",
+      "Liang HJ"
+     ],
+     "doi": "10.1080/07853890.2023.2290213",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38061697/",
+     "doi_url": "https://doi.org/10.1080/07853890.2023.2290213"
+    },
+    {
+     "pmid": "39889999",
+     "title": "Lycium barbarum polysaccharide mitigates high-fat-diet-induced skeletal muscle atrophy by promoting AMPK/PINK1/Parkin-mediated mitophagy",
+     "journal": "International journal of biological macromolecules",
+     "year": "2025",
+     "authors": [
+      "Ren Y",
+      "Wang K",
+      "Wu Y"
+     ],
+     "doi": "10.1016/j.ijbiomac.2025.140488",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39889999/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2025.140488"
+    },
+    {
+     "pmid": "35130817",
+     "title": "Lycium Barbarum polysaccharide protects HaCaT cells from PM2.5-induced apoptosis via inhibiting oxidative stress, ER stress and autophagy",
+     "journal": "Redox report : communications in free radical research",
+     "year": "2022",
+     "authors": [
+      "Zhu S",
+      "Li X",
+      "Dang B"
+     ],
+     "doi": "10.1080/13510002.2022.2036507",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35130817/",
+     "doi_url": "https://doi.org/10.1080/13510002.2022.2036507"
+    }
+   ],
+   "reference_query": "\"Lycium barbarum polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "38061697",
+     "sentence": "This study examined the protective effects and mechanism of Lycium barbarum polysaccharides (LBP) in the context of intestinal barrier function and intestinal microbiota in mice with dextran sulfate sodium (DSS)-induced chronic ulcerative colitis (UC).",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38061697/"
+    },
+    {
+     "pmid": "39889999",
+     "sentence": "Lycium barbarum polysaccharide mitigates high-fat-diet-induced skeletal muscle atrophy by promoting AMPK/PINK1/Parkin-mediated mitophagy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39889999/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0005",
+   "name": "当归多糖",
+   "en": "Angelica sinensis polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "当归"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "阿拉伯糖",
+    "半乳糖",
+    "半乳糖醛酸"
+   ],
+   "linkage": "果胶类 α-(1→4)-聚半乳糖醛酸主链 + 阿拉伯葡聚糖分支",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "补血",
+    "免疫调节",
+    "抗辐射"
+   ],
+   "note": "当归补血活性部位之一",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 34090852, 35024180, 38338476）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "当归",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Danggui",
+     "latin": "Angelicae Sinensis Radix",
+     "category": "补血药",
+     "nature": "甘、辛，温",
+     "meridian": "归肝、心、脾经",
+     "action": "补血活血，调经止痛，润肠通便。用于血虚萎黄、眩晕心悸、月经不调、经闭痛经、虚寒腹痛、风湿痹痛、跌扑损伤、痈疽疮疡、肠燥便秘。",
+     "n_compounds": 125,
+     "n_targets": 186,
+     "n_diseases": 250
+    }
+   ],
+   "references": [
+    {
+     "pmid": "34090852",
+     "title": "Extraction, structure, pharmacological activities and drug carrier applications of Angelica sinensis polysaccharide",
+     "journal": "International journal of biological macromolecules",
+     "year": "2021",
+     "authors": [
+      "Nai J",
+      "Zhang C",
+      "Shao H"
+     ],
+     "doi": "10.1016/j.ijbiomac.2021.05.213",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34090852/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2021.05.213"
+    },
+    {
+     "pmid": "35024180",
+     "title": "Activation of Nrf2/HO-1 signaling: An important molecular mechanism of herbal medicine in the treatment of atherosclerosis via the protection of vascular endothelial cells from oxidative stress",
+     "journal": "Journal of advanced research",
+     "year": "2021",
+     "authors": [
+      "Zhang Q",
+      "Liu J",
+      "Duan H"
+     ],
+     "doi": "10.1016/j.jare.2021.06.023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35024180/",
+     "doi_url": "https://doi.org/10.1016/j.jare.2021.06.023"
+    },
+    {
+     "pmid": "38338476",
+     "title": "Angelica Sinensis Polysaccharide-Based Nanoparticles for Liver-Targeted Delivery of Oridonin",
+     "journal": "Molecules (Basel, Switzerland)",
+     "year": "2024",
+     "authors": [
+      "Sun H",
+      "Nai J",
+      "Deng B"
+     ],
+     "doi": "10.3390/molecules29030731",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38338476/",
+     "doi_url": "https://doi.org/10.3390/molecules29030731"
+    }
+   ],
+   "reference_query": "\"Angelica sinensis polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "34090852",
+     "sentence": "Extraction, structure, pharmacological activities and drug carrier applications of Angelica sinensis polysaccharide.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34090852/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0006",
+   "name": "茯苓多糖",
+   "en": "Poria cocos polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "茯苓"
+   ],
+   "monosaccharides": [
+    "葡萄糖"
+   ],
+   "linkage": "β-(1→3)-D-葡聚糖（线型为主），羧甲基化后水溶性提高",
+   "mw_distribution": "约 10–1000 kDa，水不溶性为主",
+   "activities": [
+    "利水渗湿",
+    "免疫调节"
+   ],
+   "note": "茯苓素为小分子三萜，多糖为大分子部位",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 36674937, 30444050, 31030751）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "茯苓",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Fuling",
+     "latin": "Poria Cocos(Schw.) Wolf.",
+     "category": "利水渗湿药",
+     "nature": "甘、淡，平",
+     "meridian": "归心、肺、脾、肾经",
+     "action": "利水渗湿，健脾，宁心。用于水肿尿少、痰饮眩悸、脾虚食少、便溏泄泻、心神不安、惊悸失眠。",
+     "n_compounds": 34,
+     "n_targets": 69,
+     "n_diseases": 133
+    }
+   ],
+   "references": [
+    {
+     "pmid": "36674937",
+     "title": "Poria cocos Polysaccharide Ameliorated Antibiotic-Associated Diarrhea in Mice via Regulating the Homeostasis of the Gut Microbiota and Intestinal Mucosal Barrier",
+     "journal": "International journal of molecular sciences",
+     "year": "2023",
+     "authors": [
+      "Xu H",
+      "Wang S",
+      "Jiang Y"
+     ],
+     "doi": "10.3390/ijms24021423",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36674937/",
+     "doi_url": "https://doi.org/10.3390/ijms24021423"
+    },
+    {
+     "pmid": "30444050",
+     "title": "Molecular basis for Poria cocos mushroom polysaccharide used as an antitumour drug in China",
+     "journal": "Journal of cellular and molecular medicine",
+     "year": "2019",
+     "authors": [
+      "Li X",
+      "He Y",
+      "Zeng P"
+     ],
+     "doi": "10.1111/jcmm.13564",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30444050/",
+     "doi_url": "https://doi.org/10.1111/jcmm.13564"
+    },
+    {
+     "pmid": "31030751",
+     "title": "Molecular basis for Poria cocos mushroom polysaccharide used as an antitumor drug in China",
+     "journal": "Progress in molecular biology and translational science",
+     "year": "2019",
+     "authors": [
+      "Li X",
+      "Ma L",
+      "Zhang L"
+     ],
+     "doi": "10.1016/bs.pmbts.2019.02.011",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31030751/",
+     "doi_url": "https://doi.org/10.1016/bs.pmbts.2019.02.011"
+    }
+   ],
+   "reference_query": "\"Poria cocos polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "36674937",
+     "sentence": "Poria cocos polysaccharides (PCP) have been validated for several biological activities, including antitumor, anti-inflammatory, antioxidant, immunomodulatory, hepatoprotective and modulation on gut microbiota.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36674937/"
+    },
+    {
+     "pmid": "30444050",
+     "sentence": "As a result, \"Poria cocos polysaccharide oral solution\" was developed and sold as an over-the-counter health supplement since 1970s.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30444050/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0007",
+   "name": "猪苓多糖",
+   "en": "Polyporus umbellatus polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "猪苓"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "甘露糖"
+   ],
+   "linkage": "β-(1→3)-葡聚糖主链，β-(1→6) 分支",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "免疫调节",
+    "抗肿瘤辅助"
+   ],
+   "note": "曾用于临床辅助治疗研究",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 31030753, 31602930, 37586629）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "猪苓",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Zhuling",
+     "latin": "Polyporus Umbellatus(Pers)Fr.",
+     "category": "利水渗湿药",
+     "nature": "甘、淡，平",
+     "meridian": "归肾、膀胱经",
+     "action": "利水渗湿。用于水肿、小便不利、泄泻、淋浊、带下。",
+     "n_compounds": 31,
+     "n_targets": 39,
+     "n_diseases": 61
+    }
+   ],
+   "references": [
+    {
+     "pmid": "31030753",
+     "title": "The efficacy of Polyporus Umbellatus polysaccharide in treating hepatitis B in China",
+     "journal": "Progress in molecular biology and translational science",
+     "year": "2019",
+     "authors": [
+      "Guo Z",
+      "Zang Y",
+      "Zhang L"
+     ],
+     "doi": "10.1016/bs.pmbts.2019.03.012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31030753/",
+     "doi_url": "https://doi.org/10.1016/bs.pmbts.2019.03.012"
+    },
+    {
+     "pmid": "31602930",
+     "title": "[Study on polysaccharide content and monosaccharide composition of Polyporus umbellatus from different production areas]",
+     "journal": "Zhongguo Zhong yao za zhi = Zhongguo zhongyao zazhi = China journal of Chinese materia medica",
+     "year": "2019",
+     "authors": [
+      "Song RQ",
+      "Nan TG",
+      "Yuan Y"
+     ],
+     "doi": "10.19540/j.cnki.cjcmm.20190701.103",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31602930/",
+     "doi_url": "https://doi.org/10.19540/j.cnki.cjcmm.20190701.103"
+    },
+    {
+     "pmid": "37586629",
+     "title": "Polyporus umbellatus polysaccharide iron-based nanocomposite for synergistic M1 polarization of TAMs and combinational anti-breast cancer therapy",
+     "journal": "International journal of biological macromolecules",
+     "year": "2023",
+     "authors": [
+      "Liu T",
+      "Han T",
+      "Liu C"
+     ],
+     "doi": "10.1016/j.ijbiomac.2023.126323",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37586629/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2023.126323"
+    }
+   ],
+   "reference_query": "\"Polyporus umbellatus polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "31030753",
+     "sentence": "The efficacy of Polyporus Umbellatus polysaccharide in treating hepatitis B in China.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31030753/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0008",
+   "name": "山药多糖",
+   "en": "Dioscorea polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "山药"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "甘露糖",
+    "半乳糖"
+   ],
+   "linkage": "β-(1→4)-葡甘露聚糖为主，含少量半乳糖分支",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "健脾",
+    "辅助降血糖",
+    "抗氧化"
+   ],
+   "note": "山药黏液质中含糖蛋白与多糖",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 40360104, 24872932, 21476604）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "山药",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Shanyao",
+     "latin": "Rhizoma Dioscoreae",
+     "category": "补气药",
+     "nature": "甘，平",
+     "meridian": "归脾、肺、肾经",
+     "action": "补脾养胃，生津益肺，补肾涩精。用于脾虚食少、久泻不止、肺虚喘咳、肾虚遗精、带下、尿频、虚热消渴。",
+     "n_compounds": 71,
+     "n_targets": 284,
+     "n_diseases": 281
+    }
+   ],
+   "references": [
+    {
+     "pmid": "40360104",
+     "title": "Chinese yam (Dioscorea) polysaccharide ameliorates ulcerative colitis in mice via modulating disorders of intestinal microecology and metabolism",
+     "journal": "International journal of biological macromolecules",
+     "year": "2025",
+     "authors": [
+      "Zhang C",
+      "Shu Y",
+      "Li Y"
+     ],
+     "doi": "10.1016/j.ijbiomac.2025.144110",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40360104/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2025.144110"
+    },
+    {
+     "pmid": "24872932",
+     "title": "Polysaccharides from dioscorea ( shān yào) and other phytochemicals enhance antitumor effects induced by DNA vaccine against melanoma",
+     "journal": "Journal of traditional and complementary medicine",
+     "year": "2014",
+     "authors": [
+      "Wei WC",
+      "Wang JH",
+      "Aravindaram K"
+     ],
+     "doi": "10.4103/2225-4110.124342",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24872932/",
+     "doi_url": "https://doi.org/10.4103/2225-4110.124342"
+    },
+    {
+     "pmid": "21476604",
+     "title": "Inhibitory effects of dioscorea polysaccharide on TNF-α-induced insulin resistance in mouse FL83B cells",
+     "journal": "Journal of agricultural and food chemistry",
+     "year": "2011",
+     "authors": [
+      "Lee BH",
+      "Hsu WH",
+      "Pan TM"
+     ],
+     "doi": "10.1021/jf200651c",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21476604/",
+     "doi_url": "https://doi.org/10.1021/jf200651c"
+    }
+   ],
+   "reference_query": "\"Dioscorea polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "24872932",
+     "sentence": "A Dioscorea polysaccharide fraction (DsCE-I) and several specific phytochemicals warrant further exploration as useful adjuvants for anticancer vaccines.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24872932/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0009",
+   "name": "麦冬多糖",
+   "en": "Ophiopogon japonicus polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "麦冬"
+   ],
+   "monosaccharides": [
+    "果糖",
+    "葡萄糖"
+   ],
+   "linkage": "β-(2→1)-果聚糖主链，β-(2→6) 分支（菊粉型）",
+   "mw_distribution": "约 1–100 kDa，低聚果糖组分并存",
+   "activities": [
+    "养阴润肺",
+    "辅助降血糖"
+   ],
+   "note": "麦冬养阴活性部位，果聚糖型特征明显",
+   "in_tcmsp": false,
+   "reference": "PubMed 实时检索题录 3 条（PMID 41912071, 41106743, 34920070）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "麦冬",
+     "db": "中国药典2020（TCMSP 未收录）",
+     "in_tcmsp": false,
+     "pinyin": null,
+     "latin": null,
+     "category": "补虚药 / 补阴药",
+     "nature": "甘、微苦，微寒",
+     "meridian": "归心、肺、胃经",
+     "action": "养阴生津，润肺清心。用于肺燥干咳、阴虚劳嗽、津伤口渴、心烦失眠、肠燥便秘。",
+     "n_compounds": 0,
+     "n_targets": 0,
+     "n_diseases": 0
+    }
+   ],
+   "references": [
+    {
+     "pmid": "41912071",
+     "title": "Ophiopogon japonicus polysaccharide ameliorates pulmonary fibrosis via gut microbiota-metabolite crosstalk",
+     "journal": "Microbial pathogenesis",
+     "year": "2026",
+     "authors": [
+      "Zhang PP",
+      "Cui MY",
+      "Shen Y"
+     ],
+     "doi": "10.1016/j.micpath.2026.108464",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41912071/",
+     "doi_url": "https://doi.org/10.1016/j.micpath.2026.108464"
+    },
+    {
+     "pmid": "41106743",
+     "title": "Regulatory effects of Ophiopogon japonicus polysaccharide on intestinal immune function in mice",
+     "journal": "International journal of biological macromolecules",
+     "year": "2025",
+     "authors": [
+      "Lin F",
+      "Yu L",
+      "Lu X"
+     ],
+     "doi": "10.1016/j.ijbiomac.2025.148339",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41106743/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2025.148339"
+    },
+    {
+     "pmid": "34920070",
+     "title": "MDG, an Ophiopogon japonicus polysaccharide, inhibits non-alcoholic fatty liver disease by regulating the abundance of Akkermansia muciniphila",
+     "journal": "International journal of biological macromolecules",
+     "year": "2022",
+     "authors": [
+      "Zhang L",
+      "Wang Y",
+      "Wu F"
+     ],
+     "doi": "10.1016/j.ijbiomac.2021.12.036",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34920070/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2021.12.036"
+    }
+   ],
+   "reference_query": "\"Ophiopogon japonicus polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "41912071",
+     "sentence": "Ophiopogon japonicus polysaccharide ameliorates pulmonary fibrosis via gut microbiota-metabolite crosstalk.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41912071/"
+    },
+    {
+     "pmid": "41106743",
+     "sentence": "Regulatory effects of Ophiopogon japonicus polysaccharide on intestinal immune function in mice.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41106743/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0010",
+   "name": "黄精多糖",
+   "en": "Polygonatum polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "黄精"
+   ],
+   "monosaccharides": [
+    "果糖",
+    "葡萄糖",
+    "甘露糖",
+    "半乳糖"
+   ],
+   "linkage": "果聚糖（β-(2→1)）与葡甘露聚糖混合型",
+   "mw_distribution": "约 10–200 kDa",
+   "activities": [
+    "补气养阴",
+    "抗氧化",
+    "抗疲劳"
+   ],
+   "note": "蒸制后多糖结构与含量明显变化",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 38484952, 41506304, 38871020）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "黄精",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Huangjing",
+     "latin": "Polygonati Rhizoma",
+     "category": "补阴药",
+     "nature": "甘，平",
+     "meridian": "归脾、肺、肾经",
+     "action": "补气养阴，健脾，润肺，益肾。用于脾胃气虚、体倦乏力、胃阴不足、口干食少、肺虚燥咳、精血不足。",
+     "n_compounds": 38,
+     "n_targets": 252,
+     "n_diseases": 307
+    }
+   ],
+   "references": [
+    {
+     "pmid": "38484952",
+     "title": "Research progress on medicinal components and pharmacological activities of polygonatum sibiricum",
+     "journal": "Journal of ethnopharmacology",
+     "year": "2024",
+     "authors": [
+      "Liu R",
+      "Zhang X",
+      "Cai Y"
+     ],
+     "doi": "10.1016/j.jep.2024.118024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38484952/",
+     "doi_url": "https://doi.org/10.1016/j.jep.2024.118024"
+    },
+    {
+     "pmid": "41506304",
+     "title": "Polygonatum polysaccharide improves cognitive function in senescence-accelerated mice by regulating ferroptosis through the cAMP/PKA/CREB pathway: transcriptomics-based and in vivo experimental validation",
+     "journal": "Journal of ethnopharmacology",
+     "year": "2026",
+     "authors": [
+      "Xiao L",
+      "OuYang Y",
+      "Fu Y"
+     ],
+     "doi": "10.1016/j.jep.2026.121164",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41506304/",
+     "doi_url": "https://doi.org/10.1016/j.jep.2026.121164"
+    },
+    {
+     "pmid": "38871020",
+     "title": "Polygonatum polysaccharide ameliorates D-galactose-induced cognitive dysfunction in aging rats by inhibiting ferroptosis through activation of Nrf2",
+     "journal": "Neuroscience letters",
+     "year": "2024",
+     "authors": [
+      "Xiao L",
+      "Wen H",
+      "Peng S"
+     ],
+     "doi": "10.1016/j.neulet.2024.137873",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38871020/",
+     "doi_url": "https://doi.org/10.1016/j.neulet.2024.137873"
+    }
+   ],
+   "reference_query": "\"Polygonatum polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "38484952",
+     "sentence": "Polygonatum polysaccharide has therapeutic effects on many diseases by adjusting cell signal pathways, polygonatum sibiricum have significant advantages in regulating intestinal flora, inducing apoptosis of tumor cells, activating antioxidant processes, etc.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38484952/"
+    },
+    {
+     "pmid": "41506304",
+     "sentence": "Polygonatum polysaccharide improves cognitive function in senescence-accelerated mice by regulating ferroptosis through the cAMP/PKA/CREB pathway: transcriptomics-based and in vivo experimental validation.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41506304/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0011",
+   "name": "党参多糖",
+   "en": "Codonopsis polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "党参"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "果糖",
+    "阿拉伯糖"
+   ],
+   "linkage": "葡聚糖（α-(1→4) 为主）与阿拉伯半乳聚糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "补气",
+    "抗疲劳",
+    "免疫调节"
+   ],
+   "note": "党参替代人参的常见活性大分子",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 34694015, 30797152, 32615228）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "党参",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Dangshen",
+     "latin": "Codonopsis Radix",
+     "category": "补气药",
+     "nature": "甘，平",
+     "meridian": "归脾、肺经",
+     "action": "健脾益肺，养血生津。用于脾肺气虚、食少倦怠、咳嗽虚喘、气血不足、面色萎黄、心悸气短、津伤口渴、内热消渴。",
+     "n_compounds": 134,
+     "n_targets": 260,
+     "n_diseases": 326
+    }
+   ],
+   "references": [
+    {
+     "pmid": "34694015",
+     "title": "Antioxidant activities of sulfated Codonopsis polysaccharides in acute oxidative stress",
+     "journal": "Journal of food biochemistry",
+     "year": "2021",
+     "authors": [
+      "Yang S",
+      "Sun J",
+      "Gu D"
+     ],
+     "doi": "10.1111/jfbc.13974",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34694015/",
+     "doi_url": "https://doi.org/10.1111/jfbc.13974"
+    },
+    {
+     "pmid": "30797152",
+     "title": "Polysaccharide from Radix Codonopsis has beneficial effects on the maintenance of T-cell balance in mice",
+     "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+     "year": "2019",
+     "authors": [
+      "Deng X",
+      "Fu Y",
+      "Luo S"
+     ],
+     "doi": "10.1016/j.biopha.2019.108682",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30797152/",
+     "doi_url": "https://doi.org/10.1016/j.biopha.2019.108682"
+    },
+    {
+     "pmid": "32615228",
+     "title": "Production of a codonopsis polysaccharide iron complex and evaluation of its properties",
+     "journal": "International journal of biological macromolecules",
+     "year": "2020",
+     "authors": [
+      "Feng G",
+      "Zhang XF"
+     ],
+     "doi": "10.1016/j.ijbiomac.2020.06.210",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32615228/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2020.06.210"
+    }
+   ],
+   "reference_query": "\"Codonopsis polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "34694015",
+     "sentence": "Antioxidant activities of sulfated Codonopsis polysaccharides in acute oxidative stress.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34694015/"
+    },
+    {
+     "pmid": "30797152",
+     "sentence": "Radix Codonopsis polysaccharide (RCP) is isolated from the root of the Chinese herb Codonopsis pilosula.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30797152/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0012",
+   "name": "杜仲多糖",
+   "en": "Eucommia polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "杜仲"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "阿拉伯糖",
+    "半乳糖"
+   ],
+   "linkage": "葡聚糖与阿拉伯半乳聚糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "强筋骨",
+    "辅助降压"
+   ],
+   "note": "杜仲皮与叶多糖组成不同",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 2 条（PMID 39459162, 38886454）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "杜仲",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Duzhong",
+     "latin": "Eucommiae Cortex",
+     "category": "补阳药",
+     "nature": "甘，温",
+     "meridian": "归肝、肾经",
+     "action": "补肝肾，强筋骨，安胎。用于肝肾不足、腰膝酸痛、筋骨无力、头晕目眩、妊娠漏血、胎动不安。",
+     "n_compounds": 147,
+     "n_targets": 383,
+     "n_diseases": 388
+    }
+   ],
+   "references": [
+    {
+     "pmid": "39459162",
+     "title": "Extraction, Characterization, and Antioxidant Activity of Eucommia ulmoides Polysaccharides",
+     "journal": "Molecules (Basel, Switzerland)",
+     "year": "2024",
+     "authors": [
+      "Peng Y",
+      "Yang Y",
+      "Tian Y"
+     ],
+     "doi": "10.3390/molecules29204793",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39459162/",
+     "doi_url": "https://doi.org/10.3390/molecules29204793"
+    },
+    {
+     "pmid": "38886454",
+     "title": "Effect of dietary Eucommia ulmoides oliver polysaccharide on immune function and meat quality of Songliao Black Pigs",
+     "journal": "Scientific reports",
+     "year": "2024",
+     "authors": [
+      "Liang Y",
+      "Tang Z",
+      "Wang H"
+     ],
+     "doi": "10.1038/s41598-024-64257-4",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38886454/",
+     "doi_url": "https://doi.org/10.1038/s41598-024-64257-4"
+    }
+   ],
+   "reference_query": "\"Eucommia polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "38886454",
+     "sentence": "Dietary Eucommia polysaccharide enhanced immune function in Songliao Black Pigs, improved growth and carcass performance, increased the expression of genes related to meat quality traits and improved meat quality.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38886454/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0013",
+   "name": "甘草多糖",
+   "en": "Glycyrrhiza polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "甘草"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "阿拉伯糖",
+    "半乳糖",
+    "半乳糖醛酸"
+   ],
+   "linkage": "葡聚糖 + 阿拉伯半乳聚糖 + 果胶类",
+   "mw_distribution": "约 10–200 kDa",
+   "activities": [
+    "抗病毒",
+    "免疫调节"
+   ],
+   "note": "与甘草酸（小分子三萜）属不同部位",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 33887291, 37948152, 37408066）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "甘草",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Gancao",
+     "latin": "licorice",
+     "category": "补气药",
+     "nature": "甘，平",
+     "meridian": "归心、肺、脾、胃经",
+     "action": "补脾益气，清热解毒，祛痰止咳，缓急止痛，调和诸药。用于脾胃虚弱、倦怠乏力、心悸气短、咳嗽痰多、脘腹及四肢挛急疼痛、痈肿疮毒，并可缓解药物毒性、烈性。",
+     "n_compounds": 280,
+     "n_targets": 310,
+     "n_diseases": 353
+    }
+   ],
+   "references": [
+    {
+     "pmid": "33887291",
+     "title": "Isolation, structural characterization, biological activity, and application of Glycyrrhiza polysaccharides: Systematic review",
+     "journal": "International journal of biological macromolecules",
+     "year": "2021",
+     "authors": [
+      "Simayi Z",
+      "Rozi P",
+      "Yang X"
+     ],
+     "doi": "10.1016/j.ijbiomac.2021.04.099",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33887291/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2021.04.099"
+    },
+    {
+     "pmid": "37948152",
+     "title": "Modulating the gut microbiota is involved in the effect of low-molecular-weight Glycyrrhiza polysaccharide on immune function",
+     "journal": "Gut microbes",
+     "year": "2023",
+     "authors": [
+      "Song W",
+      "Wang Y",
+      "Li G"
+     ],
+     "doi": "10.1080/19490976.2023.2276814",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37948152/",
+     "doi_url": "https://doi.org/10.1080/19490976.2023.2276814"
+    },
+    {
+     "pmid": "37408066",
+     "title": "Glycyrrhiza polysaccharides inhibits PRRSV replication",
+     "journal": "Virology journal",
+     "year": "2023",
+     "authors": [
+      "Yang Y",
+      "Liu Y",
+      "Lou R"
+     ],
+     "doi": "10.1186/s12985-023-02052-9",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37408066/",
+     "doi_url": "https://doi.org/10.1186/s12985-023-02052-9"
+    }
+   ],
+   "reference_query": "\"Glycyrrhiza polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "33887291",
+     "sentence": "Isolation, structural characterization, biological activity, and application of Glycyrrhiza polysaccharides: Systematic review.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33887291/"
+    },
+    {
+     "pmid": "37948152",
+     "sentence": "Modulating the gut microbiota is involved in the effect of low-molecular-weight  Low molecular weight (6.5 kDa) Glycyrrhiza polysaccharide (GP) exhibits good immunomodulatory activity, however, the mechanism underlying GP-mediated regulation of immunity and gut microbiota remains unclear.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37948152/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0014",
+   "name": "天花粉多糖",
+   "en": "Trichosanthes polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "天花粉"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "果糖",
+    "半乳糖"
+   ],
+   "linkage": "葡聚糖与果聚糖混合型",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "清热生津"
+   ],
+   "note": "天花粉同时含特征蛋白（天花粉蛋白）",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 1 条（PMID 30979080）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "天花粉",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Tianhuafen",
+     "latin": "Trichosanthis Radix",
+     "category": "清热泻火药",
+     "nature": "甘、微苦，微寒",
+     "meridian": "归肺、胃经",
+     "action": "清热泻火，生津止渴，消肿排脓。用于热病烦渴、肺热燥咳、内热消渴、疮疡肿毒。",
+     "n_compounds": 15,
+     "n_targets": 50,
+     "n_diseases": 68
+    }
+   ],
+   "references": [
+    {
+     "pmid": "30979080",
+     "title": "Comparative Analysis of Carbohydrates, Nucleosides and Amino Acids in Different Parts of Trichosanthes kirilowii Maxim. by (Ultra) High-Performance Liquid Chromatography Coupled with Tandem Mass Spectrometry and Evaporative Light Scattering Detector Methods",
+     "journal": "Molecules (Basel, Switzerland)",
+     "year": "2019",
+     "authors": [
+      "Zhang HQ",
+      "Liu P",
+      "Duan JA"
+     ],
+     "doi": "10.3390/molecules24071440",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30979080/",
+     "doi_url": "https://doi.org/10.3390/molecules24071440"
+    }
+   ],
+   "reference_query": "\"Trichosanthis Radix\"[Title/Abstract] AND polysaccharide[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0015",
+   "name": "薏苡仁多糖",
+   "en": "Coix seed polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "薏苡仁"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "甘露糖",
+    "阿拉伯糖"
+   ],
+   "linkage": "葡甘露聚糖为主",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "健脾利湿",
+    "辅助降血糖"
+   ],
+   "note": "薏苡仁油为小分子部位",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 40274530, 41005408, 40758393）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "薏苡仁",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Yiyiren",
+     "latin": "Coicis Semen",
+     "category": "利水渗湿药",
+     "nature": "甘、淡，凉",
+     "meridian": "归脾、肺、肾经",
+     "action": "利水渗湿，健脾止泻，除痹，排脓，解毒散结。用于水肿脚气、脾虚泄泻、湿痹拘挛、肺痈肠痈。",
+     "n_compounds": 38,
+     "n_targets": 131,
+     "n_diseases": 201
+    }
+   ],
+   "references": [
+    {
+     "pmid": "40274530",
+     "title": "Coix Seed Polysaccharide Mitigates Ulcerative Colitis in Mice through the Modulation of Gut Microbiota and Improvement of Intestinal Metabolism Balance",
+     "journal": "Journal of agricultural and food chemistry",
+     "year": "2025",
+     "authors": [
+      "Ji ZH",
+      "Xie WY",
+      "Wu HY"
+     ],
+     "doi": "10.1021/acs.jafc.5c02458",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40274530/",
+     "doi_url": "https://doi.org/10.1021/acs.jafc.5c02458"
+    },
+    {
+     "pmid": "41005408",
+     "title": "Structural characterizations and anti-aging activities of a homogeneous polysaccharide derived from Coix seed-lactic acid bacteria fermentation",
+     "journal": "International journal of biological macromolecules",
+     "year": "2025",
+     "authors": [
+      "Cheng Y",
+      "He S",
+      "Wei Z"
+     ],
+     "doi": "10.1016/j.ijbiomac.2025.147879",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41005408/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2025.147879"
+    },
+    {
+     "pmid": "40758393",
+     "title": "Structural characterization and fermentation properties of a novel coix seed polysaccharide (CSP-A) with prebiotic potential",
+     "journal": "Journal of the science of food and agriculture",
+     "year": "2025",
+     "authors": [
+      "Liang W",
+      "Zhang J",
+      "Yao Y"
+     ],
+     "doi": "10.1002/jsfa.70086",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40758393/",
+     "doi_url": "https://doi.org/10.1002/jsfa.70086"
+    }
+   ],
+   "reference_query": "\"Coix seed polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "40274530",
+     "sentence": "Coix Seed Polysaccharide Mitigates Ulcerative Colitis in Mice through the Modulation of Gut Microbiota and Improvement of Intestinal Metabolism Balance.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40274530/"
+    },
+    {
+     "pmid": "41005408",
+     "sentence": "This study systematically investigated the anti-aging effects and mechanism of purified Coix seed polysaccharide (CP1) for the first time.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41005408/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0016",
+   "name": "莲子多糖",
+   "en": "Lotus seed polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "莲子"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "半乳糖",
+    "阿拉伯糖"
+   ],
+   "linkage": "葡聚糖与半乳聚糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "抗氧化",
+    "免疫调节"
+   ],
+   "note": "莲子心含生物碱（小分子）",
+   "in_tcmsp": false,
+   "reference": "PubMed 实时检索题录 3 条（PMID 39216588, 34617945, 34071638）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "莲子",
+     "db": "中国药典2020（TCMSP 未收录）",
+     "in_tcmsp": false,
+     "pinyin": null,
+     "latin": null,
+     "category": "收涩药",
+     "nature": "甘、涩，平",
+     "meridian": "归脾、肾、心经",
+     "action": "补脾止泻，止带，益肾涩精，养心安神。用于脾虚泄泻、带下、遗精、心悸失眠。",
+     "n_compounds": 0,
+     "n_targets": 0,
+     "n_diseases": 0
+    }
+   ],
+   "references": [
+    {
+     "pmid": "39216588",
+     "title": "Preparation, structural characterization, and biological activities of lotus polysaccharides: A review",
+     "journal": "International journal of biological macromolecules",
+     "year": "2024",
+     "authors": [
+      "Liu H",
+      "Wang S",
+      "Qiu K"
+     ],
+     "doi": "10.1016/j.ijbiomac.2024.135191",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39216588/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2024.135191"
+    },
+    {
+     "pmid": "34617945",
+     "title": "Pectic polysaccharide from Nelumbo nucifera leaves promotes intestinal antioxidant defense in vitro and in vivo",
+     "journal": "Food & function",
+     "year": "2021",
+     "authors": [
+      "Huang C",
+      "Peng X",
+      "Pang DJ"
+     ],
+     "doi": "10.1039/d1fo02354c",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34617945/",
+     "doi_url": "https://doi.org/10.1039/d1fo02354c"
+    },
+    {
+     "pmid": "34071638",
+     "title": "Polysaccharide Derived from Nelumbo nucifera Lotus Plumule Shows Potential Prebiotic Activity and Ameliorates Insulin Resistance in HepG2 Cells",
+     "journal": "Polymers",
+     "year": "2021",
+     "authors": [
+      "Le B",
+      "Anh PT",
+      "Yang SH"
+     ],
+     "doi": "10.3390/polym13111780",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34071638/",
+     "doi_url": "https://doi.org/10.3390/polym13111780"
+    }
+   ],
+   "reference_query": "\"Nelumbo nucifera\"[Title/Abstract] AND polysaccharide[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0017",
+   "name": "何首乌多糖",
+   "en": "Polygonum multiflorum polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "何首乌"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "阿拉伯糖",
+    "半乳糖"
+   ],
+   "linkage": "葡聚糖与阿拉伯半乳聚糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "补肝肾",
+    "抗氧化"
+   ],
+   "note": "生首乌与制首乌多糖组成不同",
+   "in_tcmsp": false,
+   "reference": "PubMed 实时检索题录 2 条（PMID 32687904, 29432832）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "何首乌",
+     "db": "中国药典2020（TCMSP 未收录）",
+     "in_tcmsp": false,
+     "pinyin": null,
+     "latin": null,
+     "category": "补虚药 / 补血药",
+     "nature": "苦、甘、涩，微温",
+     "meridian": "归肝、心、肾经",
+     "action": "解毒，消痈，截疟，润肠通便；制后补肝肾，益精血，乌须发，强筋骨。用于瘰疬疮痈、肠燥便秘、血虚萎黄。",
+     "n_compounds": 0,
+     "n_targets": 0,
+     "n_diseases": 0
+    }
+   ],
+   "references": [
+    {
+     "pmid": "32687904",
+     "title": "Pharmacological and metagenomics evidence of polysaccharide from Polygonum multiflorum in the alleviation of insulin resistance",
+     "journal": "International journal of biological macromolecules",
+     "year": "2020",
+     "authors": [
+      "Bi Q",
+      "Gu W",
+      "Meng F"
+     ],
+     "doi": "10.1016/j.ijbiomac.2020.07.085",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32687904/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2020.07.085"
+    },
+    {
+     "pmid": "29432832",
+     "title": "New utilization of Polygonum multiflorum polysaccharide as macromolecular carrier of 5-fluorouracil for controlled release and immunoprotection",
+     "journal": "International journal of biological macromolecules",
+     "year": "2018",
+     "authors": [
+      "Zhang Q",
+      "Xu Y",
+      "Lv J"
+     ],
+     "doi": "10.1016/j.ijbiomac.2018.02.052",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29432832/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2018.02.052"
+    }
+   ],
+   "reference_query": "\"Polygonum multiflorum polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "29432832",
+     "sentence": "New utilization of Polygonum multiflorum polysaccharide as macromolecular carrier of 5-fluorouracil for controlled release and immunoprotection.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29432832/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0018",
+   "name": "五味子多糖",
+   "en": "Schisandra polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "五味子"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "半乳糖",
+    "阿拉伯糖"
+   ],
+   "linkage": "葡聚糖与半乳聚糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "保肝",
+    "抗氧化"
+   ],
+   "note": "五味子醇甲为小分子木脂素",
+   "in_tcmsp": false,
+   "reference": "PubMed 实时检索题录 3 条（PMID 26993529, 37544014, 31400930）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "五味子",
+     "db": "中国药典2020（TCMSP 未收录）",
+     "in_tcmsp": false,
+     "pinyin": null,
+     "latin": null,
+     "category": "收涩药",
+     "nature": "酸、甘，温",
+     "meridian": "归肺、心、肾经",
+     "action": "收敛固涩，益气生津，补肾宁心。用于久嗽虚喘、梦遗滑精、遗尿尿频、自汗盗汗、心悸失眠。",
+     "n_compounds": 0,
+     "n_targets": 0,
+     "n_diseases": 0
+    }
+   ],
+   "references": [
+    {
+     "pmid": "26993529",
+     "title": "Schisandra polysaccharide increased glucose consumption by up-regulating the expression of GLUT-4",
+     "journal": "International journal of biological macromolecules",
+     "year": "2016",
+     "authors": [
+      "Jin D",
+      "Zhao T",
+      "Feng WW"
+     ],
+     "doi": "10.1016/j.ijbiomac.2016.03.028",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26993529/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2016.03.028"
+    },
+    {
+     "pmid": "37544014",
+     "title": "Schisandra chinensis (Turcz.) Baill. polysaccharide inhibits influenza A virus in vitro and in vivo",
+     "journal": "FEBS open bio",
+     "year": "2023",
+     "authors": [
+      "Qi J",
+      "Lv C",
+      "Guo J"
+     ],
+     "doi": "10.1002/2211-5463.13690",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37544014/",
+     "doi_url": "https://doi.org/10.1002/2211-5463.13690"
+    },
+    {
+     "pmid": "31400930",
+     "title": "Schisandra chinensis acidic polysaccharide partialy reverses acetaminophen-induced liver injury in mice",
+     "journal": "Journal of pharmacological sciences",
+     "year": "2019",
+     "authors": [
+      "Che J",
+      "Yang S",
+      "Qiao Z"
+     ],
+     "doi": "10.1016/j.jphs.2019.07.008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31400930/",
+     "doi_url": "https://doi.org/10.1016/j.jphs.2019.07.008"
+    }
+   ],
+   "reference_query": "\"Schisandra polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "26993529",
+     "sentence": "Schisandra polysaccharide increased glucose consumption by up-regulating the expression of GLUT-4.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26993529/"
+    },
+    {
+     "pmid": "37544014",
+     "sentence": "Schisandra polysaccharide (SPJ) is a polysaccharide derived from the fruit of Schisandra chinensis (Turcz.) Baill.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37544014/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0019",
+   "name": "酸枣仁多糖",
+   "en": "Jujube seed polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "酸枣仁"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "阿拉伯糖",
+    "半乳糖"
+   ],
+   "linkage": "葡聚糖与阿拉伯半乳聚糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "安神",
+    "抗氧化"
+   ],
+   "note": "酸枣仁皂苷为小分子部位",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 1 条（PMID 42978181）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "酸枣仁",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Suanzaoren",
+     "latin": "Ziziphi Spinosae Semen",
+     "category": "安神药",
+     "nature": "甘、酸，平",
+     "meridian": "归肝、胆、心经",
+     "action": "养心补肝，宁心安神，敛汗，生津。用于虚烦不眠、惊悸多梦、体虚多汗、津伤口渴。",
+     "n_compounds": 33,
+     "n_targets": 51,
+     "n_diseases": 161
+    }
+   ],
+   "references": [
+    {
+     "pmid": "42978181",
+     "title": "Dosage-dependent effects of Semen Ziziphi Spinosae on post-acidification inhibition, protein structure and functional properties of goat milk fermented by Lactiplantibacillus plantarum",
+     "journal": "Journal of the science of food and agriculture",
+     "year": "2026",
+     "authors": [
+      "Wang Q",
+      "Nie M",
+      "Yang T"
+     ],
+     "doi": "10.1002/jsfa.71128",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42978181/",
+     "doi_url": "https://doi.org/10.1002/jsfa.71128"
+    }
+   ],
+   "reference_query": "\"Ziziphi Spinosae\"[Title/Abstract] AND polysaccharide[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0020",
+   "name": "生地黄多糖",
+   "en": "Rehmannia polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "生地黄",
+    "熟地黄"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "半乳糖",
+    "阿拉伯糖",
+    "半乳糖醛酸"
+   ],
+   "linkage": "果胶类与葡聚糖混合型",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "清热凉血",
+    "辅助降血糖"
+   ],
+   "note": "炮制后多糖降解、结构发生变化",
+   "in_tcmsp": false,
+   "reference": "PubMed 实时检索题录 2 条（PMID 39029829, 11477910）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "生地黄",
+     "db": "中国药典2020（TCMSP 未收录）",
+     "in_tcmsp": false,
+     "pinyin": null,
+     "latin": null,
+     "category": "清热药 / 清热凉血药",
+     "nature": "甘、苦，寒",
+     "meridian": "归心、肝、肾经",
+     "action": "清热凉血，养阴生津。用于热入营血、温毒发斑、吐血衄血、热病伤阴、津伤便秘。",
+     "n_compounds": 0,
+     "n_targets": 0,
+     "n_diseases": 0
+    },
+    {
+     "name": "熟地黄",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Shudihuang",
+     "latin": "Rehmanniae Radix Praeparata",
+     "category": "补血药",
+     "nature": "甘，微温",
+     "meridian": "归肝、肾经",
+     "action": "补血滋阴，益精填髓。用于血虚萎黄、心悸怔忡、月经不调、崩漏下血、肝肾阴虚、腰膝酸软、骨蒸潮热、盗汗遗精、内热消渴。",
+     "n_compounds": 76,
+     "n_targets": 152,
+     "n_diseases": 234
+    }
+   ],
+   "references": [
+    {
+     "pmid": "39029829",
+     "title": "Study on the mechanism of macrophages activated by phosphoesterified rehmanniae polysaccharide on human gastric cancer cells",
+     "journal": "International journal of biological macromolecules",
+     "year": "2024",
+     "authors": [
+      "Liu X",
+      "Yang F",
+      "Ren P"
+     ],
+     "doi": "10.1016/j.ijbiomac.2024.133952",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39029829/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2024.133952"
+    },
+    {
+     "pmid": "11477910",
+     "title": "[Treatment of 34 cases of chronic aplastic anemia using prepared Rehmannia polysaccharide associated with stanozolol]",
+     "journal": "Zhongguo Zhong xi yi jie he za zhi Zhongguo Zhongxiyi jiehe zazhi = Chinese journal of integrated traditional and Western medicine",
+     "year": "1998",
+     "authors": [
+      "Yuan A",
+      "Liu C",
+      "Huang X"
+     ],
+     "doi": "",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11477910/",
+     "doi_url": ""
+    }
+   ],
+   "reference_query": "\"Rehmannia polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "39029829",
+     "sentence": "Rehmannia polysaccharide (RPS) possesses immunomodulatory and anti-tumor properties, yet its efficacy is suboptimal.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39029829/"
+    },
+    {
+     "pmid": "11477910",
+     "sentence": "[Treatment of 34 cases of chronic aplastic anemia using prepared Rehmannia polysaccharide associated with stanozolol].",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11477910/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0021",
+   "name": "丹参多糖",
+   "en": "Salvia miltiorrhiza polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "丹参"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "阿拉伯糖",
+    "半乳糖"
+   ],
+   "linkage": "葡聚糖与阿拉伯半乳聚糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "心血管保护",
+    "抗氧化"
+   ],
+   "note": "丹参酮/酚酸为小分子部位",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 38636259, 36746576, 35803508）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "丹参",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Danshen",
+     "latin": "Radix Salviae",
+     "category": "活血祛瘀药",
+     "nature": "苦，微寒",
+     "meridian": "归心、肝经",
+     "action": "活血祛瘀，通经止痛，清心除烦，凉血消痈。用于胸痹心痛、脘腹胁痛、癥瘕积聚、热痹疼痛、心烦不眠、月经不调、痛经经闭、疮疡肿痛。",
+     "n_compounds": 202,
+     "n_targets": 452,
+     "n_diseases": 410
+    }
+   ],
+   "references": [
+    {
+     "pmid": "38636259",
+     "title": "Salvia miltiorrhiza polysaccharide mitigates AFB1-induced liver injury in rabbits",
+     "journal": "Ecotoxicology and environmental safety",
+     "year": "2024",
+     "authors": [
+      "Zhang L",
+      "Liu Y",
+      "Zhang Q"
+     ],
+     "doi": "10.1016/j.ecoenv.2024.116344",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38636259/",
+     "doi_url": "https://doi.org/10.1016/j.ecoenv.2024.116344"
+    },
+    {
+     "pmid": "36746576",
+     "title": "Salvia miltiorrhiza polysaccharide and its related metabolite 5-methoxyindole-3-carboxaldehyde ameliorate experimental colitis by regulating Nrf2/Keap1 signaling pathway",
+     "journal": "Carbohydrate polymers",
+     "year": "2023",
+     "authors": [
+      "Fu YP",
+      "Peng X",
+      "Zhang CW"
+     ],
+     "doi": "10.1016/j.carbpol.2023.120626",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36746576/",
+     "doi_url": "https://doi.org/10.1016/j.carbpol.2023.120626"
+    },
+    {
+     "pmid": "35803508",
+     "title": "Salvia miltiorrhiza polysaccharide activated macrophages and improved the disease resistance of sturgeon against Aeromonas hydrophila",
+     "journal": "Fish & shellfish immunology",
+     "year": "2022",
+     "authors": [
+      "Chen D",
+      "Yang L",
+      "Yang F"
+     ],
+     "doi": "10.1016/j.fsi.2022.06.062",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35803508/",
+     "doi_url": "https://doi.org/10.1016/j.fsi.2022.06.062"
+    }
+   ],
+   "reference_query": "\"Salvia miltiorrhiza polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "38636259",
+     "sentence": "Salvia miltiorrhiza polysaccharide mitigates AFB1-induced liver injury in rabbits.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38636259/"
+    },
+    {
+     "pmid": "36746576",
+     "sentence": "Salvia miltiorrhiza polysaccharide and its related metabolite 5-methoxyindole-3-carboxaldehyde ameliorate experimental colitis by regulating Nrf2/Keap1 signaling pathway.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36746576/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0022",
+   "name": "三七多糖",
+   "en": "Panax notoginseng polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "三七"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "阿拉伯糖",
+    "半乳糖"
+   ],
+   "linkage": "葡聚糖与阿拉伯半乳聚糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "止血散瘀",
+    "免疫调节"
+   ],
+   "note": "三七皂苷为小分子部位",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 40660236, 37473886, 36230175）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "三七",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Sanqi",
+     "latin": "Panax Notoginseng (Burk.) F. H. Chen Ex C. Chow",
+     "category": "化瘀止血药",
+     "nature": "甘、微苦，温",
+     "meridian": "归肝、胃经",
+     "action": "散瘀止血，消肿定痛。用于咯血吐血、衄血便血、崩漏、外伤出血、跌扑肿痛。",
+     "n_compounds": 119,
+     "n_targets": 269,
+     "n_diseases": 317
+    }
+   ],
+   "references": [
+    {
+     "pmid": "40660236",
+     "title": "Engineered Panax notoginseng polysaccharide micelles inhibit macrophage polarization and delay the progression of rheumatoid arthritis via JAK2-STAT3 signaling pathway",
+     "journal": "Journal of nanobiotechnology",
+     "year": "2025",
+     "authors": [
+      "Yu Y",
+      "Kong L",
+      "Guo RB"
+     ],
+     "doi": "10.1186/s12951-025-03576-8",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40660236/",
+     "doi_url": "https://doi.org/10.1186/s12951-025-03576-8"
+    },
+    {
+     "pmid": "37473886",
+     "title": "Panax Notoginseng polysaccharide stabilized gel-like Pickering emulsions: Stability and mechanism",
+     "journal": "International journal of biological macromolecules",
+     "year": "2023",
+     "authors": [
+      "Li D",
+      "Wu Y",
+      "Yin H"
+     ],
+     "doi": "10.1016/j.ijbiomac.2023.125893",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37473886/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2023.125893"
+    },
+    {
+     "pmid": "36230175",
+     "title": "Hypoglycemic Effects of Novel Panax notoginseng Polysaccharide in Mice with Diet-Induced Obesity",
+     "journal": "Foods (Basel, Switzerland)",
+     "year": "2022",
+     "authors": [
+      "Li X",
+      "Liu H",
+      "Yang HR"
+     ],
+     "doi": "10.3390/foods11193101",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36230175/",
+     "doi_url": "https://doi.org/10.3390/foods11193101"
+    }
+   ],
+   "reference_query": "\"Panax notoginseng polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "40660236",
+     "sentence": "Engineered Panax notoginseng polysaccharide micelles inhibit macrophage polarization and delay the progression of rheumatoid arthritis via JAK2-STAT3 signaling pathway.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40660236/"
+    },
+    {
+     "pmid": "37473886",
+     "sentence": "Panax Notoginseng polysaccharide stabilized gel-like Pickering emulsions: Stability and mechanism.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37473886/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0023",
+   "name": "石斛多糖",
+   "en": "Dendrobium polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "石斛"
+   ],
+   "monosaccharides": [
+    "甘露糖",
+    "葡萄糖"
+   ],
+   "linkage": "β-(1→4)-甘露葡聚糖（mannoglucan），部分乙酰化",
+   "mw_distribution": "约 10–1000 kDa",
+   "activities": [
+    "益胃生津",
+    "免疫调节"
+   ],
+   "note": "石斛碱为小分子部位",
+   "in_tcmsp": false,
+   "reference": "PubMed 实时检索题录 3 条（PMID 38186063, 42492261, 36177044）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "石斛",
+     "db": "中国药典2020（TCMSP 未收录）",
+     "in_tcmsp": false,
+     "pinyin": null,
+     "latin": null,
+     "category": "补虚药 / 补阴药",
+     "nature": "甘，微寒",
+     "meridian": "归胃、肾经",
+     "action": "益胃生津，滋阴清热。用于热病津伤、口干烦渴、胃阴不足、食少干呕、阴虚火旺、骨蒸劳热。",
+     "n_compounds": 0,
+     "n_targets": 0,
+     "n_diseases": 0
+    }
+   ],
+   "references": [
+    {
+     "pmid": "38186063",
+     "title": "Dendrobium polysaccharide (DOP) ameliorates the LL-37-induced rosacea by inhibiting NF-κB activation in a mouse model",
+     "journal": "Skin research and technology : official journal of International Society for Bioengineering and the Skin (ISBS) [and] International Society for Digital Imaging of Skin (ISDIS) [and] International Society for Skin Imaging (ISSI)",
+     "year": "2024",
+     "authors": [
+      "Zeng B",
+      "Yang Z",
+      "Jiang G"
+     ],
+     "doi": "10.1111/srt.13543",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38186063/",
+     "doi_url": "https://doi.org/10.1111/srt.13543"
+    },
+    {
+     "pmid": "42492261",
+     "title": "A water-soluble Dendrobium officinale polysaccharide (DOPW) attenuates hepatic fibrosis via gut microbiota-mediated autophagy activation",
+     "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+     "year": "2026",
+     "authors": [
+      "Zhu Y",
+      "Ding X",
+      "Wang X"
+     ],
+     "doi": "10.1016/j.phymed.2026.158582",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42492261/",
+     "doi_url": "https://doi.org/10.1016/j.phymed.2026.158582"
+    },
+    {
+     "pmid": "36177044",
+     "title": "Refined polysaccharide from Dendrobium devonianum resists H1N1 influenza viral infection in mice by activating immunity through the TLR4/MyD88/NF-κB pathway",
+     "journal": "Frontiers in immunology",
+     "year": "2022",
+     "authors": [
+      "Wei X",
+      "Sun W",
+      "Zhu P"
+     ],
+     "doi": "10.3389/fimmu.2022.999945",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36177044/",
+     "doi_url": "https://doi.org/10.3389/fimmu.2022.999945"
+    }
+   ],
+   "reference_query": "\"Dendrobium polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "38186063",
+     "sentence": "Dendrobium polysaccharide (DOP) ameliorates the LL-37-induced rosacea by inhibiting NF-κB activation in a mouse model.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38186063/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0024",
+   "name": "肉苁蓉多糖",
+   "en": "Cistanche polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "肉苁蓉"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "半乳糖",
+    "鼠李糖",
+    "阿拉伯糖"
+   ],
+   "linkage": "葡聚糖与阿拉伯半乳聚糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "补肾阳",
+    "抗氧化",
+    "抗疲劳"
+   ],
+   "note": "松果菊苷为小分子苯乙醇苷",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 32096914, 27637449, 29968926）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "肉苁蓉",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Roucongrong",
+     "latin": "Cistanches Herba",
+     "category": "补阳药",
+     "nature": "甘、咸，温",
+     "meridian": "归肾、大肠经",
+     "action": "补肾阳，益精血，润肠通便。用于肾阳不足、精血亏虚、阳痿不孕、腰膝酸软、肠燥便秘。",
+     "n_compounds": 75,
+     "n_targets": 313,
+     "n_diseases": 341
+    }
+   ],
+   "references": [
+    {
+     "pmid": "32096914",
+     "title": "Cistanche deserticola polysaccharide induces melanogenesis in melanocytes and reduces oxidative stress via activating NRF2/HO-1 pathway",
+     "journal": "Journal of cellular and molecular medicine",
+     "year": "2020",
+     "authors": [
+      "Hu Y",
+      "Huang J",
+      "Li Y"
+     ],
+     "doi": "10.1111/jcmm.15038",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32096914/",
+     "doi_url": "https://doi.org/10.1111/jcmm.15038"
+    },
+    {
+     "pmid": "27637449",
+     "title": "Preliminary characterizations, antioxidant and hepatoprotective activity of polysaccharide from Cistanche deserticola",
+     "journal": "International journal of biological macromolecules",
+     "year": "2016",
+     "authors": [
+      "Guo Y",
+      "Cao L",
+      "Zhao Q"
+     ],
+     "doi": "10.1016/j.ijbiomac.2016.09.039",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27637449/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2016.09.039"
+    },
+    {
+     "pmid": "29968926",
+     "title": "Cistanche deserticola polysaccharide attenuates osteoclastogenesis and bone resorption via inhibiting RANKL signaling and reactive oxygen species production",
+     "journal": "Journal of cellular physiology",
+     "year": "2018",
+     "authors": [
+      "Song D",
+      "Cao Z",
+      "Liu Z"
+     ],
+     "doi": "10.1002/jcp.26882",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29968926/",
+     "doi_url": "https://doi.org/10.1002/jcp.26882"
+    }
+   ],
+   "reference_query": "\"Cistanche\"[Title/Abstract] AND polysaccharide[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0025",
+   "name": "白术多糖",
+   "en": "Atractylodes polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "白术"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "阿拉伯糖",
+    "半乳糖"
+   ],
+   "linkage": "葡聚糖与阿拉伯半乳聚糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "健脾",
+    "免疫调节"
+   ],
+   "note": "白术内酯为小分子部位",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 39667762, 41155481, 41932472）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "白术",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Baizhu",
+     "latin": "Atractylodes Macrocephala Koidz.",
+     "category": "补气药",
+     "nature": "苦、甘，温",
+     "meridian": "归脾、胃经",
+     "action": "健脾益气，燥湿利水，止汗，安胎。用于脾虚食少、腹胀泄泻、痰饮眩悸、水肿、自汗、胎动不安。",
+     "n_compounds": 55,
+     "n_targets": 257,
+     "n_diseases": 271
+    }
+   ],
+   "references": [
+    {
+     "pmid": "39667762",
+     "title": "Atractylodes macrocephala Koidz polysaccharide ameliorates DSS-induced colitis in mice by regulating the gut microbiota and tryptophan metabolism",
+     "journal": "British journal of pharmacology",
+     "year": "2025",
+     "authors": [
+      "Zhang QW",
+      "Yang MJ",
+      "Liao CY"
+     ],
+     "doi": "10.1111/bph.17409",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39667762/",
+     "doi_url": "https://doi.org/10.1111/bph.17409"
+    },
+    {
+     "pmid": "41155481",
+     "title": "Atractylodes macrocephala Koidz. Polysaccharide Alleviates Chemotherapy-Induced Depression-Like Behaviors Through the Gut-Brain Axis",
+     "journal": "International journal of molecular sciences",
+     "year": "2025",
+     "authors": [
+      "Liang Z",
+      "Yuan Y",
+      "Liang JC"
+     ],
+     "doi": "10.3390/ijms262010189",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41155481/",
+     "doi_url": "https://doi.org/10.3390/ijms262010189"
+    },
+    {
+     "pmid": "41932472",
+     "title": "Atractylodes macrocephala polysaccharide AMP1-1 ameliorates weightless-induced cognitive dysfunction via the microbiota-gut-brain axis",
+     "journal": "International journal of biological macromolecules",
+     "year": "2026",
+     "authors": [
+      "Yan Q",
+      "Yang F",
+      "Li Q"
+     ],
+     "doi": "10.1016/j.ijbiomac.2026.151754",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41932472/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2026.151754"
+    }
+   ],
+   "reference_query": "\"Atractylodes Macrocephala\"[Title/Abstract] AND polysaccharide[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0026",
+   "name": "泽泻多糖",
+   "en": "Alisma polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "泽泻"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "甘露糖",
+    "半乳糖"
+   ],
+   "linkage": "葡甘露聚糖与杂多糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "利水渗湿"
+   ],
+   "note": "泽泻醇为小分子三萜",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 41617288, 7920411, 7735215）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "泽泻",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Zexie",
+     "latin": "Alisma Orientale (Sam.) Juz.",
+     "category": "利水渗湿药",
+     "nature": "甘、淡，寒",
+     "meridian": "归肾、膀胱经",
+     "action": "利水渗湿，泄热，化浊降脂。用于小便不利、水肿胀满、泄泻尿少、痰饮眩晕、热淋涩痛、高脂血症。",
+     "n_compounds": 46,
+     "n_targets": 90,
+     "n_diseases": 168
+    }
+   ],
+   "references": [
+    {
+     "pmid": "41617288",
+     "title": "Structural elucidation of active arabinogalactans from Alisma plantago-aquatica and its protection against acetaminophen-induced acute liver injury",
+     "journal": "Carbohydrate polymers",
+     "year": "2026",
+     "authors": [
+      "Lei P",
+      "Zhang Q",
+      "Zhang X"
+     ],
+     "doi": "10.1016/j.carbpol.2025.124881",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41617288/",
+     "doi_url": "https://doi.org/10.1016/j.carbpol.2025.124881"
+    },
+    {
+     "pmid": "7920411",
+     "title": "Characterization of an acidic polysaccharide having immunological activities from the tuber of Alisma orientale",
+     "journal": "Biological & pharmaceutical bulletin",
+     "year": "1994",
+     "authors": [
+      "Tomoda M",
+      "Gonda R",
+      "Shimizu N"
+     ],
+     "doi": "10.1248/bpb.17.572",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/7920411/",
+     "doi_url": "https://doi.org/10.1248/bpb.17.572"
+    },
+    {
+     "pmid": "7735215",
+     "title": "A glucan with immunological activities from the tuber of Alisma orientale",
+     "journal": "Biological & pharmaceutical bulletin",
+     "year": "1994",
+     "authors": [
+      "Shimizu N",
+      "Ohtsu S",
+      "Tomoda M"
+     ],
+     "doi": "10.1248/bpb.17.1666",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/7735215/",
+     "doi_url": "https://doi.org/10.1248/bpb.17.1666"
+    }
+   ],
+   "reference_query": "\"Alisma Orientale\"[Title/Abstract] AND polysaccharide[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0027",
+   "name": "昆布多糖（褐藻多糖硫酸酯）",
+   "en": "Fucoidan from kelp",
+   "kind": "多糖",
+   "sources": [
+    "昆布"
+   ],
+   "monosaccharides": [
+    "岩藻糖",
+    "半乳糖",
+    "甘露糖",
+    "葡萄糖醛酸"
+   ],
+   "linkage": "α-(1→3)-岩藻糖主链，带硫酸酯基团（硫酸化多糖）",
+   "mw_distribution": "约 10–1000 kDa，硫酸化程度影响活性",
+   "activities": [
+    "软坚散结",
+    "抗凝血研究"
+   ],
+   "note": "含硫酸基的酸性杂多糖",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 34940701, 32906822, 38657938）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "昆布",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Kunbu",
+     "latin": "Thalluslaminariae",
+     "category": "化痰药",
+     "nature": "咸，寒",
+     "meridian": "归肝、胃、肾经",
+     "action": "消痰软坚散结，利水消肿。用于瘿瘤、瘰疬、睾丸肿痛、痰饮水肿。",
+     "n_compounds": 48,
+     "n_targets": 165,
+     "n_diseases": 241
+    }
+   ],
+   "references": [
+    {
+     "pmid": "34940701",
+     "title": "Anti-Inflammatory Activity of Fucoidan Extracts In Vitro",
+     "journal": "Marine drugs",
+     "year": "2021",
+     "authors": [
+      "Ahmad T",
+      "Eapen MS",
+      "Ishaq M"
+     ],
+     "doi": "10.3390/md19120702",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34940701/",
+     "doi_url": "https://doi.org/10.3390/md19120702"
+    },
+    {
+     "pmid": "32906822",
+     "title": "Inhibitory Effects of Laminaria japonica Fucoidans Against Noroviruses",
+     "journal": "Viruses",
+     "year": "2020",
+     "authors": [
+      "Kim H",
+      "Lim CY",
+      "Lee DB"
+     ],
+     "doi": "10.3390/v12090997",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32906822/",
+     "doi_url": "https://doi.org/10.3390/v12090997"
+    },
+    {
+     "pmid": "38657938",
+     "title": "Potential prebiotic and antibacterial activities of fucoidan from Laminaria japonica",
+     "journal": "International journal of biological macromolecules",
+     "year": "2024",
+     "authors": [
+      "Habibi M",
+      "Golmakani MT",
+      "Eskandari MH"
+     ],
+     "doi": "10.1016/j.ijbiomac.2024.131776",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38657938/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2024.131776"
+    }
+   ],
+   "reference_query": "\"fucoidan\"[Title/Abstract] AND (kelp[Title/Abstract] OR Laminaria[Title/Abstract] OR Saccharina[Title/Abstract])",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0028",
+   "name": "葛根多糖",
+   "en": "Pueraria polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "葛根"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "阿拉伯糖",
+    "半乳糖"
+   ],
+   "linkage": "葡聚糖与阿拉伯半乳聚糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "解肌退热",
+    "抗氧化"
+   ],
+   "note": "葛根素为小分子异黄酮",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 41036217, 34213104, 37516856）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "葛根",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Gegen",
+     "latin": "Radix Puerariae",
+     "category": "辛温解表药",
+     "nature": "甘、辛，凉",
+     "meridian": "归脾、胃经",
+     "action": "解肌退热，生津止渴，透疹，升阳止泻，通经活络，解酒毒。用于外感发热、项背强痛、热病口渴。",
+     "n_compounds": 18,
+     "n_targets": 216,
+     "n_diseases": 290
+    }
+   ],
+   "references": [
+    {
+     "pmid": "41036217",
+     "title": "Plasma-reinforced dual-crosslinked Pueraria hydrogel coating for synergistic atherosclerosis intervention",
+     "journal": "Materials today. Bio",
+     "year": "2025",
+     "authors": [
+      "Wang J",
+      "Yin G",
+      "Janghour LM"
+     ],
+     "doi": "10.1016/j.mtbio.2025.102313",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41036217/",
+     "doi_url": "https://doi.org/10.1016/j.mtbio.2025.102313"
+    },
+    {
+     "pmid": "34213104",
+     "title": "[High-efficiency separation and analysis of monosaccharides in Pueraria polysaccharides by pressurized capillary electrochromatography]",
+     "journal": "Se pu = Chinese journal of chromatography",
+     "year": "2020",
+     "authors": [
+      "Xu X",
+      "Soumia C",
+      "Wang Y"
+     ],
+     "doi": "10.3724/SP.J.1123.2020.01005",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34213104/",
+     "doi_url": "https://doi.org/10.3724/SP.J.1123.2020.01005"
+    },
+    {
+     "pmid": "37516856",
+     "title": "Blood metabolomics reveals the therapeutic effect of Pueraria polysaccharide on calf diarrhea",
+     "journal": "BMC veterinary research",
+     "year": "2023",
+     "authors": [
+      "Shen L",
+      "Shen Y",
+      "You L"
+     ],
+     "doi": "10.1186/s12917-023-03662-9",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37516856/",
+     "doi_url": "https://doi.org/10.1186/s12917-023-03662-9"
+    }
+   ],
+   "reference_query": "\"Pueraria polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "41036217",
+     "sentence": "To address the clinical challenges of stent thrombosis and restenosis in atherosclerosis intervention, this study developed a dual-crosslinked hydrogel coating (PSMASH-integrating methacrylated Pueraria polysaccharide (PSMA) and thiolated derivative (PSSH) based on Pueraria lobata polysaccharide).",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41036217/"
+    },
+    {
+     "pmid": "34213104",
+     "sentence": "[High-efficiency separation and analysis of monosaccharides in Pueraria polysaccharides by pressurized capillary electrochromatography].",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34213104/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0029",
+   "name": "红参多糖",
+   "en": "Red ginseng polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "红参"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "半乳糖醛酸",
+    "阿拉伯糖"
+   ],
+   "linkage": "酸性葡聚糖与果胶多糖（蒸制后酯化度改变）",
+   "mw_distribution": "约 5–200 kDa",
+   "activities": [
+    "补气",
+    "抗疲劳",
+    "免疫调节"
+   ],
+   "note": "蒸制红参特有酸性多糖",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 35575436, 38257030, 38423419）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "红参",
+     "db": "TCMSP",
+     "in_tcmsp": true,
+     "pinyin": "Hongshen",
+     "latin": "Ginsen Radix Et Rhizoma Rubra",
+     "category": "补气药",
+     "nature": null,
+     "meridian": null,
+     "action": null,
+     "n_compounds": 74,
+     "n_targets": 94,
+     "n_diseases": 154
+    }
+   ],
+   "references": [
+    {
+     "pmid": "35575436",
+     "title": "Red ginseng polysaccharide exhibits anticancer activity through GPX4 downregulation-induced ferroptosis",
+     "journal": "Pharmaceutical biology",
+     "year": "2022",
+     "authors": [
+      "Zhai FG",
+      "Liang QC",
+      "Wu YY"
+     ],
+     "doi": "10.1080/13880209.2022.2066139",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35575436/",
+     "doi_url": "https://doi.org/10.1080/13880209.2022.2066139"
+    },
+    {
+     "pmid": "38257030",
+     "title": "Ameliorative Effects of Korean-Red-Ginseng-Derived Polysaccharide on Antibiotic-Associated Diarrhea",
+     "journal": "Polymers",
+     "year": "2024",
+     "authors": [
+      "Min SJ",
+      "Kim H",
+      "Yambe N"
+     ],
+     "doi": "10.3390/polym16020231",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38257030/",
+     "doi_url": "https://doi.org/10.3390/polym16020231"
+    },
+    {
+     "pmid": "38423419",
+     "title": "Korean red ginseng polysaccharide as a potential therapeutic agent targeting tau pathology in Alzheimer's disease",
+     "journal": "International journal of biological macromolecules",
+     "year": "2024",
+     "authors": [
+      "Kim S",
+      "Shin SJ",
+      "Nam Y"
+     ],
+     "doi": "10.1016/j.ijbiomac.2024.130516",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38423419/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2024.130516"
+    }
+   ],
+   "reference_query": "\"Red ginseng polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "35575436",
+     "sentence": "Red ginseng polysaccharide exhibits anticancer activity through GPX4 downregulation-induced ferroptosis.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35575436/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0030",
+   "name": "西洋参多糖",
+   "en": "American ginseng polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "西洋参"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "半乳糖醛酸",
+    "阿拉伯糖"
+   ],
+   "linkage": "葡聚糖与果胶类杂多糖",
+   "mw_distribution": "约 5–100 kDa",
+   "activities": [
+    "补气养阴",
+    "抗疲劳"
+   ],
+   "note": "与人参多糖组成相近",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 1 条（PMID 42711829）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "西洋参",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Xiyangshen",
+     "latin": "Panacis Quinquefolii Radix",
+     "category": "补气药",
+     "nature": "甘、微苦，凉",
+     "meridian": "归心、肺、肾经",
+     "action": "补气养阴，清热生津。用于气虚阴亏、虚热烦倦、咳喘痰血、内热消渴、口燥咽干。",
+     "n_compounds": 153,
+     "n_targets": 194,
+     "n_diseases": 289
+    }
+   ],
+   "references": [
+    {
+     "pmid": "42711829",
+     "title": "Molecular weight-dependent hepatoprotection of American ginseng polysaccharides",
+     "journal": "Journal of the science of food and agriculture",
+     "year": "2027",
+     "authors": [
+      "Wan B",
+      "Zhu J",
+      "Xi X"
+     ],
+     "doi": "10.1002/jsfa.71073",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42711829/",
+     "doi_url": "https://doi.org/10.1002/jsfa.71073"
+    }
+   ],
+   "reference_query": "\"American ginseng polysaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "42711829",
+     "sentence": "Molecular weight-dependent hepatoprotection of American ginseng polysaccharides.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42711829/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0031",
+   "name": "太子参多糖",
+   "en": "Pseudostellaria polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "太子参"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "果糖",
+    "阿拉伯糖"
+   ],
+   "linkage": "葡聚糖与果聚糖混合型",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "益气健脾"
+   ],
+   "note": "太子参皂苷为小分子部位",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 2 条（PMID 25423825, 26672330）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "太子参",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Taizishen",
+     "latin": "Pseudostellariae Radix",
+     "category": "补气药",
+     "nature": "甘、微苦，平",
+     "meridian": "归脾、肺经",
+     "action": "益气健脾，生津润肺。用于脾虚体倦、食欲不振、病后虚弱、气阴不足、自汗口渴。",
+     "n_compounds": 25,
+     "n_targets": 161,
+     "n_diseases": 284
+    }
+   ],
+   "references": [
+    {
+     "pmid": "25423825",
+     "title": "[Classification study on commodity specification and grade standard of Pseudostellariae Radix]",
+     "journal": "Zhongguo Zhong yao za zhi = Zhongguo zhongyao zazhi = China journal of Chinese materia medica",
+     "year": "2014",
+     "authors": [
+      "Kang CZ",
+      "Zhou T",
+      "Guo LP"
+     ],
+     "doi": "",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25423825/",
+     "doi_url": ""
+    },
+    {
+     "pmid": "26672330",
+     "title": "[Effect of Basic Soil Nutrients and Inorganic Elements on Quality of Pseudostellaria heterophylla Root]",
+     "journal": "Zhong yao cai = Zhongyaocai = Journal of Chinese medicinal materials",
+     "year": "2015",
+     "authors": [
+      "Kang CZ",
+      "Zhou T",
+      "Jiang WK"
+     ],
+     "doi": "",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26672330/",
+     "doi_url": ""
+    }
+   ],
+   "reference_query": "\"Pseudostellariae Radix\"[Title/Abstract] AND polysaccharide[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0032",
+   "name": "升麻多糖",
+   "en": "Cimicifuga polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "升麻"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "半乳糖",
+    "阿拉伯糖"
+   ],
+   "linkage": "葡聚糖与半乳聚糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "升阳举陷",
+    "抗炎研究"
+   ],
+   "note": "升麻苷为小分子",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 2 条（PMID 30195569, 38810768）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "升麻",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Shengma",
+     "latin": "Cimicifugae Rhizoma",
+     "category": "辛凉解表药",
+     "nature": "辛、微甘，微寒",
+     "meridian": "归肺、脾、胃、大肠经",
+     "action": "发表透疹，清热解毒，升举阳气。用于风热头痛、齿痛口疮、咽喉肿痛、麻疹不透、中气下陷、久泻脱肛、子宫脱垂。",
+     "n_compounds": 187,
+     "n_targets": 178,
+     "n_diseases": 282
+    }
+   ],
+   "references": [
+    {
+     "pmid": "30195569",
+     "title": "Mucosal immunomodulatory evaluation and chemical profile elucidation of a classical traditional Chinese formula, Bu-Zhong-Yi-Qi-Tang",
+     "journal": "Journal of ethnopharmacology",
+     "year": "2019",
+     "authors": [
+      "Liu L",
+      "Hu L",
+      "Yao Z"
+     ],
+     "doi": "10.1016/j.jep.2018.08.003",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30195569/",
+     "doi_url": "https://doi.org/10.1016/j.jep.2018.08.003"
+    },
+    {
+     "pmid": "38810768",
+     "title": "Study on the immune-enhancing and inhabiting transmissible gastroenteritis virus effects of polysaccharides from Cimicifuga rhizoma",
+     "journal": "Microbial pathogenesis",
+     "year": "2024",
+     "authors": [
+      "Tan X",
+      "Cui J",
+      "Liu N"
+     ],
+     "doi": "10.1016/j.micpath.2024.106719",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38810768/",
+     "doi_url": "https://doi.org/10.1016/j.micpath.2024.106719"
+    }
+   ],
+   "reference_query": "\"Cimicifugae Rhizoma\"[Title/Abstract] AND polysaccharide[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0033",
+   "name": "锁阳多糖",
+   "en": "Cynomorium polysaccharide",
+   "kind": "多糖",
+   "sources": [
+    "锁阳"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "甘露糖",
+    "半乳糖"
+   ],
+   "linkage": "葡甘露聚糖与杂多糖",
+   "mw_distribution": "约 10–100 kDa",
+   "activities": [
+    "补肾阳",
+    "抗疲劳"
+   ],
+   "note": "锁阳甾醇为小分子部位",
+   "in_tcmsp": false,
+   "reference": "PubMed 实时检索题录 3 条（PMID 41276052, 19851931, 31981375）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "锁阳",
+     "db": "中国药典2020（TCMSP 未收录）",
+     "in_tcmsp": false,
+     "pinyin": null,
+     "latin": null,
+     "category": "补虚药 / 补阳药",
+     "nature": "甘，温",
+     "meridian": "归肝、肾、大肠经",
+     "action": "补肾阳，益精血，润肠通便。用于肾阳不足、精血亏虚、腰膝痿软、阳痿滑精、肠燥便秘。",
+     "n_compounds": 0,
+     "n_targets": 0,
+     "n_diseases": 0
+    }
+   ],
+   "references": [
+    {
+     "pmid": "41276052",
+     "title": "Cynomorium songaricum polysaccharide attenuates high-fat diet-induced testicular dysfunction by modulating the gut microbiota",
+     "journal": "International journal of biological macromolecules",
+     "year": "2026",
+     "authors": [
+      "Huan P",
+      "Wang W",
+      "Qi Y"
+     ],
+     "doi": "10.1016/j.ijbiomac.2025.149114",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41276052/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2025.149114"
+    },
+    {
+     "pmid": "19851931",
+     "title": "Synthesis and characterisation of seleno-Cynomorium songaricum Rupr. polysaccharide",
+     "journal": "Natural product research",
+     "year": "2009",
+     "authors": [
+      "Zhang J",
+      "Wang FX",
+      "Liu ZW"
+     ],
+     "doi": "10.1080/14786410903169912",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19851931/",
+     "doi_url": "https://doi.org/10.1080/14786410903169912"
+    },
+    {
+     "pmid": "31981375",
+     "title": "Extraction, purification, characterization, and rheological properties of a glycoprotein from Cynomorium songaricum Rupr",
+     "journal": "Biotechnology and applied biochemistry",
+     "year": "2021",
+     "authors": [
+      "Shi J",
+      "Xu Y",
+      "Guo J"
+     ],
+     "doi": "10.1002/bab.1892",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31981375/",
+     "doi_url": "https://doi.org/10.1002/bab.1892"
+    }
+   ],
+   "reference_query": "\"Cynomorium\"[Title/Abstract] AND polysaccharide[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0034",
+   "name": "麦冬低聚果糖",
+   "en": "Ophiopogon fructooligosaccharide (FOS)",
+   "kind": "寡糖",
+   "sources": [
+    "麦冬",
+    "黄精"
+   ],
+   "monosaccharides": [
+    "果糖",
+    "葡萄糖"
+   ],
+   "linkage": "β-(2→1)-果糖苷键连接的聚合度 2–10 寡糖（菊粉型）",
+   "mw_distribution": "约 0.3–2 kDa（DP 2–10）",
+   "activities": [
+    "益生元",
+    "辅助调节血糖"
+   ],
+   "note": "果聚糖降解产物，水溶性好",
+   "in_tcmsp": false,
+   "reference": "PubMed 实时检索题录 3 条（PMID 31030757, 28732860, 26453858）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "麦冬",
+     "db": "中国药典2020（TCMSP 未收录）",
+     "in_tcmsp": false,
+     "pinyin": null,
+     "latin": null,
+     "category": "补虚药 / 补阴药",
+     "nature": "甘、微苦，微寒",
+     "meridian": "归心、肺、胃经",
+     "action": "养阴生津，润肺清心。用于肺燥干咳、阴虚劳嗽、津伤口渴、心烦失眠、肠燥便秘。",
+     "n_compounds": 0,
+     "n_targets": 0,
+     "n_diseases": 0
+    },
+    {
+     "name": "黄精",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Huangjing",
+     "latin": "Polygonati Rhizoma",
+     "category": "补阴药",
+     "nature": "甘，平",
+     "meridian": "归脾、肺、肾经",
+     "action": "补气养阴，健脾，润肺，益肾。用于脾胃气虚、体倦乏力、胃阴不足、口干食少、肺虚燥咳、精血不足。",
+     "n_compounds": 38,
+     "n_targets": 252,
+     "n_diseases": 307
+    }
+   ],
+   "references": [
+    {
+     "pmid": "31030757",
+     "title": "The structures and biological functions of polysaccharides from traditional Chinese herbs",
+     "journal": "Progress in molecular biology and translational science",
+     "year": "2019",
+     "authors": [
+      "Zeng P",
+      "Li J",
+      "Chen Y"
+     ],
+     "doi": "10.1016/bs.pmbts.2019.03.003",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31030757/",
+     "doi_url": "https://doi.org/10.1016/bs.pmbts.2019.03.003"
+    },
+    {
+     "pmid": "28732860",
+     "title": "Structure features and in vitro hypoglycemic activities of polysaccharides from different species of Maidong",
+     "journal": "Carbohydrate polymers",
+     "year": "2017",
+     "authors": [
+      "Gong Y",
+      "Zhang J",
+      "Gao F"
+     ],
+     "doi": "10.1016/j.carbpol.2017.05.076",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28732860/",
+     "doi_url": "https://doi.org/10.1016/j.carbpol.2017.05.076"
+    },
+    {
+     "pmid": "26453858",
+     "title": "Antioxidative and immunological activities of ophiopogon polysaccharide liposome from the root of Ophiopogon japonicus",
+     "journal": "Carbohydrate polymers",
+     "year": "2016",
+     "authors": [
+      "Fan Y",
+      "Ma X",
+      "Ma L"
+     ],
+     "doi": "10.1016/j.carbpol.2015.08.089",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26453858/",
+     "doi_url": "https://doi.org/10.1016/j.carbpol.2015.08.089"
+    }
+   ],
+   "reference_query": "\"Ophiopogon japonicus\"[Title/Abstract] AND (polysaccharide[Title/Abstract] OR oligosaccharide[Title/Abstract] OR fructan[Title/Abstract])",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0035",
+   "name": "褐藻寡糖",
+   "en": "Alginate oligosaccharide",
+   "kind": "寡糖",
+   "sources": [
+    "昆布"
+   ],
+   "monosaccharides": [
+    "甘露糖醛酸",
+    "古洛糖醛酸"
+   ],
+   "linkage": "β-(1→4)-糖苷键连接的聚甘露糖醛酸/聚古洛糖醛酸寡糖",
+   "mw_distribution": "约 0.3–3 kDa（DP 2–20）",
+   "activities": [
+    "益生元",
+    "抗炎研究"
+   ],
+   "note": "褐藻胶降解产物，含不饱和末端",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 40263568, 36157028, 34596328）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "昆布",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Kunbu",
+     "latin": "Thalluslaminariae",
+     "category": "化痰药",
+     "nature": "咸，寒",
+     "meridian": "归肝、胃、肾经",
+     "action": "消痰软坚散结，利水消肿。用于瘿瘤、瘰疬、睾丸肿痛、痰饮水肿。",
+     "n_compounds": 48,
+     "n_targets": 165,
+     "n_diseases": 241
+    }
+   ],
+   "references": [
+    {
+     "pmid": "40263568",
+     "title": "Alginate oligosaccharide prevents renal ischemia-reperfusion injury in rats via MRC1-mediated pathway",
+     "journal": "Acta pharmacologica Sinica",
+     "year": "2025",
+     "authors": [
+      "Liang BE",
+      "Long LS",
+      "Wu XY"
+     ],
+     "doi": "10.1038/s41401-025-01545-3",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40263568/",
+     "doi_url": "https://doi.org/10.1038/s41401-025-01545-3"
+    },
+    {
+     "pmid": "36157028",
+     "title": "Sustainable alginate lyases catalyzed degradation of bio-based carbohydrates",
+     "journal": "Frontiers in chemistry",
+     "year": "2022",
+     "authors": [
+      "Zheng Z",
+      "Dai A",
+      "Liu Y"
+     ],
+     "doi": "10.3389/fchem.2022.1008010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36157028/",
+     "doi_url": "https://doi.org/10.3389/fchem.2022.1008010"
+    },
+    {
+     "pmid": "34596328",
+     "title": "Alginate-based delivery systems for food bioactive ingredients: An overview of recent advances and future trends",
+     "journal": "Comprehensive reviews in food science and food safety",
+     "year": "2021",
+     "authors": [
+      "Li D",
+      "Wei Z",
+      "Xue C"
+     ],
+     "doi": "10.1111/1541-4337.12840",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34596328/",
+     "doi_url": "https://doi.org/10.1111/1541-4337.12840"
+    }
+   ],
+   "reference_query": "\"Alginate oligosaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "40263568",
+     "sentence": "Alginate oligosaccharide prevents renal ischemia-reperfusion injury in rats via MRC1-mediated pathway.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40263568/"
+    },
+    {
+     "pmid": "36157028",
+     "sentence": "Alginate lyase can catalytically degrade alginate in a β-eliminating manner, and its degradation product-alginate oligosaccharide (AOS) has been widely used in agriculture, medicine, cosmetics and other fields due to its wide range of biological activities.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36157028/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0036",
+   "name": "人参寡糖",
+   "en": "Ginseng oligosaccharide",
+   "kind": "寡糖",
+   "sources": [
+    "人参"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "果糖"
+   ],
+   "linkage": "α-(1→4)/α-(1→6)-葡寡糖",
+   "mw_distribution": "约 0.3–3 kDa（DP 2–20）",
+   "activities": [
+    "免疫调节研究",
+    "益生元"
+   ],
+   "note": "淀粉样多糖降解产物",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 1 条（PMID 27635118）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "人参",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Renshen",
+     "latin": "Panax Ginseng C. A. Mey.",
+     "category": "补气药",
+     "nature": "甘、微苦，微温",
+     "meridian": "归心、肺、脾、肾经",
+     "action": "大补元气，复脉固脱，补脾益肺，生津养血，安神益智。用于体虚欲脱、肢冷脉微、脾虚食少、肺虚喘咳、津伤口渴、气血亏虚、惊悸失眠。",
+     "n_compounds": 190,
+     "n_targets": 193,
+     "n_diseases": 300
+    }
+   ],
+   "references": [
+    {
+     "pmid": "27635118",
+     "title": "Water-soluble ginseng oligosaccharides protect against scopolamine-induced cognitive impairment by functioning as an antineuroinflammatory agent",
+     "journal": "Journal of ginseng research",
+     "year": "2016",
+     "authors": [
+      "Xu T",
+      "Shen X",
+      "Yu H"
+     ],
+     "doi": "10.1016/j.jgr.2015.07.007",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27635118/",
+     "doi_url": "https://doi.org/10.1016/j.jgr.2015.07.007"
+    }
+   ],
+   "reference_query": "\"Ginseng oligosaccharide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "27635118",
+     "sentence": "Water-soluble ginseng oligosaccharides protect against scopolamine-induced cognitive impairment by functioning as an antineuroinflammatory agent.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27635118/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "POLY0037",
+   "name": "黄芪寡糖",
+   "en": "Astragalus oligosaccharide",
+   "kind": "寡糖",
+   "sources": [
+    "黄芪"
+   ],
+   "monosaccharides": [
+    "葡萄糖",
+    "阿拉伯糖"
+   ],
+   "linkage": "葡寡糖与阿拉伯寡糖",
+   "mw_distribution": "约 0.3–3 kDa（DP 2–15）",
+   "activities": [
+    "免疫调节研究"
+   ],
+   "note": "黄芪多糖降解产物",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 32186034, 26743224, 36960292）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "黄芪",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Huangqi",
+     "latin": "Hedysarum Multijugum Maxim.",
+     "category": "补气药",
+     "nature": "甘，微温",
+     "meridian": "归脾、肺经",
+     "action": "补气升阳，固表止汗，利水消肿，生津养血，行滞通痹，托毒排脓，敛疮生肌。用于气虚乏力、食少便溏、中气下陷、表虚自汗、气虚水肿、痈疽难溃、久溃不敛。",
+     "n_compounds": 87,
+     "n_targets": 323,
+     "n_diseases": 348
+    }
+   ],
+   "references": [
+    {
+     "pmid": "32186034",
+     "title": "Effect of Astragalus polysaccharide in treatment of diabetes mellitus: a narrative review",
+     "journal": "Journal of traditional Chinese medicine = Chung i tsa chih ying wen pan",
+     "year": "2019",
+     "authors": [
+      "Zhang Z",
+      "Zhang L",
+      "Xu H"
+     ],
+     "doi": "",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32186034/",
+     "doi_url": ""
+    },
+    {
+     "pmid": "26743224",
+     "title": "TLR-4 may mediate signaling pathways of Astragalus polysaccharide RAP induced cytokine expression of RAW264.7 cells",
+     "journal": "Journal of ethnopharmacology",
+     "year": "2016",
+     "authors": [
+      "Wei W",
+      "Xiao HT",
+      "Bao WR"
+     ],
+     "doi": "10.1016/j.jep.2015.12.060",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26743224/",
+     "doi_url": "https://doi.org/10.1016/j.jep.2015.12.060"
+    },
+    {
+     "pmid": "36960292",
+     "title": "Improvement influenza vaccine immune responses with traditional Chinese medicine and its active ingredients",
+     "journal": "Frontiers in microbiology",
+     "year": "2023",
+     "authors": [
+      "Zhao D",
+      "Chen X",
+      "Wang L"
+     ],
+     "doi": "10.3389/fmicb.2023.1111886",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36960292/",
+     "doi_url": "https://doi.org/10.3389/fmicb.2023.1111886"
+    }
+   ],
+   "reference_query": "\"Huangqi\"[Title/Abstract] AND (oligosaccharide[Title/Abstract] OR polysaccharide[Title/Abstract])",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  }
+ ]
 }

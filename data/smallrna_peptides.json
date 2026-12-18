@@ -1,349 +1,1342 @@
 {
-  "meta": {
-    "version": 1,
-    "description": "中药小RNA与多肽库：面向植物外泌体样囊泡（PELNs）跨物种调控研究热点，收录 miRNA 与多肽/蛋白类成分（文献整理种子数据）",
-    "caveat": "序列字段需按原文核录；跨物种调控结论多处于体外/动物研究阶段，不代表临床疗效。",
-    "n_items": 16,
-    "kinds": {
-      "miRNA": 7,
-      "多肽": 4,
-      "蛋白质": 3,
-      "酶": 2
-    }
+ "meta": {
+  "version": 1,
+  "description": "中药小RNA与多肽库：面向植物外泌体样囊泡（PELNs）跨物种调控研究热点，收录 miRNA 与多肽/蛋白类成分（文献整理种子数据）",
+  "caveat": "序列字段需按原文核录；跨物种调控结论多处于体外/动物研究阶段，不代表临床疗效。",
+  "n_items": 16,
+  "kinds": {
+   "miRNA": 7,
+   "多肽": 4,
+   "蛋白质": 3,
+   "酶": 2
   },
-  "items": [
+  "source": "公开文献报道整理（种子数据）；每条记录附 evidence / reference 字段；药材信息补充自 TCMSP 全库 / 《中国药典》2020 年版；文献题录来自 PubMed 实时检索",
+  "generated_by": "build_macromolecules.py + enrich_macro_processing.py"
+ },
+ "items": [
+  {
+   "id": "SRNA0001",
+   "name": "金银花 MIR2911",
+   "en": "Honeysuckle MIR2911",
+   "kind": "miRNA",
+   "sources": [
+    "金银花"
+   ],
+   "sequence": "非典型植物 miRNA（精确成熟序列以原文为准，本条未核录）",
+   "length": "约 22 nt",
+   "delivery": "金银花汤剂中高稳定性富集；口服后进入小鼠血浆与肺组织",
+   "mechanism": "靶向甲型流感病毒 PB2、NS1 基因；亦报道靶向 EV71 VP1、VZV IE62",
+   "activities": [
+    "抗流感病毒",
+    "抗肠道病毒研究"
+   ],
+   "evidence": "Cell Research 2015（PMID 25287280）等",
+   "note": "植物 miRNA 跨物种调控的经典范例",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 34187513, 29458129, 31140131）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
     {
-      "id": "SRNA0001",
-      "name": "金银花 MIR2911",
-      "en": "Honeysuckle MIR2911",
-      "kind": "miRNA",
-      "sources": [
-        "金银花"
-      ],
-      "sequence": "非典型植物 miRNA（精确成熟序列以原文为准，本条未核录）",
-      "length": "约 22 nt",
-      "delivery": "金银花汤剂中高稳定性富集；口服后进入小鼠血浆与肺组织",
-      "mechanism": "靶向甲型流感病毒 PB2、NS1 基因；亦报道靶向 EV71 VP1、VZV IE62",
-      "activities": [
-        "抗流感病毒",
-        "抗肠道病毒研究"
-      ],
-      "evidence": "Cell Research 2015（PMID 25287280）等",
-      "note": "植物 miRNA 跨物种调控的经典范例",
-      "in_tcmsp": true,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0002",
-      "name": "人参囊泡 miRNA pgi-MIR6136a-p3",
-      "en": "Ginseng vesicle miRNA pgi-MIR6136a-p3",
-      "kind": "miRNA",
-      "sources": [
-        "人参"
-      ],
-      "sequence": "人参来源囊泡样纳米颗粒内载 miRNA（精确序列以原文为准）",
-      "length": "约 22 nt",
-      "delivery": "人参来源囊泡样纳米颗粒（ginseng-derived vesicle-like nanoparticles）递送",
-      "mechanism": "跨物种递送后靶向 ELF3/NF-κB 信号轴，调控脓毒症固有免疫",
-      "activities": [
-        "抗脓毒症研究",
-        "免疫调控"
-      ],
-      "evidence": "J Nanobiotechnology（人参囊泡递送 miRNA 研究）",
-      "note": "中药囊泡跨物种递送的代表性机制研究",
-      "in_tcmsp": true,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0003",
-      "name": "生姜囊泡 miRNA 货物",
-      "en": "Ginger exosome-like nanovesicle miRNA cargo",
-      "kind": "miRNA",
-      "sources": [
-        "生姜"
-      ],
-      "sequence": "生姜来源 PELNs 携带的 miRNA 混合物（具体分子待核录）",
-      "length": "约 21–24 nt",
-      "delivery": "生姜来源类外泌体纳米囊泡（PELNs），脂质以磷脂酸 PA 为主",
-      "mechanism": "囊泡脂质介导结肠靶向递送，调控肠道炎症相关基因",
-      "activities": [
-        "结肠靶向递送研究",
-        "抗炎研究"
-      ],
-      "evidence": "PELNs 综述与生姜囊泡递送研究",
-      "note": "PELNs 作为天然核酸递送载体的代表",
-      "in_tcmsp": true,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0004",
-      "name": "甘草囊泡 miRNA 货物",
-      "en": "Licorice exosome-like nanovesicle miRNA cargo",
-      "kind": "miRNA",
-      "sources": [
-        "甘草"
-      ],
-      "sequence": "甘草来源 PELNs 携带的 miRNA 混合物（具体分子待核录）",
-      "length": "约 21–24 nt",
-      "delivery": "甘草来源类外泌体纳米囊泡",
-      "mechanism": "跨物种调控受体细胞基因表达（抗纤维化/抗病毒研究方向）",
-      "activities": [
-        "抗纤维化研究",
-        "抗病毒研究"
-      ],
-      "evidence": "植物源 PELNs 研究综述",
-      "note": "中药 PELNs 研究热点来源之一",
-      "in_tcmsp": true,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0005",
-      "name": "三七囊泡 miRNA 货物",
-      "en": "Notoginseng exosome-like nanovesicle miRNA cargo",
-      "kind": "miRNA",
-      "sources": [
-        "三七"
-      ],
-      "sequence": "三七来源 PELNs 携带的 miRNA 混合物（具体分子待核录）",
-      "length": "约 21–24 nt",
-      "delivery": "三七来源类外泌体纳米囊泡，经体内定向分布",
-      "mechanism": "激活 PI3K/Akt 信号通路（抗衰老/组织修复研究方向）",
-      "activities": [
-        "抗衰老研究",
-        "组织修复研究"
-      ],
-      "evidence": "中药细胞外囊泡研究综述",
-      "note": "PELNs 体内分布与通路调控研究案例",
-      "in_tcmsp": true,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0006",
-      "name": "红景天囊泡 miRNA 货物",
-      "en": "Rhodiola exosome-like nanovesicle miRNA cargo",
-      "kind": "miRNA",
-      "sources": [
-        "红景天"
-      ],
-      "sequence": "红景天来源 PELNs 携带的 miRNA 混合物（具体分子待核录）",
-      "length": "约 21–24 nt",
-      "delivery": "红景天来源类外泌体纳米囊泡",
-      "mechanism": "跨物种调控氧化应激与炎症相关通路（研究阶段）",
-      "activities": [
-        "抗氧化研究",
-        "抗疲劳研究"
-      ],
-      "evidence": "植物源 PELNs 研究综述",
-      "note": "高山药用植物囊泡研究代表",
-      "in_tcmsp": false,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0007",
-      "name": "大米 MIR168a（机制参照）",
-      "en": "Rice MIR168a (mechanistic reference)",
-      "kind": "miRNA",
-      "sources": [],
-      "sequence": "植物保守 miRNA（序列见 miRBase）",
-      "length": "约 21 nt",
-      "delivery": "经消化道吸收进入循环（非中药，作机制参照）",
-      "mechanism": "靶向小鼠 LDLRAP1，调控血浆低密度脂蛋白清除",
-      "activities": [
-        "跨物种调控机制参照"
-      ],
-      "evidence": "Cell Research 2012（张辰宇团队）",
-      "note": "非中药条目，仅作跨物种调控机制参照",
-      "in_tcmsp": null,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0008",
-      "name": "天花粉蛋白",
-      "en": "Trichosanthin",
-      "kind": "蛋白质",
-      "sources": [
-        "天花粉"
-      ],
-      "sequence": "单链核糖体失活蛋白（RIP），具 RNA N-糖苷酶活性",
-      "length": "约 27 kDa",
-      "delivery": "直接给药（非囊泡依赖）",
-      "mechanism": "切割真核核糖体 28S rRNA，抑制蛋白合成（抗肿瘤/抗病毒研究）",
-      "activities": [
-        "抗肿瘤研究",
-        "抗病毒研究"
-      ],
-      "evidence": "中药化学与药理学文献",
-      "note": "毒理与临床使用需严格评估，不作日常药用建议",
-      "in_tcmsp": true,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0009",
-      "name": "半夏凝集素蛋白",
-      "en": "Pinellia ternata agglutinin",
-      "kind": "蛋白质",
-      "sources": [
-        "半夏"
-      ],
-      "sequence": "甘露糖结合凝集素",
-      "length": "约 44 kDa",
-      "delivery": "直接给药",
-      "mechanism": "凝集素样免疫识别与抗肿瘤研究方向",
-      "activities": [
-        "抗肿瘤研究",
-        "免疫研究"
-      ],
-      "evidence": "中药化学文献",
-      "note": "半夏刺激性成分相关蛋白，需炮制减毒",
-      "in_tcmsp": true,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0010",
-      "name": "灵芝免疫调节蛋白 LZ-8",
-      "en": "Ganoderma lucidum immunomodulatory protein (LZ-8)",
-      "kind": "蛋白质",
-      "sources": [
-        "灵芝"
-      ],
-      "sequence": "真菌免疫调节蛋白家族（FIP），具免疫球蛋白样折叠",
-      "length": "约 13 kDa",
-      "delivery": "直接给药/口服研究",
-      "mechanism": "结合免疫细胞表面受体，调节免疫应答（跨物种免疫调节）",
-      "activities": [
-        "免疫调节",
-        "抗炎研究"
-      ],
-      "evidence": "真菌免疫调节蛋白研究文献",
-      "note": "真菌来源小分子量免疫调节蛋白",
-      "in_tcmsp": true,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0011",
-      "name": "阿胶胶原蛋白肽",
-      "en": "Donkey-hide gelatin collagen peptide",
-      "kind": "多肽",
-      "sources": [
-        "阿胶"
-      ],
-      "sequence": "胶原蛋白水解所得小分子肽段混合物（Gly-Pro-Hyp 特征肽段）",
-      "length": "约 1–10 kDa",
-      "delivery": "口服吸收（肽段转运）",
-      "mechanism": "提供甘氨酸/脯氨酸/羟脯氨酸，参与胶原合成与造血微环境调节",
-      "activities": [
-        "补血",
-        "皮肤保湿研究"
-      ],
-      "evidence": "阿胶肽研究文献",
-      "note": "大分子胶原蛋白经水解制得的多肽部位",
-      "in_tcmsp": false,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0012",
-      "name": "鹿茸多肽",
-      "en": "Velvet antler polypeptide",
-      "kind": "多肽",
-      "sources": [
-        "鹿茸"
-      ],
-      "sequence": "鹿茸提取物中多肽组分（含 IGF-1 样活性肽研究报道）",
-      "length": "约 1–10 kDa",
-      "delivery": "口服/提取物给药",
-      "mechanism": "促生长与抗疲劳相关通路（研究阶段）",
-      "activities": [
-        "补肾壮阳",
-        "抗疲劳研究"
-      ],
-      "evidence": "鹿茸化学成分研究文献",
-      "note": "鹿茸同时含小分子氨基酸与肽类",
-      "in_tcmsp": false,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0013",
-      "name": "人参多肽",
-      "en": "Ginseng polypeptide",
-      "kind": "多肽",
-      "sources": [
-        "人参"
-      ],
-      "sequence": "人参提取物中低分子量肽类组分",
-      "length": "约 1–10 kDa",
-      "delivery": "口服/提取物给药",
-      "mechanism": "免疫调节与抗疲劳研究方向",
-      "activities": [
-        "抗疲劳研究",
-        "免疫调节"
-      ],
-      "evidence": "人参化学成分研究文献",
-      "note": "与人参多糖、皂苷并列的大分子/小分子组分",
-      "in_tcmsp": true,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0014",
-      "name": "黄芪多肽",
-      "en": "Astragalus polypeptide",
-      "kind": "多肽",
-      "sources": [
-        "黄芪"
-      ],
-      "sequence": "黄芪提取物中低分子量肽类组分",
-      "length": "约 1–10 kDa",
-      "delivery": "口服/提取物给药",
-      "mechanism": "免疫调节与抗氧化研究方向",
-      "activities": [
-        "免疫调节研究",
-        "抗氧化"
-      ],
-      "evidence": "黄芪化学成分研究文献",
-      "note": "与黄芪多糖互补的大分子组分",
-      "in_tcmsp": true,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0015",
-      "name": "木瓜蛋白酶",
-      "en": "Papain",
-      "kind": "酶",
-      "sources": [
-        "木瓜"
-      ],
-      "sequence": "半胱氨酸蛋白酶（催化 Cys-His-Asn 三联体）",
-      "length": "约 23 kDa",
-      "delivery": "直接给药/工业与药用酶",
-      "mechanism": "水解蛋白质肽键（助消化、清创研究）",
-      "activities": [
-        "蛋白水解",
-        "消化辅助"
-      ],
-      "evidence": "酶学与中药化学文献",
-      "note": "木瓜乳汁特征酶",
-      "in_tcmsp": true,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
-    },
-    {
-      "id": "SRNA0016",
-      "name": "蜂蜜葡萄糖氧化酶",
-      "en": "Glucose oxidase from honey",
-      "kind": "酶",
-      "sources": [
-        "蜂蜜"
-      ],
-      "sequence": "黄素蛋白，催化葡萄糖氧化生成葡萄糖酸与过氧化氢",
-      "length": "约 150 kDa",
-      "delivery": "蜂蜜中原位存在",
-      "mechanism": "产生过氧化氢形成抗菌微环境（跨物种抗菌机制）",
-      "activities": [
-        "抗菌",
-        "保鲜"
-      ],
-      "evidence": "蜂蜜酶学研究文献",
-      "note": "蜂蜜过氧化氢抗菌机制相关酶",
-      "in_tcmsp": false,
-      "reference": "公开文献报道整理（种子数据，序列与结论请核对原文）"
+     "name": "金银花",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Jinyinhua",
+     "latin": "Lonicerae Japonicae Flos",
+     "category": "清热解毒药",
+     "nature": "甘，寒",
+     "meridian": "归肺、心、胃经",
+     "action": "清热解毒，疏散风热。用于痈肿疔疮、喉痹丹毒、热毒血痢、风热感冒、温病发热。",
+     "n_compounds": 236,
+     "n_targets": 382,
+     "n_diseases": 374
     }
-  ]
+   ],
+   "references": [
+    {
+     "pmid": "34187513",
+     "title": "Honeysuckle-derived microRNA2911 inhibits tumor growth by targeting TGF-β1",
+     "journal": "Chinese medicine",
+     "year": "2021",
+     "authors": [
+      "Liu C",
+      "Xu M",
+      "Yan L"
+     ],
+     "doi": "10.1186/s13020-021-00453-y",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34187513/",
+     "doi_url": "https://doi.org/10.1186/s13020-021-00453-y"
+    },
+    {
+     "pmid": "29458129",
+     "title": "Honeysuckle-encoded microRNA2911 inhibits Enterovirus 71 replication via targeting VP1 gene",
+     "journal": "Antiviral research",
+     "year": "2018",
+     "authors": [
+      "Li X",
+      "Huang Y",
+      "Sun M"
+     ],
+     "doi": "10.1016/j.antiviral.2018.02.015",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29458129/",
+     "doi_url": "https://doi.org/10.1016/j.antiviral.2018.02.015"
+    },
+    {
+     "pmid": "31140131",
+     "title": "Honeysuckle-derived microRNA2911 directly inhibits varicella-zoster virus replication by targeting IE62 gene",
+     "journal": "Journal of neurovirology",
+     "year": "2019",
+     "authors": [
+      "Huang Y",
+      "Liu H",
+      "Sun X"
+     ],
+     "doi": "10.1007/s13365-019-00741-2",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31140131/",
+     "doi_url": "https://doi.org/10.1007/s13365-019-00741-2"
+    }
+   ],
+   "reference_query": "\"MIR2911\"[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0002",
+   "name": "人参囊泡 miRNA pgi-MIR6136a-p3",
+   "en": "Ginseng vesicle miRNA pgi-MIR6136a-p3",
+   "kind": "miRNA",
+   "sources": [
+    "人参"
+   ],
+   "sequence": "人参来源囊泡样纳米颗粒内载 miRNA（精确序列以原文为准）",
+   "length": "约 22 nt",
+   "delivery": "人参来源囊泡样纳米颗粒（ginseng-derived vesicle-like nanoparticles）递送",
+   "mechanism": "跨物种递送后靶向 ELF3/NF-κB 信号轴，调控脓毒症固有免疫",
+   "activities": [
+    "抗脓毒症研究",
+    "免疫调控"
+   ],
+   "evidence": "J Nanobiotechnology（人参囊泡递送 miRNA 研究）",
+   "note": "中药囊泡跨物种递送的代表性机制研究",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 1 条（PMID 42163341）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "人参",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Renshen",
+     "latin": "Panax Ginseng C. A. Mey.",
+     "category": "补气药",
+     "nature": "甘、微苦，微温",
+     "meridian": "归心、肺、脾、肾经",
+     "action": "大补元气，复脉固脱，补脾益肺，生津养血，安神益智。用于体虚欲脱、肢冷脉微、脾虚食少、肺虚喘咳、津伤口渴、气血亏虚、惊悸失眠。",
+     "n_compounds": 190,
+     "n_targets": 193,
+     "n_diseases": 300
+    }
+   ],
+   "references": [
+    {
+     "pmid": "42163341",
+     "title": "Ginseng-derived vesicle-like nanoparticles deliver pgi-MIR6136a-p3 for sepsis therapy via ELF3/NF-κB signaling axis",
+     "journal": "Journal of nanobiotechnology",
+     "year": "2026",
+     "authors": [
+      "Zhang FL",
+      "Wu TS",
+      "Zhou HB"
+     ],
+     "doi": "10.1186/s12951-026-04540-w",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42163341/",
+     "doi_url": "https://doi.org/10.1186/s12951-026-04540-w"
+    }
+   ],
+   "reference_query": "\"pgi-MIR6136a-p3\"[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0003",
+   "name": "生姜囊泡 miRNA 货物",
+   "en": "Ginger exosome-like nanovesicle miRNA cargo",
+   "kind": "miRNA",
+   "sources": [
+    "生姜"
+   ],
+   "sequence": "生姜来源 PELNs 携带的 miRNA 混合物（具体分子待核录）",
+   "length": "约 21–24 nt",
+   "delivery": "生姜来源类外泌体纳米囊泡（PELNs），脂质以磷脂酸 PA 为主",
+   "mechanism": "囊泡脂质介导结肠靶向递送，调控肠道炎症相关基因",
+   "activities": [
+    "结肠靶向递送研究",
+    "抗炎研究"
+   ],
+   "evidence": "PELNs 综述与生姜囊泡递送研究",
+   "note": "PELNs 作为天然核酸递送载体的代表",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 26229293, 34311261, 35021996）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "生姜",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Shengjiang",
+     "latin": "Zingiber Officinale Roscoe",
+     "category": "辛温解表药",
+     "nature": "辛，微温",
+     "meridian": "归肺、脾、胃经",
+     "action": "解表散寒，温中止呕，化痰止咳，解鱼蟹毒。用于风寒感冒、胃寒呕吐、寒痰咳嗽、鱼蟹中毒。",
+     "n_compounds": 265,
+     "n_targets": 673,
+     "n_diseases": 379
+    }
+   ],
+   "references": [
+    {
+     "pmid": "26229293",
+     "title": "Computer aided gene mining for gingerol biosynthesis",
+     "journal": "Bioinformation",
+     "year": "2015",
+     "authors": [
+      "James P",
+      "Baby B",
+      "Charles S"
+     ],
+     "doi": "10.6026/97320630011316",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26229293/",
+     "doi_url": "https://doi.org/10.6026/97320630011316"
+    },
+    {
+     "pmid": "34311261",
+     "title": "Identifying potential human and medicinal plant microRNAs against SARS-CoV-2 3'UTR region: A computational genomics assessment",
+     "journal": "Computers in biology and medicine",
+     "year": "2021",
+     "authors": [
+      "Mangukia N",
+      "Rao P",
+      "Patel K"
+     ],
+     "doi": "10.1016/j.compbiomed.2021.104662",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34311261/",
+     "doi_url": "https://doi.org/10.1016/j.compbiomed.2021.104662"
+    },
+    {
+     "pmid": "35021996",
+     "title": "Genome-wide investigation of microRNAs and expression profiles during rhizome development in ginger (Zingiber officinale Roscoe)",
+     "journal": "BMC genomics",
+     "year": "2022",
+     "authors": [
+      "Xing H",
+      "Li Y",
+      "Ren Y"
+     ],
+     "doi": "10.1186/s12864-021-08273-y",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35021996/",
+     "doi_url": "https://doi.org/10.1186/s12864-021-08273-y"
+    }
+   ],
+   "reference_query": "\"Zingiber Officinale\"[Title/Abstract] AND (miRNA[Title/Abstract] OR microRNA[Title/Abstract])",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0004",
+   "name": "甘草囊泡 miRNA 货物",
+   "en": "Licorice exosome-like nanovesicle miRNA cargo",
+   "kind": "miRNA",
+   "sources": [
+    "甘草"
+   ],
+   "sequence": "甘草来源 PELNs 携带的 miRNA 混合物（具体分子待核录）",
+   "length": "约 21–24 nt",
+   "delivery": "甘草来源类外泌体纳米囊泡",
+   "mechanism": "跨物种调控受体细胞基因表达（抗纤维化/抗病毒研究方向）",
+   "activities": [
+    "抗纤维化研究",
+    "抗病毒研究"
+   ],
+   "evidence": "植物源 PELNs 研究综述",
+   "note": "中药 PELNs 研究热点来源之一",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 31866951, 36008890, 30081934）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "甘草",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Gancao",
+     "latin": "licorice",
+     "category": "补气药",
+     "nature": "甘，平",
+     "meridian": "归心、肺、脾、胃经",
+     "action": "补脾益气，清热解毒，祛痰止咳，缓急止痛，调和诸药。用于脾胃虚弱、倦怠乏力、心悸气短、咳嗽痰多、脘腹及四肢挛急疼痛、痈肿疮毒，并可缓解药物毒性、烈性。",
+     "n_compounds": 280,
+     "n_targets": 310,
+     "n_diseases": 353
+    }
+   ],
+   "references": [
+    {
+     "pmid": "31866951",
+     "title": "Editorial: Endocrine Forms of Hypertension: Clinical and Emerging Molecular Aspects",
+     "journal": "Frontiers in endocrinology",
+     "year": "2019",
+     "authors": [
+      "Igaz P",
+      "Seccia TM"
+     ],
+     "doi": "10.3389/fendo.2019.00857",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31866951/",
+     "doi_url": "https://doi.org/10.3389/fendo.2019.00857"
+    },
+    {
+     "pmid": "36008890",
+     "title": "Liquiritin alleviates alpha-naphthylisothiocyanate-induced intrahepatic cholestasis through the Sirt1/FXR/Nrf2 pathway",
+     "journal": "Journal of applied toxicology : JAT",
+     "year": "2023",
+     "authors": [
+      "Yan M",
+      "Guo L",
+      "Ma J"
+     ],
+     "doi": "10.1002/jat.4385",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36008890/",
+     "doi_url": "https://doi.org/10.1002/jat.4385"
+    },
+    {
+     "pmid": "30081934",
+     "title": "Isoliquiritigenin suppresses human melanoma growth by targeting miR-301b/LRIG1 signaling",
+     "journal": "Journal of experimental & clinical cancer research : CR",
+     "year": "2018",
+     "authors": [
+      "Xiang S",
+      "Chen H",
+      "Luo X"
+     ],
+     "doi": "10.1186/s13046-018-0844-x",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30081934/",
+     "doi_url": "https://doi.org/10.1186/s13046-018-0844-x"
+    }
+   ],
+   "reference_query": "\"licorice\"[Title/Abstract] AND (miRNA[Title/Abstract] OR microRNA[Title/Abstract])",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0005",
+   "name": "三七囊泡 miRNA 货物",
+   "en": "Notoginseng exosome-like nanovesicle miRNA cargo",
+   "kind": "miRNA",
+   "sources": [
+    "三七"
+   ],
+   "sequence": "三七来源 PELNs 携带的 miRNA 混合物（具体分子待核录）",
+   "length": "约 21–24 nt",
+   "delivery": "三七来源类外泌体纳米囊泡，经体内定向分布",
+   "mechanism": "激活 PI3K/Akt 信号通路（抗衰老/组织修复研究方向）",
+   "activities": [
+    "抗衰老研究",
+    "组织修复研究"
+   ],
+   "evidence": "中药细胞外囊泡研究综述",
+   "note": "PELNs 体内分布与通路调控研究案例",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 41688997, 26490136, 37337262）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "三七",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Sanqi",
+     "latin": "Panax Notoginseng (Burk.) F. H. Chen Ex C. Chow",
+     "category": "化瘀止血药",
+     "nature": "甘、微苦，温",
+     "meridian": "归肝、胃经",
+     "action": "散瘀止血，消肿定痛。用于咯血吐血、衄血便血、崩漏、外伤出血、跌扑肿痛。",
+     "n_compounds": 119,
+     "n_targets": 269,
+     "n_diseases": 317
+    }
+   ],
+   "references": [
+    {
+     "pmid": "41688997",
+     "title": "Cross-kingdom miRNA delivery by Panax notoginseng-derived extracellular-like nanoparticles vesicles restores neuronal function after ischemic injury",
+     "journal": "Journal of nanobiotechnology",
+     "year": "2026",
+     "authors": [
+      "Yu Y",
+      "Tan N",
+      "Xu Z"
+     ],
+     "doi": "10.1186/s12951-026-04103-z",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41688997/",
+     "doi_url": "https://doi.org/10.1186/s12951-026-04103-z"
+    },
+    {
+     "pmid": "26490136",
+     "title": "Identification of novel and conserved microRNAs in Panax notoginseng roots by high-throughput sequencing",
+     "journal": "BMC genomics",
+     "year": "2015",
+     "authors": [
+      "Wei R",
+      "Qiu D",
+      "Wilson IW"
+     ],
+     "doi": "10.1186/s12864-015-2010-6",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26490136/",
+     "doi_url": "https://doi.org/10.1186/s12864-015-2010-6"
+    },
+    {
+     "pmid": "37337262",
+     "title": "Panax notoginseng alleviates oxidative stress through miRNA regulations based on systems biology approach",
+     "journal": "Chinese medicine",
+     "year": "2023",
+     "authors": [
+      "Tang Y",
+      "Chen YG",
+      "Huang HY"
+     ],
+     "doi": "10.1186/s13020-023-00768-y",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37337262/",
+     "doi_url": "https://doi.org/10.1186/s13020-023-00768-y"
+    }
+   ],
+   "reference_query": "\"Panax Notoginseng\"[Title/Abstract] AND (miRNA[Title/Abstract] OR microRNA[Title/Abstract])",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0006",
+   "name": "红景天囊泡 miRNA 货物",
+   "en": "Rhodiola exosome-like nanovesicle miRNA cargo",
+   "kind": "miRNA",
+   "sources": [
+    "红景天"
+   ],
+   "sequence": "红景天来源 PELNs 携带的 miRNA 混合物（具体分子待核录）",
+   "length": "约 21–24 nt",
+   "delivery": "红景天来源类外泌体纳米囊泡",
+   "mechanism": "跨物种调控氧化应激与炎症相关通路（研究阶段）",
+   "activities": [
+    "抗氧化研究",
+    "抗疲劳研究"
+   ],
+   "evidence": "植物源 PELNs 研究综述",
+   "note": "高山药用植物囊泡研究代表",
+   "in_tcmsp": false,
+   "reference": "PubMed 实时检索题录 3 条（PMID 41357849, 31251107, 30373163）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "红景天",
+     "db": "中国药典2020（TCMSP 未收录）",
+     "in_tcmsp": false,
+     "pinyin": null,
+     "latin": null,
+     "category": "补虚药 / 补气药",
+     "nature": "甘、苦，平",
+     "meridian": "归肺、心经",
+     "action": "益气活血，通脉平喘。用于气虚血瘀、胸痹心痛、倦怠气喘。",
+     "n_compounds": 0,
+     "n_targets": 0,
+     "n_diseases": 0
+    }
+   ],
+   "references": [
+    {
+     "pmid": "41357849",
+     "title": "Rhodiola rosea-derived exosome-like nanovesicles inhibit vascular endothelial pyroptosis in the treatment of limb skeletal muscle ischemic injury through the TXNIP/NLNP3 pathway",
+     "journal": "Regenerative biomaterials",
+     "year": "2025",
+     "authors": [
+      "Liu D",
+      "Zhang Z",
+      "Wang Y"
+     ],
+     "doi": "10.1093/rb/rbaf113",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41357849/",
+     "doi_url": "https://doi.org/10.1093/rb/rbaf113"
+    },
+    {
+     "pmid": "31251107",
+     "title": "Salidroside alleviates high-glucose-induced injury in retinal pigment epithelial cell line ARPE-19 by down-regulation of miR-138",
+     "journal": "RNA biology",
+     "year": "2019",
+     "authors": [
+      "Qian C",
+      "Liang S",
+      "Wan G"
+     ],
+     "doi": "10.1080/15476286.2019.1637696",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31251107/",
+     "doi_url": "https://doi.org/10.1080/15476286.2019.1637696"
+    },
+    {
+     "pmid": "30373163",
+     "title": "Assessment of Human Skin Gene Expression by Different Blends of Plant Extracts with Implications to Periorbital Skin Aging",
+     "journal": "International journal of molecular sciences",
+     "year": "2018",
+     "authors": [
+      "Namkoong J",
+      "Kern D",
+      "Knaggs HE"
+     ],
+     "doi": "10.3390/ijms19113349",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30373163/",
+     "doi_url": "https://doi.org/10.3390/ijms19113349"
+    }
+   ],
+   "reference_query": "\"Rhodiola\"[Title/Abstract] AND (exosome[Title/Abstract] OR miRNA[Title/Abstract] OR microRNA[Title/Abstract] OR vesicle[Title/Abstract])",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0007",
+   "name": "大米 MIR168a（机制参照）",
+   "en": "Rice MIR168a (mechanistic reference)",
+   "kind": "miRNA",
+   "sources": [],
+   "sequence": "植物保守 miRNA（序列见 miRBase）",
+   "length": "约 21 nt",
+   "delivery": "经消化道吸收进入循环（非中药，作机制参照）",
+   "mechanism": "靶向小鼠 LDLRAP1，调控血浆低密度脂蛋白清除",
+   "activities": [
+    "跨物种调控机制参照"
+   ],
+   "evidence": "Cell Research 2012（张辰宇团队）",
+   "note": "非中药条目，仅作跨物种调控机制参照",
+   "in_tcmsp": null,
+   "reference": "PubMed 实时检索题录 3 条（PMID 38933415, 30501607, 36580705）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [],
+   "references": [
+    {
+     "pmid": "38933415",
+     "title": "Olea europaea leaf exosome-like nanovesicles encapsulated in a hyaluronic acid / tannic acid hydrogel dressing with dual \"defense-repair\" effects for treating skin photoaging",
+     "journal": "Materials today. Bio",
+     "year": "2024",
+     "authors": [
+      "Wang Z",
+      "Yuan J",
+      "Xu Y"
+     ],
+     "doi": "10.1016/j.mtbio.2024.101103",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38933415/",
+     "doi_url": "https://doi.org/10.1016/j.mtbio.2024.101103"
+    },
+    {
+     "pmid": "30501607",
+     "title": "Common Variants of the Plant microRNA-168a Exhibit Differing Silencing Efficacy for Human Low-Density Lipoprotein Receptor Adaptor Protein 1 (LDLRAP1)",
+     "journal": "MicroRNA (Shariqah, United Arab Emirates)",
+     "year": "2019",
+     "authors": [
+      "Lang C",
+      "Karunairetnam S",
+      "Lo KR"
+     ],
+     "doi": "10.2174/2211536608666181203103233",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30501607/",
+     "doi_url": "https://doi.org/10.2174/2211536608666181203103233"
+    },
+    {
+     "pmid": "36580705",
+     "title": "Rice miR168a-5p regulates seed length, nitrogen allocation and salt tolerance by targeting OsOFP3, OsNPF2.4 and OsAGO1a, respectively",
+     "journal": "Journal of plant physiology",
+     "year": "2023",
+     "authors": [
+      "Xia K",
+      "Pan X",
+      "Chen H"
+     ],
+     "doi": "10.1016/j.jplph.2022.153905",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36580705/",
+     "doi_url": "https://doi.org/10.1016/j.jplph.2022.153905"
+    }
+   ],
+   "reference_query": "\"MIR168a\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "30501607",
+     "sentence": "However, despite reasonable hybridization energy scores (<-20 kcal/mol) for all miR168a variants, only the rice miR168a variant lacking a G:U wobble significantly reduced LDLRAP1 transcript expression by 25.8 + 7.3% (p<0.05), as measured by relative luciferase activity.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30501607/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0008",
+   "name": "天花粉蛋白",
+   "en": "Trichosanthin",
+   "kind": "蛋白质",
+   "sources": [
+    "天花粉"
+   ],
+   "sequence": "单链核糖体失活蛋白（RIP），具 RNA N-糖苷酶活性",
+   "length": "约 27 kDa",
+   "delivery": "直接给药（非囊泡依赖）",
+   "mechanism": "切割真核核糖体 28S rRNA，抑制蛋白合成（抗肿瘤/抗病毒研究）",
+   "activities": [
+    "抗肿瘤研究",
+    "抗病毒研究"
+   ],
+   "evidence": "中药化学与药理学文献",
+   "note": "毒理与临床使用需严格评估，不作日常药用建议",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 33895972, 32259092, 1786150）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "天花粉",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Tianhuafen",
+     "latin": "Trichosanthis Radix",
+     "category": "清热泻火药",
+     "nature": "甘、微苦，微寒",
+     "meridian": "归肺、胃经",
+     "action": "清热泻火，生津止渴，消肿排脓。用于热病烦渴、肺热燥咳、内热消渴、疮疡肿毒。",
+     "n_compounds": 15,
+     "n_targets": 50,
+     "n_diseases": 68
+    }
+   ],
+   "references": [
+    {
+     "pmid": "33895972",
+     "title": "Toxic proteins application in cancer therapy",
+     "journal": "Molecular biology reports",
+     "year": "2021",
+     "authors": [
+      "Setayesh-Mehr Z",
+      "Poorsargol M"
+     ],
+     "doi": "10.1007/s11033-021-06363-4",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33895972/",
+     "doi_url": "https://doi.org/10.1007/s11033-021-06363-4"
+    },
+    {
+     "pmid": "32259092",
+     "title": "Advances on Tumor-Targeting Delivery of Cytotoxic Proteins",
+     "journal": "ACS pharmacology & translational science",
+     "year": "2020",
+     "authors": [
+      "Asrorov AM",
+      "Gu Z",
+      "Min KA"
+     ],
+     "doi": "10.1021/acsptsci.9b00087",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32259092/",
+     "doi_url": "https://doi.org/10.1021/acsptsci.9b00087"
+    },
+    {
+     "pmid": "1786150",
+     "title": "Purified trichosanthin (GLQ223) exacerbation of indirect HIV-associated neurotoxicity in vitro",
+     "journal": "AIDS (London, England)",
+     "year": "1991",
+     "authors": [
+      "Pulliam L",
+      "Herndier BG",
+      "McGrath MS"
+     ],
+     "doi": "10.1097/00002030-199110000-00013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/1786150/",
+     "doi_url": "https://doi.org/10.1097/00002030-199110000-00013"
+    }
+   ],
+   "reference_query": "\"Trichosanthin\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "33895972",
+     "sentence": "As the main goal of this review, we will focus on trichosanthin (TCS) and gelonin (Gel) and other types, especially scorpion venom-derived RIPs to clarify that they are struggling with what types of bio-barriers and these challenges could be solved in cancer therapy science.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33895972/"
+    },
+    {
+     "pmid": "32259092",
+     "sentence": "In this review, we will introduce two representative type I RIPs, trichosanthin (TCS) and gelonin (Gel), and overview the major biobarriers for protein-based cancer therapy.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32259092/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0009",
+   "name": "半夏凝集素蛋白",
+   "en": "Pinellia ternata agglutinin",
+   "kind": "蛋白质",
+   "sources": [
+    "半夏"
+   ],
+   "sequence": "甘露糖结合凝集素",
+   "length": "约 44 kDa",
+   "delivery": "直接给药",
+   "mechanism": "凝集素样免疫识别与抗肿瘤研究方向",
+   "activities": [
+    "抗肿瘤研究",
+    "免疫研究"
+   ],
+   "evidence": "中药化学文献",
+   "note": "半夏刺激性成分相关蛋白，需炮制减毒",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 22077160, 24135063, 22792807）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "半夏",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Banxia",
+     "latin": "Arum Ternatum Thunb.",
+     "category": "化痰药",
+     "nature": "辛，温；有毒（用制品）",
+     "meridian": "归脾、胃、肺经",
+     "action": "燥湿化痰，降逆止呕，消痞散结。用于湿痰寒痰、咳喘痰多、呕吐反胃、胸脘痞闷、梅核气；外用治痈肿痰核。",
+     "n_compounds": 116,
+     "n_targets": 380,
+     "n_diseases": 346
+    }
+   ],
+   "references": [
+    {
+     "pmid": "22077160",
+     "title": "Pinellia ternata agglutinin expression in chloroplasts confers broad spectrum resistance against aphid, whitefly, Lepidopteran insects, bacterial and viral pathogens",
+     "journal": "Plant biotechnology journal",
+     "year": "2012",
+     "authors": [
+      "Jin S",
+      "Zhang X",
+      "Daniell H"
+     ],
+     "doi": "10.1111/j.1467-7652.2011.00663.x",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22077160/",
+     "doi_url": "https://doi.org/10.1111/j.1467-7652.2011.00663.x"
+    },
+    {
+     "pmid": "24135063",
+     "title": "Purification of a mannose-binding lectin Pinellia ternata agglutinin and its induction of apoptosis in Bel-7404 cells",
+     "journal": "Protein expression and purification",
+     "year": "2014",
+     "authors": [
+      "Zhou W",
+      "Gao Y",
+      "Xu S"
+     ],
+     "doi": "10.1016/j.pep.2013.09.018",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24135063/",
+     "doi_url": "https://doi.org/10.1016/j.pep.2013.09.018"
+    },
+    {
+     "pmid": "22792807",
+     "title": "[Correlation of Pinellia ternata agglutinin and Pinellia ternata raphides' toxicity]",
+     "journal": "Zhongguo Zhong yao za zhi = Zhongguo zhongyao zazhi = China journal of Chinese materia medica",
+     "year": "2012",
+     "authors": [
+      "Zhu F",
+      "Yu H",
+      "Wu H"
+     ],
+     "doi": "",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22792807/",
+     "doi_url": ""
+    }
+   ],
+   "reference_query": "\"Pinellia ternata agglutinin\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "22077160",
+     "sentence": "Pinellia ternata agglutinin expression in chloroplasts confers broad spectrum resistance against aphid, whitefly, Lepidopteran insects, bacterial and viral pathogens.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22077160/"
+    },
+    {
+     "pmid": "24135063",
+     "sentence": "Purification of a mannose-binding lectin Pinellia ternata agglutinin and its induction of apoptosis in Bel-7404 cells.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24135063/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0010",
+   "name": "灵芝免疫调节蛋白 LZ-8",
+   "en": "Ganoderma lucidum immunomodulatory protein (LZ-8)",
+   "kind": "蛋白质",
+   "sources": [
+    "灵芝"
+   ],
+   "sequence": "真菌免疫调节蛋白家族（FIP），具免疫球蛋白样折叠",
+   "length": "约 13 kDa",
+   "delivery": "直接给药/口服研究",
+   "mechanism": "结合免疫细胞表面受体，调节免疫应答（跨物种免疫调节）",
+   "activities": [
+    "免疫调节",
+    "抗炎研究"
+   ],
+   "evidence": "真菌免疫调节蛋白研究文献",
+   "note": "真菌来源小分子量免疫调节蛋白",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 1 条（PMID 39770537）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "灵芝",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Lingzhi",
+     "latin": "Ganoderma",
+     "category": "补气药",
+     "nature": "甘，平",
+     "meridian": "归心、肺、肝、肾经",
+     "action": "补气安神，止咳平喘。用于心神不宁、失眠心悸、肺虚咳喘、虚劳短气。",
+     "n_compounds": 242,
+     "n_targets": 154,
+     "n_diseases": 243
+    }
+   ],
+   "references": [
+    {
+     "pmid": "39770537",
+     "title": "Ganoderma lucidum (Curtis) P. Karst. Immunomodulatory Protein Has the Potential to Improve the Prognosis of Breast Cancer Through the Regulation of Key Prognosis-Related Genes",
+     "journal": "Pharmaceuticals (Basel, Switzerland)",
+     "year": "2024",
+     "authors": [
+      "Zuo Z",
+      "Wen R",
+      "Jing S"
+     ],
+     "doi": "10.3390/ph17121695",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39770537/",
+     "doi_url": "https://doi.org/10.3390/ph17121695"
+    }
+   ],
+   "reference_query": "\"Ganoderma lucidum immunomodulatory protein\"[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0011",
+   "name": "阿胶胶原蛋白肽",
+   "en": "Donkey-hide gelatin collagen peptide",
+   "kind": "多肽",
+   "sources": [
+    "阿胶"
+   ],
+   "sequence": "胶原蛋白水解所得小分子肽段混合物（Gly-Pro-Hyp 特征肽段）",
+   "length": "约 1–10 kDa",
+   "delivery": "口服吸收（肽段转运）",
+   "mechanism": "提供甘氨酸/脯氨酸/羟脯氨酸，参与胶原合成与造血微环境调节",
+   "activities": [
+    "补血",
+    "皮肤保湿研究"
+   ],
+   "evidence": "阿胶肽研究文献",
+   "note": "大分子胶原蛋白经水解制得的多肽部位",
+   "in_tcmsp": false,
+   "reference": "PubMed 实时检索题录 3 条（PMID 38138465, 35960756, 40565726）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "阿胶",
+     "db": "中国药典2020（TCMSP 未收录）",
+     "in_tcmsp": false,
+     "pinyin": null,
+     "latin": null,
+     "category": "补虚药 / 补血药",
+     "nature": "甘，平",
+     "meridian": "归肺、肝、肾经",
+     "action": "补血滋阴，润燥，止血。用于血虚萎黄、眩晕心悸、肌痿无力、心烦不眠、虚风内动、吐血尿血。",
+     "n_compounds": 0,
+     "n_targets": 0,
+     "n_diseases": 0
+    }
+   ],
+   "references": [
+    {
+     "pmid": "38138465",
+     "title": "Structural Characteristics and Antioxidant Mechanism of Donkey-Hide Gelatin Peptides by Molecular Dynamics Simulation",
+     "journal": "Molecules (Basel, Switzerland)",
+     "year": "2023",
+     "authors": [
+      "Liang R",
+      "Xu L",
+      "Fan C"
+     ],
+     "doi": "10.3390/molecules28247975",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38138465/",
+     "doi_url": "https://doi.org/10.3390/molecules28247975"
+    },
+    {
+     "pmid": "35960756",
+     "title": "Species-specific identification of donkey-hide gelatin and its adulterants using marker peptides",
+     "journal": "PloS one",
+     "year": "2022",
+     "authors": [
+      "Zhang J",
+      "Wu M",
+      "Ma Z"
+     ],
+     "doi": "10.1371/journal.pone.0273021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35960756/",
+     "doi_url": "https://doi.org/10.1371/journal.pone.0273021"
+    },
+    {
+     "pmid": "40565726",
+     "title": "Donkey-Hide Gelatin Peptide-Iron Complexes: Structural Characterization, Enhanced Iron Solubility Under Simulated Digestion, and Dual Iron Chelation-Antioxidant Functions",
+     "journal": "Foods (Basel, Switzerland)",
+     "year": "2025",
+     "authors": [
+      "Yang L",
+      "Lv C",
+      "Guo X"
+     ],
+     "doi": "10.3390/foods14122117",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40565726/",
+     "doi_url": "https://doi.org/10.3390/foods14122117"
+    }
+   ],
+   "reference_query": "\"donkey-hide gelatin\"[Title/Abstract] AND peptide[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0012",
+   "name": "鹿茸多肽",
+   "en": "Velvet antler polypeptide",
+   "kind": "多肽",
+   "sources": [
+    "鹿茸"
+   ],
+   "sequence": "鹿茸提取物中多肽组分（含 IGF-1 样活性肽研究报道）",
+   "length": "约 1–10 kDa",
+   "delivery": "口服/提取物给药",
+   "mechanism": "促生长与抗疲劳相关通路（研究阶段）",
+   "activities": [
+    "补肾壮阳",
+    "抗疲劳研究"
+   ],
+   "evidence": "鹿茸化学成分研究文献",
+   "note": "鹿茸同时含小分子氨基酸与肽类",
+   "in_tcmsp": false,
+   "reference": "PubMed 实时检索题录 3 条（PMID 37451382, 34645090, 31362725）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "鹿茸",
+     "db": "中国药典2020（TCMSP 未收录）",
+     "in_tcmsp": false,
+     "pinyin": null,
+     "latin": null,
+     "category": "补虚药 / 补阳药",
+     "nature": "甘、咸，温",
+     "meridian": "归肾、肝经",
+     "action": "壮肾阳，益精血，强筋骨，调冲任，托疮毒。用于肾阳不足、精血亏虚、阳痿滑精、宫冷不孕、筋骨痿软。",
+     "n_compounds": 0,
+     "n_targets": 0,
+     "n_diseases": 0
+    }
+   ],
+   "references": [
+    {
+     "pmid": "37451382",
+     "title": "Protection of a novel velvet antler polypeptide PNP1 against cerebral ischemia-reperfusion injury",
+     "journal": "International journal of biological macromolecules",
+     "year": "2023",
+     "authors": [
+      "Pei H",
+      "Du R",
+      "He Z"
+     ],
+     "doi": "10.1016/j.ijbiomac.2023.125815",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37451382/",
+     "doi_url": "https://doi.org/10.1016/j.ijbiomac.2023.125815"
+    },
+    {
+     "pmid": "34645090",
+     "title": "The anti-aging effect of velvet antler polypeptide is dependent on modulation of the gut microbiota and regulation of the PPARα/APOE4 pathway",
+     "journal": "Journal of integrative neuroscience",
+     "year": "2021",
+     "authors": [
+      "Liu X",
+      "Yang Q",
+      "Li H"
+     ],
+     "doi": "10.31083/j.jin2003061",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34645090/",
+     "doi_url": "https://doi.org/10.31083/j.jin2003061"
+    },
+    {
+     "pmid": "31362725",
+     "title": "Velvet antler polypeptide partially rescue facet joint osteoarthritis-like phenotype in adult β-catenin conditional activation mice",
+     "journal": "BMC complementary and alternative medicine",
+     "year": "2019",
+     "authors": [
+      "Xie WQ",
+      "Zhao YJ",
+      "Li F"
+     ],
+     "doi": "10.1186/s12906-019-2607-4",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31362725/",
+     "doi_url": "https://doi.org/10.1186/s12906-019-2607-4"
+    }
+   ],
+   "reference_query": "\"Velvet antler polypeptide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "37451382",
+     "sentence": "Protection of a novel velvet antler polypeptide PNP1 against cerebral ischemia-reperfusion injury.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37451382/"
+    },
+    {
+     "pmid": "34645090",
+     "sentence": "The anti-aging effect of velvet antler polypeptide is dependent on modulation of the gut microbiota and regulation of the PPARα/APOE4 pathway.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34645090/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0013",
+   "name": "人参多肽",
+   "en": "Ginseng polypeptide",
+   "kind": "多肽",
+   "sources": [
+    "人参"
+   ],
+   "sequence": "人参提取物中低分子量肽类组分",
+   "length": "约 1–10 kDa",
+   "delivery": "口服/提取物给药",
+   "mechanism": "免疫调节与抗疲劳研究方向",
+   "activities": [
+    "抗疲劳研究",
+    "免疫调节"
+   ],
+   "evidence": "人参化学成分研究文献",
+   "note": "与人参多糖、皂苷并列的大分子/小分子组分",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 9764491, 39129180, 9694263）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "人参",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Renshen",
+     "latin": "Panax Ginseng C. A. Mey.",
+     "category": "补气药",
+     "nature": "甘、微苦，微温",
+     "meridian": "归心、肺、脾、肾经",
+     "action": "大补元气，复脉固脱，补脾益肺，生津养血，安神益智。用于体虚欲脱、肢冷脉微、脾虚食少、肺虚喘咳、津伤口渴、气血亏虚、惊悸失眠。",
+     "n_compounds": 190,
+     "n_targets": 193,
+     "n_diseases": 300
+    }
+   ],
+   "references": [
+    {
+     "pmid": "9764491",
+     "title": "Motif 2 in adenosine kinase homologous ginseng polypeptide showed affinity to D-ribose by capillary zone electrophoresis and surface plasmon resonance",
+     "journal": "Journal of chromatography. A",
+     "year": "1998",
+     "authors": [
+      "Kajiwara H"
+     ],
+     "doi": "10.1016/s0021-9673(98)00244-1",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9764491/",
+     "doi_url": "https://doi.org/10.1016/s0021-9673(98)00244-1"
+    },
+    {
+     "pmid": "39129180",
+     "title": "Network Pharmacological Analysis Combined with Experimental Verification to Explore the Effect of Ginseng Polypeptide on the Improvement of Diabetes Symptoms in db/db Mice",
+     "journal": "Journal of agricultural and food chemistry",
+     "year": "2024",
+     "authors": [
+      "Liu T",
+      "Zhu C",
+      "Duan Z"
+     ],
+     "doi": "10.1021/acs.jafc.4c04949",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39129180/",
+     "doi_url": "https://doi.org/10.1021/acs.jafc.4c04949"
+    },
+    {
+     "pmid": "9694263",
+     "title": "Capillary electrophoretic analysis of ginseng polypeptide",
+     "journal": "Electrophoresis",
+     "year": "1998",
+     "authors": [
+      "Kajiwara H",
+      "Hemmings AM"
+     ],
+     "doi": "10.1002/elps.1150190808",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9694263/",
+     "doi_url": "https://doi.org/10.1002/elps.1150190808"
+    }
+   ],
+   "reference_query": "\"Ginseng polypeptide\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "9764491",
+     "sentence": "Motif 2 in adenosine kinase homologous ginseng polypeptide showed affinity to D-ribose by capillary zone electrophoresis and surface plasmon resonance.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9764491/"
+    },
+    {
+     "pmid": "39129180",
+     "sentence": "Network Pharmacological Analysis Combined with Experimental Verification to Explore the Effect of Ginseng Polypeptide on the Improvement of Diabetes Symptoms in db/db Mice.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39129180/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0014",
+   "name": "黄芪多肽",
+   "en": "Astragalus polypeptide",
+   "kind": "多肽",
+   "sources": [
+    "黄芪"
+   ],
+   "sequence": "黄芪提取物中低分子量肽类组分",
+   "length": "约 1–10 kDa",
+   "delivery": "口服/提取物给药",
+   "mechanism": "免疫调节与抗氧化研究方向",
+   "activities": [
+    "免疫调节研究",
+    "抗氧化"
+   ],
+   "evidence": "黄芪化学成分研究文献",
+   "note": "与黄芪多糖互补的大分子组分",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 33134388, 37275398, 39869574）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "黄芪",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Huangqi",
+     "latin": "Hedysarum Multijugum Maxim.",
+     "category": "补气药",
+     "nature": "甘，微温",
+     "meridian": "归脾、肺经",
+     "action": "补气升阳，固表止汗，利水消肿，生津养血，行滞通痹，托毒排脓，敛疮生肌。用于气虚乏力、食少便溏、中气下陷、表虚自汗、气虚水肿、痈疽难溃、久溃不敛。",
+     "n_compounds": 87,
+     "n_targets": 323,
+     "n_diseases": 348
+    }
+   ],
+   "references": [
+    {
+     "pmid": "33134388",
+     "title": "Network Pharmacology-Based Strategy Reveals the Effects of Hedysarum multijugum Maxim.-Radix Salviae Compound on Oxidative Capacity and Cardiomyocyte Apoptosis in Rats with Diabetic Cardiomyopathy",
+     "journal": "BioMed research international",
+     "year": "2020",
+     "authors": [
+      "Zhang S",
+      "Yuan Z",
+      "Wu H"
+     ],
+     "doi": "10.1155/2020/8260703",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33134388/",
+     "doi_url": "https://doi.org/10.1155/2020/8260703"
+    },
+    {
+     "pmid": "37275398",
+     "title": "The complete chloroplast genome of Corethrodendron multijugum (Fabaceae: Corethrodendron) and phylogenetic analysis",
+     "journal": "Mitochondrial DNA. Part B, Resources",
+     "year": "2023",
+     "authors": [
+      "Zhang LJ",
+      "Liu Y",
+      "Shi JJ"
+     ],
+     "doi": "10.1080/23802359.2023.2209387",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37275398/",
+     "doi_url": "https://doi.org/10.1080/23802359.2023.2209387"
+    },
+    {
+     "pmid": "39869574",
+     "title": "Mechanism of Radix Bupleuri and Hedysarum Multijugum Maxim drug pairs on liver fibrosis based on network pharmacology, bioinformatics and molecular dynamics simulation",
+     "journal": "PloS one",
+     "year": "2025",
+     "authors": [
+      "Yu L",
+      "Yu P",
+      "Cao Y"
+     ],
+     "doi": "10.1371/journal.pone.0318336",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39869574/",
+     "doi_url": "https://doi.org/10.1371/journal.pone.0318336"
+    }
+   ],
+   "reference_query": "\"Hedysarum Multijugum\"[Title/Abstract] AND protein[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0015",
+   "name": "木瓜蛋白酶",
+   "en": "Papain",
+   "kind": "酶",
+   "sources": [
+    "木瓜"
+   ],
+   "sequence": "半胱氨酸蛋白酶（催化 Cys-His-Asn 三联体）",
+   "length": "约 23 kDa",
+   "delivery": "直接给药/工业与药用酶",
+   "mechanism": "水解蛋白质肽键（助消化、清创研究）",
+   "activities": [
+    "蛋白水解",
+    "消化辅助"
+   ],
+   "evidence": "酶学与中药化学文献",
+   "note": "木瓜乳汁特征酶",
+   "in_tcmsp": true,
+   "reference": "PubMed 实时检索题录 3 条（PMID 37428378, 30775921, 33276953）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "木瓜",
+     "db": "TCMSP / 中国药典2020",
+     "in_tcmsp": true,
+     "pinyin": "Mugau",
+     "latin": "Chaenomeles Sinensis (Thouin) Koehne",
+     "category": "祛风湿散寒药",
+     "nature": "酸，温",
+     "meridian": "归肝、脾经",
+     "action": "舒筋活络，和胃化湿。用于风湿痹痛、肢体拘挛、脚气水肿、吐泻转筋。",
+     "n_compounds": 80,
+     "n_targets": 335,
+     "n_diseases": 335
+    }
+   ],
+   "references": [
+    {
+     "pmid": "37428378",
+     "title": "Papain-Based Dissociation of Schmidtea mediterranea Cells",
+     "journal": "Methods in molecular biology (Clifton, N.J.)",
+     "year": "2023",
+     "authors": [
+      "Ortmeier C",
+      "Gentile L"
+     ],
+     "doi": "10.1007/978-1-0716-3275-8_11",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37428378/",
+     "doi_url": "https://doi.org/10.1007/978-1-0716-3275-8_11"
+    },
+    {
+     "pmid": "30775921",
+     "title": "Spectroscopic Insight on Ethanol-Induced Aggregation of Papain",
+     "journal": "The journal of physical chemistry. B",
+     "year": "2019",
+     "authors": [
+      "Mohan V",
+      "Das N",
+      "Das A"
+     ],
+     "doi": "10.1021/acs.jpcb.8b12063",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30775921/",
+     "doi_url": "https://doi.org/10.1021/acs.jpcb.8b12063"
+    },
+    {
+     "pmid": "33276953",
+     "title": "Molecular docking of potential SARS-CoV-2 papain-like protease inhibitors",
+     "journal": "Biochemical and biophysical research communications",
+     "year": "2021",
+     "authors": [
+      "Li D",
+      "Luan J",
+      "Zhang L"
+     ],
+     "doi": "10.1016/j.bbrc.2020.11.083",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33276953/",
+     "doi_url": "https://doi.org/10.1016/j.bbrc.2020.11.083"
+    }
+   ],
+   "reference_query": "\"Papain\"[Title/Abstract]",
+   "abstract_evidence": [
+    {
+     "pmid": "37428378",
+     "sentence": "Papain-Based Dissociation of Schmidtea mediterranea Cells.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37428378/"
+    },
+    {
+     "pmid": "30775921",
+     "sentence": "Spectroscopic Insight on Ethanol-Induced Aggregation of Papain.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30775921/"
+    }
+   ],
+   "evidence_level": "literature_seed"
+  },
+  {
+   "id": "SRNA0016",
+   "name": "蜂蜜葡萄糖氧化酶",
+   "en": "Glucose oxidase from honey",
+   "kind": "酶",
+   "sources": [
+    "蜂蜜"
+   ],
+   "sequence": "黄素蛋白，催化葡萄糖氧化生成葡萄糖酸与过氧化氢",
+   "length": "约 150 kDa",
+   "delivery": "蜂蜜中原位存在",
+   "mechanism": "产生过氧化氢形成抗菌微环境（跨物种抗菌机制）",
+   "activities": [
+    "抗菌",
+    "保鲜"
+   ],
+   "evidence": "蜂蜜酶学研究文献",
+   "note": "蜂蜜过氧化氢抗菌机制相关酶",
+   "in_tcmsp": false,
+   "reference": "PubMed 实时检索题录 3 条（PMID 23569748, 36450168, 33670403）；药材信息来自 TCMSP 全库 / 《中国药典》2020 年版",
+   "herb_info": [
+    {
+     "name": "蜂蜜",
+     "db": "中国药典2020（TCMSP 未收录）",
+     "in_tcmsp": false,
+     "pinyin": null,
+     "latin": null,
+     "category": "补虚药 / 补气药",
+     "nature": "甘，平",
+     "meridian": "归肺、脾、大肠经",
+     "action": "补中，润燥，止痛，解毒；外用生肌敛疮。用于脘腹虚痛、肺燥干咳、肠燥便秘、疮疡不敛。",
+     "n_compounds": 0,
+     "n_targets": 0,
+     "n_diseases": 0
+    }
+   ],
+   "references": [
+    {
+     "pmid": "23569748",
+     "title": "Honey: its medicinal property and antibacterial activity",
+     "journal": "Asian Pacific journal of tropical biomedicine",
+     "year": "2011",
+     "authors": [
+      "Mandal MD",
+      "Mandal S"
+     ],
+     "doi": "10.1016/S2221-1691(11)60016-6",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23569748/",
+     "doi_url": "https://doi.org/10.1016/S2221-1691(11)60016-6"
+    },
+    {
+     "pmid": "36450168",
+     "title": "A hydrogel-based biosensor for stable detection of glucose",
+     "journal": "Biosensors & bioelectronics",
+     "year": "2023",
+     "authors": [
+      "Wang Q",
+      "Jiao C",
+      "Wang X"
+     ],
+     "doi": "10.1016/j.bios.2022.114908",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36450168/",
+     "doi_url": "https://doi.org/10.1016/j.bios.2022.114908"
+    },
+    {
+     "pmid": "33670403",
+     "title": "Inhibition of Dermatophyte Fungi by Australian Jarrah Honey",
+     "journal": "Pathogens (Basel, Switzerland)",
+     "year": "2021",
+     "authors": [
+      "Guttentag A",
+      "Krishnakumar K",
+      "Cokcetin N"
+     ],
+     "doi": "10.3390/pathogens10020194",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33670403/",
+     "doi_url": "https://doi.org/10.3390/pathogens10020194"
+    }
+   ],
+   "reference_query": "\"honey\"[Title/Abstract] AND \"glucose oxidase\"[Title/Abstract]",
+   "abstract_evidence": [],
+   "evidence_level": "literature_seed"
+  }
+ ]
 }

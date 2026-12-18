@@ -6,9 +6,19 @@ __pycache__/
 *.log
 data/pdb_cache/
 data/index.pkl
+data/index_full.pkl
+data/*.err
 data/network_with_demo.bak.json
 data/validation_report.json
 tunnel.log
 tunnel_err.log
 .venv_cloud/
 tmp_pip/
+# 临时/报告/备份文件（不入库）
+tmp_*.py
+public_url.txt
+report_assets/
+CADD实验报告框架.md
+data/*.bak
+data/network_full.json.bak
+streamlit.err

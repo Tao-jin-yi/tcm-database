@@ -637,9 +637,9 @@ def main() -> None:
         "meta": {
             "version": 2,
             "description": "中药炮制/煎煮过程成分演变数据库（时间曲线 + 炮制对比 + 配伍增溶）",
-            "caveat": "本库为公开文献报道的趋势整理：核心案例标注“文献常见报道”，"
-                      "其余为按同类成分性质归纳的“趋势示意（待核校）”；"
-                      "数值为归一化相对值，随产地、批次、煎煮器具与检测方法差异较大；"
+            "caveat": "本库为公开文献报道整理的定性趋势（原示意数值已移除）；"
+                      "仅标注“文献常见报道”的 22 条炮制对比保留归一化趋势值（非精确实测），"
+                      "随产地、批次、煎煮器具与检测方法差异较大；"
                       "科研引用前请核对原始文献，不构成临床用药建议。",
             "n_time_courses": len(tc_items),
             "n_processing": len(pr_items),
@@ -647,6 +647,9 @@ def main() -> None:
             "n_total": len(tc_items) + len(pr_items) + len(cp_items),
             "n_core_evidence": sum(1 for x in pr_items if x["evidence"] == EVID_CORE),
             "skipped_herbs": sorted(set(skipped)),
+            "source": "公开文献报道整理（定性趋势；仅“文献常见报道”条目保留归一化趋势值）；"
+                      "每条记录附 evidence 等级与 reference 字段",
+            "generated_by": "build_processing_evolution.py",
         },
         "time_courses": tc_items,
         "processing": pr_items,

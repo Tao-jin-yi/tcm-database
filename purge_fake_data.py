@@ -8,8 +8,9 @@
   5) INDICATES 边必须与原始 diseases 一致。
 
 用法：
-  python purge_fake_data.py          # 仅审计，输出报告
-  python purge_fake_data.py --apply  # 写出清洗后的 network.json
+  python purge_fake_data.py                        # 仅审计 network.json
+  python purge_fake_data.py --apply                # 写出清洗后的 network.json
+  python purge_fake_data.py --file data/network_full.json   # 审计全库数据集
 """
 from __future__ import annotations
 
@@ -29,7 +30,14 @@ TMAP = Path(r"c:\Users\tao16\PycharmProjects\PythonProject\tcmsp_target_map.json
 
 def main() -> None:
     apply = "--apply" in sys.argv
-    net = json.loads(NETWORK.read_text(encoding="utf-8"))
+    target = NETWORK
+    if "--file" in sys.argv:
+        idx = sys.argv.index("--file")
+        target = Path(sys.argv[idx + 1])
+        if not target.is_absolute():
+            target = HERE / target
+        apply = False            # 指定外部文件时只审计，不覆盖
+    net = json.loads(target.read_text(encoding="utf-8"))
     raw = json.loads(RAW.read_text(encoding="utf-8"))
     tmap = json.loads(TMAP.read_text(encoding="utf-8")) if TMAP.exists() else {}
 
